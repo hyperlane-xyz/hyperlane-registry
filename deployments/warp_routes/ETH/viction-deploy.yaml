@@ -305,7 +305,16 @@ robinhood:
 viction:
   decimals: 18
   gas: 50000
-  interchainSecurityModule: "0x0000000000000000000000000000000000000000"
+  interchainSecurityModule:
+    domains:
+      robinhood:
+        threshold: 2
+        type: messageIdMultisigIsm
+        validators:
+          - "0xa5962efa3ec138bf7ca8f7fde86b7ee32e24bf03"
+          - "0x4f977a59fdc2d9e39f6d780a84d5b4add1495a36"
+    owner: "0xacabBBa51DB75161274950aB57a466EAFB5F13B8"
+    type: defaultFallbackRoutingIsm
   name: ETH
   owner: "0xacabBBa51DB75161274950aB57a466EAFB5F13B8"
   symbol: ETH
