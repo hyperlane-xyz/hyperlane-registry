@@ -1,0 +1,33 @@
+base:
+  interchainSecurityModule:
+    modules:
+      - owner: "0x60Cc386C85717CB51C2827A75e14826883dF5da4"
+        paused: false
+        type: pausableIsm
+      - duration: "86400"
+        maxCapacity: "86400000000" # 86,400 USDC at 6 decimals; 1 USDC/s refill
+        owner: "0xa7ECcdb9Be08178f896c26b7BbD8C3D4E844d9Ba"
+        type: rateLimitedIsm
+      - type: defaultIsm
+    threshold: 3
+    type: staticAggregationIsm
+  owner: "0xa7ECcdb9Be08178f896c26b7BbD8C3D4E844d9Ba"
+  token: "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
+  type: collateral
+collect:
+  interchainSecurityModule:
+    modules:
+      - owner: "0x60Cc386C85717CB51C2827A75e14826883dF5da4"
+        paused: false
+        type: pausableIsm
+      - duration: "86400"
+        maxCapacity: "86400000000" # 86,400 USDC at 6 decimals; 1 USDC/s refill
+        owner: "0xa7ECcdb9Be08178f896c26b7BbD8C3D4E844d9Ba"
+        type: rateLimitedIsm
+      - type: defaultIsm
+    threshold: 3
+    type: staticAggregationIsm
+  owner: "0xa7ECcdb9Be08178f896c26b7BbD8C3D4E844d9Ba"
+  # fiat token proxy admin: 0xb4fc9B5fD57499Ef6FfF3995728a55F7A618ef86
+  token: "REPLACE_WITH_COLLECT_FIAT_TOKEN_PROXY_ADDRESS"
+  type: collateralFiat
