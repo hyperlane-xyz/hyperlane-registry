@@ -123,6 +123,18 @@ nesachain:
     type: staticAggregationIsm
   mailbox: "0x7f50C5776722630a0024fAE05fDe8b47571D7B39"
   owner: "0x80902abA042EFe99179FDC0Ba997028335A847E8"
+  # Keep Solana unenrolled so NES cannot be sent from Nesa to Solana.
+  remoteRouters:
+    arbitrum:
+      address: "0x8cAd676141FeadB6aCA5eF661E835d5957644033"
+    base:
+      address: "0x2E968fB88998a6303535Ac637C809119ECAd4a4b"
+    bsc:
+      address: "0x097acf27503753e77bCA940277806156C5925B81"
+    ethereum:
+      address: "0x863F08A3d3B14fbD3D42fFD061D0e290F7dBC538"
+    hyperevm:
+      address: "0xdFC12a5cF04Bc91BE4aF0E3Bc46A3CDADB1f86Af"
   type: native
 solanamainnet:
   decimals: 9
