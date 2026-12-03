@@ -65,6 +65,10 @@ ethereum:
   decimals: 18
   interchainSecurityModule:
     modules:
+      - blacklistedIds:
+          - "0xeb79db7a3d8148775640776255438502d868a2052096472ad9ffa7571ac81165"
+        owner: "0x13a39383303aD4ce340C2f949D82394515418eCd"
+        type: blacklistIsm
       - owner: "0x60Cc386C85717CB51C2827A75e14826883dF5da4"
         paused: true
         type: pausableIsm
@@ -75,7 +79,7 @@ ethereum:
         maxCapacity: "2000000000000000000073600"
         owner: "0x13a39383303aD4ce340C2f949D82394515418eCd"
         type: rateLimitedIsm
-    threshold: 3
+    threshold: 4
     type: staticAggregationIsm
   mailbox: "0xc005dc82818d67AF737725bD4bf75435d065D239"
   name: Nesa
