@@ -14,9 +14,6 @@ arbitrum:
   interchainSecurityModule:
     modules:
       - type: defaultIsm
-      - blacklistedIds: []
-        owner: "0x60Cc386C85717CB51C2827A75e14826883dF5da4"
-        type: blacklistIsm
       - owner: "0x60Cc386C85717CB51C2827A75e14826883dF5da4"
         paused: false
         type: pausableIsm
@@ -24,7 +21,7 @@ arbitrum:
         maxCapacity: "300000000000000000067200"
         owner: "0x60Cc386C85717CB51C2827A75e14826883dF5da4"
         type: rateLimitedIsm
-    threshold: 4
+    threshold: 3
     type: staticAggregationIsm
   mailbox: "0x979Ca5202784112f4738403dBec5D0F3B9daabB9"
   name: Hyperlane
@@ -47,9 +44,6 @@ base:
   interchainSecurityModule:
     modules:
       - type: defaultIsm
-      - blacklistedIds: []
-        owner: "0x60Cc386C85717CB51C2827A75e14826883dF5da4"
-        type: blacklistIsm
       - owner: "0x60Cc386C85717CB51C2827A75e14826883dF5da4"
         paused: false
         type: pausableIsm
@@ -57,7 +51,7 @@ base:
         maxCapacity: "330000000000000000048000"
         owner: "0x60Cc386C85717CB51C2827A75e14826883dF5da4"
         type: rateLimitedIsm
-    threshold: 4
+    threshold: 3
     type: staticAggregationIsm
   mailbox: "0xeA87ae93Fa0019a82A727bfd3eBd1cFCa8f64f1D"
   name: Hyperlane
@@ -80,9 +74,6 @@ bsc:
   interchainSecurityModule:
     modules:
       - type: defaultIsm
-      - blacklistedIds: []
-        owner: "0x60Cc386C85717CB51C2827A75e14826883dF5da4"
-        type: blacklistIsm
       - owner: "0x60Cc386C85717CB51C2827A75e14826883dF5da4"
         paused: false
         type: pausableIsm
@@ -90,7 +81,7 @@ bsc:
         maxCapacity: "300000000000000000067200"
         owner: "0x60Cc386C85717CB51C2827A75e14826883dF5da4"
         type: rateLimitedIsm
-    threshold: 4
+    threshold: 3
     type: staticAggregationIsm
   mailbox: "0x2971b9Aec44bE4eb673DF1B88cDB57b96eefe8a4"
   name: Hyperlane
@@ -113,9 +104,6 @@ ethereum:
   interchainSecurityModule:
     modules:
       - type: defaultIsm
-      - blacklistedIds: []
-        owner: "0x60Cc386C85717CB51C2827A75e14826883dF5da4"
-        type: blacklistIsm
       - owner: "0x60Cc386C85717CB51C2827A75e14826883dF5da4"
         paused: false
         type: pausableIsm
@@ -123,7 +111,7 @@ ethereum:
         maxCapacity: "300000000000000000067200"
         owner: "0x60Cc386C85717CB51C2827A75e14826883dF5da4"
         type: rateLimitedIsm
-    threshold: 4
+    threshold: 3
     type: staticAggregationIsm
   mailbox: "0xc005dc82818d67AF737725bD4bf75435d065D239"
   name: Hyperlane
@@ -146,9 +134,6 @@ optimism:
   interchainSecurityModule:
     modules:
       - type: defaultIsm
-      - blacklistedIds: []
-        owner: "0x60Cc386C85717CB51C2827A75e14826883dF5da4"
-        type: blacklistIsm
       - owner: "0x60Cc386C85717CB51C2827A75e14826883dF5da4"
         paused: false
         type: pausableIsm
@@ -156,7 +141,7 @@ optimism:
         maxCapacity: "300000000000000000067200"
         owner: "0x60Cc386C85717CB51C2827A75e14826883dF5da4"
         type: rateLimitedIsm
-    threshold: 4
+    threshold: 3
     type: staticAggregationIsm
   mailbox: "0xd4C1905BB1D26BC93DAC913e13CaCC278CdCC80D"
   name: Hyperlane

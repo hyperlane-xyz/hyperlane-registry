@@ -15,9 +15,6 @@ bsc:
   interchainSecurityModule:
     modules:
       - type: defaultIsm
-      - blacklistedIds: []
-        owner: "0x60Cc386C85717CB51C2827A75e14826883dF5da4"
-        type: blacklistIsm
       - owner: "0x60Cc386C85717CB51C2827A75e14826883dF5da4"
         paused: false
         type: pausableIsm
@@ -25,7 +22,7 @@ bsc:
         maxCapacity: "170000000000000000035200"
         owner: "0x60Cc386C85717CB51C2827A75e14826883dF5da4"
         type: rateLimitedIsm
-    threshold: 4
+    threshold: 3
     type: staticAggregationIsm
   mailbox: "0x2971b9Aec44bE4eb673DF1B88cDB57b96eefe8a4"
   name: Staked HYPER
@@ -48,9 +45,6 @@ ethereum:
   interchainSecurityModule:
     modules:
       - type: defaultIsm
-      - blacklistedIds: []
-        owner: "0x60Cc386C85717CB51C2827A75e14826883dF5da4"
-        type: blacklistIsm
       - owner: "0x60Cc386C85717CB51C2827A75e14826883dF5da4"
         paused: false
         type: pausableIsm
@@ -58,7 +52,7 @@ ethereum:
         maxCapacity: "170000000000000000035200"
         owner: "0x60Cc386C85717CB51C2827A75e14826883dF5da4"
         type: rateLimitedIsm
-    threshold: 4
+    threshold: 3
     type: staticAggregationIsm
   mailbox: "0xc005dc82818d67AF737725bD4bf75435d065D239"
   name: Staked HYPER
