@@ -15448,6 +15448,27 @@ evENI/bsc:
       name: ECO Voucher ENI 1
       standard: EvmHypSynthetic
       symbol: evENI
+jitoSOL/aleo:
+  tokens:
+    - addressOrDenom: hyp_warp_token_jitosol_v2.aleo/aleo1ddzfn6efsuud7lrskycw9mvyzus04jyfu2pqhe0h9jpur8c7dv9sg8e8dt
+      chainName: aleo
+      connections:
+        - token: sealevel|solanamainnet|gMNoFLzCT5qAyURkcuKrtjqs4ptZvc88PqFiC9Ws9kF
+      decimals: 9
+      name: Jito Staked SOL
+      standard: AleoHypSynthetic
+      symbol: JitoSOL
+      tokenType: synthetic
+    - addressOrDenom: gMNoFLzCT5qAyURkcuKrtjqs4ptZvc88PqFiC9Ws9kF
+      chainName: solanamainnet
+      collateralAddressOrDenom: J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn
+      connections:
+        - token: aleo|aleo|hyp_warp_token_jitosol_v2.aleo/aleo1ddzfn6efsuud7lrskycw9mvyzus04jyfu2pqhe0h9jpur8c7dv9sg8e8dt
+      decimals: 9
+      name: Jito Staked SOL
+      standard: SealevelHypCollateral
+      symbol: JitoSOL
+      tokenType: collateral
 jitoSOL/eclipsemainnet-solanamainnet:
   tokens:
     - addressOrDenom: G3hWozA3c4iK5oSX9rTWFFDo5rS9W49bjhWDgg3gDPk8
