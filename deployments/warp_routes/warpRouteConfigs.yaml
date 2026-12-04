@@ -6015,6 +6015,29 @@ NTN/holesky-piccadilly:
       name: Newton
       standard: EvmHypCollateral
       symbol: NTN
+NVDAx/aleo:
+  tokens:
+    - addressOrDenom: hyp_warp_token_nvdax_v2.aleo/aleo1ytv745rchfc3q7w3rk2hmuqkg8n8zautwfgwz4xnamwcryc9dcrqx6e272
+      chainName: aleo
+      connections:
+        - token: sealevel|solanamainnet|5BcC2tNPyc83HijmS2bosgwNWLXZRnj693FimKm923PL
+      decimals: 8
+      logoURI: /deployments/warp_routes/NVDAx/logo.png
+      name: NVIDIA xStock
+      standard: AleoHypSynthetic
+      symbol: NVDAx
+      tokenType: synthetic
+    - addressOrDenom: 5BcC2tNPyc83HijmS2bosgwNWLXZRnj693FimKm923PL
+      chainName: solanamainnet
+      collateralAddressOrDenom: Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh
+      connections:
+        - token: aleo|aleo|hyp_warp_token_nvdax_v2.aleo/aleo1ytv745rchfc3q7w3rk2hmuqkg8n8zautwfgwz4xnamwcryc9dcrqx6e272
+      decimals: 8
+      logoURI: /deployments/warp_routes/NVDAx/logo.png
+      name: NVIDIA xStock
+      standard: SealevelHypCollateral
+      symbol: NVDAx
+      tokenType: collateral
 OORT/bsc-ethereum-oortmainnet:
   tokens:
     - addressOrDenom: "0x15366f1a7c71baa6fd1c8FAB56b30faf98d56a3B"
