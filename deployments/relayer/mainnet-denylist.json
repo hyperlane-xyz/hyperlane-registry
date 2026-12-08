@@ -3390,6 +3390,34 @@
       "match": {
         "messageId": "0x72181b6d20ed848864b7e5f17e72f36a33da6886ffc66c9d0bdcb82aecacfa24"
       }
+    },
+    {
+      "reason": "ICA v2 reveal (CCIP-read) to ethereum permanently undeliverable: process() reverts, so the Lander built an un-includable tx (max_fee escalated to ~1720 gwei => ~3.81 ETH max cost > relayer signer balance ~2.36 ETH), freezing ethereum relayer signer nonce 297780 and stalling all mainnet3 ethereum relaying [2026-12-05]",
+      "addedBy": "Haggis (Hyperlane)",
+      "match": {
+        "messageId": "0xc01b5724cd64103ca7e70246575560fde94a345fb5c345cce8001d366364ea78"
+      }
+    },
+    {
+      "reason": "ICA reveal to ethereum permanently undeliverable: process() reverts InsufficientBalance(0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48) i.e. the interchain account no longer holds the USDC it must send (swept). Clogs the ethereum prepare queue [2026-12-05]",
+      "addedBy": "Haggis (Hyperlane)",
+      "match": {
+        "messageId": "0xe08ac94245e6044c36de5870551ca786aa71ac1600dd776ccb078f019cf6d451"
+      }
+    },
+    {
+      "reason": "ICA reveal to ethereum permanently undeliverable: process() reverts InsufficientBalance(0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48) i.e. the interchain account no longer holds the USDC it must send (swept). Clogs the ethereum prepare queue [2026-12-05]",
+      "addedBy": "Haggis (Hyperlane)",
+      "match": {
+        "messageId": "0xd43e37656755df02a35407e8cca6b38055affffba6b1044639184fced5c33bfc"
+      }
+    },
+    {
+      "reason": "USDC transfer to ethereum permanently undeliverable: process() reverts 'Blacklistable: account is blacklisted' (Circle USDC blacklist) - the sender/withdrawer or the destination recipient is on Circle's USDC blacklist, so the USDC transfer reverts [2026-12-05]",
+      "addedBy": "Haggis (Hyperlane)",
+      "match": {
+        "messageId": "0xcd80187aad80778fdc5fd13680f1512aa68ddbe9de155f350b794f4403a2bd64"
+      }
     }
   ]
 }

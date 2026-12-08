@@ -1911,6 +1911,7 @@ collect:
   domainId: 201400007
   gasCurrencyCoinGeckoId: ethereum
   index:
+    chunk: 999
     from: 81612
   name: collect
   nativeToken:
@@ -4889,6 +4890,10 @@ kyvetestnet:
   transactionOverrides:
     gasPrice: "2.0"
 lazai:
+  availability:
+    reasons:
+      - deprecated
+    status: disabled
   blockExplorers:
     - apiUrl: https://explorer-api.mainnet.lazai.network/api
       family: blockscout
