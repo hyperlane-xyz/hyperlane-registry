@@ -1,12 +1,5 @@
 base:
-  hook:
-    lowerHook:
-      owner: "0x60Cc386C85717CB51C2827A75e14826883dF5da4"
-      paused: true
-      type: pausableHook
-    threshold: 10000 # 0.01 USDC at 6 decimals
-    type: amountRoutingHook
-    upperHook: "0x19dc38aeae620380430C200a6E990D5Af5480117" # chains/base/addresses.yaml merkleTreeHook
+  hook: "0x19dc38aeae620380430C200a6E990D5Af5480117" # chains/base/addresses.yaml merkleTreeHook
   interchainSecurityModule:
     modules:
       - owner: "0x60Cc386C85717CB51C2827A75e14826883dF5da4"
@@ -23,14 +16,7 @@ base:
   token: "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
   type: collateral
 collect:
-  hook:
-    lowerHook:
-      owner: "0x60Cc386C85717CB51C2827A75e14826883dF5da4"
-      paused: true
-      type: pausableHook
-    threshold: 10000 # 0.01 USDC at 6 decimals
-    type: amountRoutingHook
-    upperHook: "0x03cF708E42C89623bd83B281A56935cB562b9258" # chains/collect/addresses.yaml merkleTreeHook
+  hook: "0x03cF708E42C89623bd83B281A56935cB562b9258" # chains/collect/addresses.yaml merkleTreeHook
   interchainSecurityModule:
     modules:
       - owner: "0x60Cc386C85717CB51C2827A75e14826883dF5da4"
