@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../schema.json
+tokens:
+  - addressOrDenom: hyp_warp_token_hype_v2.aleo/aleo1yeqvhzckxdgtcg89rh3tvnfue22t5ug3tfn4zncvwdfvgychcvrqgjfauq
+    chainName: aleo
+    connections:
+      - token: ethereum|hyperevm|0x6f68c337ADDA29a52a346d6c66111e3AEF62f003
+    decimals: 18
+    name: Hyperliquid
+    standard: AleoHypSynthetic
+    symbol: HYPE
+    tokenType: synthetic
+  - addressOrDenom: "0x6f68c337ADDA29a52a346d6c66111e3AEF62f003"
+    chainName: hyperevm
+    connections:
+      - token: aleo|aleo|hyp_warp_token_hype_v2.aleo/aleo1yeqvhzckxdgtcg89rh3tvnfue22t5ug3tfn4zncvwdfvgychcvrqgjfauq
+    decimals: 18
+    name: Hyperliquid
+    standard: EvmHypNative
+    symbol: HYPE
+    tokenType: native
