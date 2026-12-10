@@ -1,0 +1,31 @@
+# yaml-language-server: $schema=../schema.json
+options:
+  sealevel:
+    altAddresses:
+      solanamainnet:
+        core: GshxcgXiiWLRTHt5tXEeheX8764yvMeMCU26q59tjTm
+        warpSpecific:
+          - Bve5SWBE3aSGzpoENQmTNS5Vs9VUsaU6kARVkKqqqGrU
+tokens:
+  - addressOrDenom: hyp_warp_token_jitosol_v2.aleo/aleo1ddzfn6efsuud7lrskycw9mvyzus04jyfu2pqhe0h9jpur8c7dv9sg8e8dt
+    chainName: aleo
+    connections:
+      - token: sealevel|solanamainnet|gMNoFLzCT5qAyURkcuKrtjqs4ptZvc88PqFiC9Ws9kF
+    decimals: 9
+    logoURI: /deployments/warp_routes/jitoSOL/logo.svg
+    name: Jito Staked SOL
+    standard: AleoHypSynthetic
+    symbol: JitoSOL
+    tokenType: synthetic
+  - addressOrDenom: gMNoFLzCT5qAyURkcuKrtjqs4ptZvc88PqFiC9Ws9kF
+    chainName: solanamainnet
+    coinGeckoId: jito-staked-sol
+    collateralAddressOrDenom: J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn
+    connections:
+      - token: aleo|aleo|hyp_warp_token_jitosol_v2.aleo/aleo1ddzfn6efsuud7lrskycw9mvyzus04jyfu2pqhe0h9jpur8c7dv9sg8e8dt
+    decimals: 9
+    logoURI: /deployments/warp_routes/jitoSOL/logo.svg
+    name: Jito Staked SOL
+    standard: SealevelHypCollateral
+    symbol: JitoSOL
+    tokenType: collateral
