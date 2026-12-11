@@ -1,5 +1,65 @@
 # @hyperlane-xyz/registry
 
+## 26.4.0
+
+### Minor Changes
+
+- c2eb84d: added staging and prod deploy configs for the Aevo USDC and WETH warp routes
+- 84a4c50: added Aevo mainnet metadata and Hyperlane core deployment addresses
+- e8ce71d: Add Aleo synthetic warp route core and deploy configs for HYPE, NVDAx, PAXG, QQQx, SPYx, and TSLAx. Include all six routes in the Nexus allowlist.
+- ef7a664: added Collect mainnet metadata and Hyperlane core and ICA deployment addresses
+- 774cf8f: extended USDC/eclipsemainnet to Elysium with bridged USDC collateral, Fast Path validation, and reciprocal EVM routing fees; included EVM-to-Solana quoted fees and preserved the Eclipse synthetic mint
+- f1292c8: Add the JitoSOL Aleo–Solana warp route configs.
+- 632b889: Add the existing heyAura ADX collateral route between BNB Chain and Ethereum, with its deployed security settings.
+- ba42a3e: Updated Hyperlane dependencies to SDK 46.0.0 and Utils 46.0.0, which add the `EvmHypAevoXERC20` token standard and Aevo xERC20 limits to the warp route schema, and `zod` to 4.6.7 to match them.
+
+### Patch Changes
+
+- e290ba0: added tea.drpc.org as a fallback rpc for the tea chain so agents have a healthy endpoint when rpc.tea.xyz is unreachable
+- cc81b51: Use official Aleo icons with consistent padding for chain and asset logos.
+- aa7cc3d: updated default ISM deployment addresses for Aevo 3-of-4 and Elysium 2-of-3 validator enrollment
+- 05d6720: Add missing logo URLs and CoinGecko IDs to the HYPE, PAXG, QQQx, SPYx, and TSLAx Aleo routes.
+- d6cf568: Remove custom ISMs from Aleo testnet warp routes and update their Sepolia deployment metadata.
+- 9925c20: updated EVM default ISM addresses for the Collect, Arc, and Robinhood validator enrollments
+- cc616d3: A permanently-undeliverable ICA v2 reveal message (0xc01b5724cd64103ca7e70246575560fde94a345fb5c345cce8001d366364ea78) to ethereum was added to the mainnet relayer runtime denylist. Its process() call reverts, so the Lander built an un-includable transaction whose escalated max fee exceeded the relayer signer's balance, freezing the ethereum signer's nonce and stalling all mainnet3 ethereum relaying.
+- 79f4fbc: Three permanently-undeliverable messages to ethereum were added to the mainnet relayer runtime denylist. Two ICA reveals (0xe08ac94245e6044c36de5870551ca786aa71ac1600dd776ccb078f019cf6d451, 0xd43e37656755df02a35407e8cca6b38055affffba6b1044639184fced5c33bfc) revert with InsufficientBalance for USDC because the interchain account no longer holds the USDC it must send (swept), and one USDC transfer (0xcd80187aad80778fdc5fd13680f1512aa68ddbe9de155f350b794f4403a2bd64) reverts with "Blacklistable: account is blacklisted" from Circle's USDC blacklist.
+- 6ab090d: added a relayer denylist rule for a permanently-undeliverable USDC/radix message (radix->ethereum) whose withdrawal recipient is on Circle's USDC blacklist.
+- 8d0aa6a: marked lazai as deprecated
+- b4b655f: marked bob, mantra, legacy nesa, nexus, somnia, and tea as deprecated
+- 6169033: limited the Collect agent indexing chunk to 999 for compatibility with the public RPC log range limit
+- 2e2b62c: The KII/kiichain rate-limited ISM maxCapacity on bsc was synced up to the on-chain value of 1M KII/day, where the Kiichain team raised it from the previously-recorded 250K.
+- 44533d1: The KII/kiichain rate-limited ISM maxCapacity was synced up to the on-chain value of 250K KII/day on all six legs (base, bsc, ethereum, kiichain, mantle, polygon), where the owner had raised it from the previously-recorded 10K.
+- c849713: Added Multicall3 batchContractAddress for citrea and nesachain, and fixed the citrea block explorer apiUrl.
+- e24b8fa: Added Multicall3 batchContractAddress for igra.
+- f00b56f: the NES/bsc nesa route was removed from the Nexus warp route allowlist
+- 2a74d7b: restored MANTRA availability
+- 30b8c65: Sync ADX/bsc-ethereum owners with on-chain state.
+- 135199f: synced the KII/kiichain rate-limited ISM maxCapacity on all six legs (base, bsc, ethereum, kiichain, mantle, polygon) down to the on-chain value of 10,000 KII to resolve warp config drift
+- bbcd25d: The Ethereum/Turkchain ETH warp route was added.
+- 5ea105d: raised ApeChain’s reorg period from 5 to 90 blocks to give agents more time to confirm chain history
+- 2558993: updated ETH/viction native-chain fees to offchain-quoted linear fees with a 30bps fallback
+- 960d346: the FUEL/base-bsc-ethereum deploy config was synced to on-chain state: the base synthetic router owner was updated to the customer's rotated 4/7 Safe (0x783DE17C...), and the base proxyAdmin owner was pinned to its unchanged 1/1 Safe (0x19698d3267...).
+- 761037f: the KII/kiichain rate-limited ISM maxCapacity was synced down to the on-chain 10K value on base, ethereum, kiichain, mantle, and polygon; bsc stays at its on-chain 1M value.
+- c804832: The KII/kiichain rate-limited ISM maxCapacity was synced up to the on-chain 250K value on base, ethereum, kiichain, mantle, and polygon; bsc stays at its on-chain 1M value.
+- f71b7ff: The bob, lisk, and tea chains were removed from the oUSDT production and staging warp route deploy and config files. The Chainlink CCIP token pools were also removed from the extraBridges list in the production deploy config on ethereum, celo, optimism, base, and zerogravity, revoking their xERC20 mint and burn permissions. The production fee-contract owners on ethereum, celo, bsc, and arbitrum were rotated to the shared Turnkey warp-fees owner (tron keeps its WarpFees ICA).
+- a06c197: updated the radix owner of the WBTC/ethereum-radix and XRD/radix warp routes to the rotated Radix owner account.
+- 52f0787: Update Turkchain Mainnet (Chain ID 1919, Domain ID 1919) Hyperlane Core deployment addresses to the newly deployed contracts.
+
+  Register the new Interchain Gas Paymaster (IGP) at `0xe6FD7030A10CDA22eD8Ea7802e5f30e9e0Eb9894`.
+
+  This update replaces the previous Turkchain Mailbox address and is a breaking change for integrations referencing the earlier deployment. Existing messages and contract state are not automatically migrated.
+
+  Current validators and relayer use this deployment; historical ETH message delivery is confirmed in both directions. This does not certify public readiness, gas oracle configuration, or migration of legacy applications.
+
+  Deployment provenance:
+
+  - Turkchain Mainnet Mailbox creation transaction: https://turkscan.com/tx/0xa18fd0730c137a4bd3362dfb7d650ef35d456f68f7932a0ba46145afb421f950
+  - Deployed Mailbox: 0x5a1a042619AAE32c5282dB94769f78DF93AEeE6d
+
+  Read-only provenance recheck: Mailbox localDomain=1919, deployed bytecode and linked contracts at Turkchain block 3103698 (`0x0de565200c8d8817b0fb94098d6f184f434f9900d5507443ec00ff5a703dd68a`). Ethereum→Turkchain delivery transaction: https://turkscan.com/tx/0x363ffd72a933807eb373f1ad7fb5a575ee083835444f1b3cef798a26d09029a7. The existing quotedCalls utility is retained; no deployment is performed by this Registry change.
+
+- ed1c2e6: CCTP v2 standard and fast rebalancing bridges were added to the USDC/pulsechain warp route deploy config. CCTP v1 bridges were kept. All non-ethereum owners were moved to ICAs controlled by the team Safe on ethereum.
+
 ## 26.3.0
 
 ### Minor Changes
