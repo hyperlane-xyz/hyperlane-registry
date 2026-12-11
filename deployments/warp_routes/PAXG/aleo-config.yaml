@@ -1,0 +1,37 @@
+# yaml-language-server: $schema=../schema.json
+tokens:
+  - addressOrDenom: hyp_warp_token_paxg_v2.aleo/aleo1q5f0ynjrecl68as7ytr9sphwetcmkg06473ez6g7dtu7supsmsgs2a7jz8
+    chainName: aleo
+    connections:
+      - token: ethereum|ethereum|0x83cb5e5744090e7FE871c6B735732161cB998B0c
+      - token: sealevel|solanamainnet|6GvjVhqfmtCiVJ8g3K4kZxM2AjznUf26MWgfTkDQQCk3
+    decimals: 18
+    name: Paxos Gold
+    scale: 1
+    standard: AleoHypSynthetic
+    symbol: PAXG
+    tokenType: synthetic
+  - addressOrDenom: "0x83cb5e5744090e7FE871c6B735732161cB998B0c"
+    chainName: ethereum
+    collateralAddressOrDenom: "0x45804880De22913dAFE09f4980848ECE6EcbAf78"
+    connections:
+      - token: aleo|aleo|hyp_warp_token_paxg_v2.aleo/aleo1q5f0ynjrecl68as7ytr9sphwetcmkg06473ez6g7dtu7supsmsgs2a7jz8
+      - token: sealevel|solanamainnet|6GvjVhqfmtCiVJ8g3K4kZxM2AjznUf26MWgfTkDQQCk3
+    decimals: 18
+    name: Paxos Gold
+    scale: 1
+    standard: EvmHypCollateral
+    symbol: PAXG
+    tokenType: collateral
+  - addressOrDenom: 6GvjVhqfmtCiVJ8g3K4kZxM2AjznUf26MWgfTkDQQCk3
+    chainName: solanamainnet
+    collateralAddressOrDenom: 5GgRAEmv8ZxF2PR5hY72Qs5x1bnQ6UK2RbTPoqJ3wSwW
+    connections:
+      - token: aleo|aleo|hyp_warp_token_paxg_v2.aleo/aleo1q5f0ynjrecl68as7ytr9sphwetcmkg06473ez6g7dtu7supsmsgs2a7jz8
+      - token: ethereum|ethereum|0x83cb5e5744090e7FE871c6B735732161cB998B0c
+    decimals: 6
+    name: Paxos Gold
+    scale: 1000000000000
+    standard: SealevelHypCollateral
+    symbol: PAXG
+    tokenType: collateral
