@@ -1,0 +1,34 @@
+base:
+  hook: "0xAcbB2B0251403aFCFF227711b406eFfAFcE136A2" # 0.01 USDC minimum; router.hook() at Base block 67736110
+  interchainSecurityModule:
+    modules:
+      - owner: "0x60Cc386C85717CB51C2827A75e14826883dF5da4"
+        paused: false
+        type: pausableIsm
+      - duration: "86400"
+        maxCapacity: "86400000000" # 86,400 USDC at 6 decimals; 1 USDC/s refill
+        owner: "0xa7ECcdb9Be08178f896c26b7BbD8C3D4E844d9Ba"
+        type: rateLimitedIsm
+      - type: defaultIsm
+    threshold: 3
+    type: staticAggregationIsm
+  owner: "0xa7ECcdb9Be08178f896c26b7BbD8C3D4E844d9Ba"
+  token: "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
+  type: collateral
+collect:
+  hook: "0xCeafc098e5c3c7768b9229Be2FEC275862A81Abd" # 0.01 USDC minimum; router.hook() at Collect block 1644182
+  interchainSecurityModule:
+    modules:
+      - owner: "0x60Cc386C85717CB51C2827A75e14826883dF5da4"
+        paused: false
+        type: pausableIsm
+      - duration: "86400"
+        maxCapacity: "86400000000" # 86,400 USDC at 6 decimals; 1 USDC/s refill
+        owner: "0xa7ECcdb9Be08178f896c26b7BbD8C3D4E844d9Ba"
+        type: rateLimitedIsm
+      - type: defaultIsm
+    threshold: 3
+    type: staticAggregationIsm
+  owner: "0xa7ECcdb9Be08178f896c26b7BbD8C3D4E844d9Ba"
+  token: "0x9c44E6b8F0dB517C2c3a0478caaC5349b614F912"
+  type: collateralFiat
