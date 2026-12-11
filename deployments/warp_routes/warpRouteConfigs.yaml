@@ -4571,6 +4571,26 @@ HOLO/bsc-solanamainnet:
       scale: 1000000000
       standard: SealevelHypSynthetic
       symbol: HOLO
+HYPE/aleo:
+  tokens:
+    - addressOrDenom: hyp_warp_token_hype_v2.aleo/aleo1yeqvhzckxdgtcg89rh3tvnfue22t5ug3tfn4zncvwdfvgychcvrqgjfauq
+      chainName: aleo
+      connections:
+        - token: ethereum|hyperevm|0x6f68c337ADDA29a52a346d6c66111e3AEF62f003
+      decimals: 18
+      name: Hyperliquid
+      standard: AleoHypSynthetic
+      symbol: HYPE
+      tokenType: synthetic
+    - addressOrDenom: "0x6f68c337ADDA29a52a346d6c66111e3AEF62f003"
+      chainName: hyperevm
+      connections:
+        - token: aleo|aleo|hyp_warp_token_hype_v2.aleo/aleo1yeqvhzckxdgtcg89rh3tvnfue22t5ug3tfn4zncvwdfvgychcvrqgjfauq
+      decimals: 18
+      name: Hyperliquid
+      standard: EvmHypNative
+      symbol: HYPE
+      tokenType: native
 HYPE/mantra:
   tokens:
     - addressOrDenom: "0xA10bCe7B3F13f8846611bdac36EF5972069ce7d8"
@@ -6128,6 +6148,43 @@ ORCA/eclipsemainnet-solanamainnet:
       name: Orca
       standard: SealevelHypCollateral
       symbol: ORCA
+PAXG/aleo:
+  tokens:
+    - addressOrDenom: hyp_warp_token_paxg_v2.aleo/aleo1q5f0ynjrecl68as7ytr9sphwetcmkg06473ez6g7dtu7supsmsgs2a7jz8
+      chainName: aleo
+      connections:
+        - token: ethereum|ethereum|0x83cb5e5744090e7FE871c6B735732161cB998B0c
+        - token: sealevel|solanamainnet|6GvjVhqfmtCiVJ8g3K4kZxM2AjznUf26MWgfTkDQQCk3
+      decimals: 18
+      name: Paxos Gold
+      scale: 1
+      standard: AleoHypSynthetic
+      symbol: PAXG
+      tokenType: synthetic
+    - addressOrDenom: "0x83cb5e5744090e7FE871c6B735732161cB998B0c"
+      chainName: ethereum
+      collateralAddressOrDenom: "0x45804880De22913dAFE09f4980848ECE6EcbAf78"
+      connections:
+        - token: aleo|aleo|hyp_warp_token_paxg_v2.aleo/aleo1q5f0ynjrecl68as7ytr9sphwetcmkg06473ez6g7dtu7supsmsgs2a7jz8
+        - token: sealevel|solanamainnet|6GvjVhqfmtCiVJ8g3K4kZxM2AjznUf26MWgfTkDQQCk3
+      decimals: 18
+      name: Paxos Gold
+      scale: 1
+      standard: EvmHypCollateral
+      symbol: PAXG
+      tokenType: collateral
+    - addressOrDenom: 6GvjVhqfmtCiVJ8g3K4kZxM2AjznUf26MWgfTkDQQCk3
+      chainName: solanamainnet
+      collateralAddressOrDenom: 5GgRAEmv8ZxF2PR5hY72Qs5x1bnQ6UK2RbTPoqJ3wSwW
+      connections:
+        - token: aleo|aleo|hyp_warp_token_paxg_v2.aleo/aleo1q5f0ynjrecl68as7ytr9sphwetcmkg06473ez6g7dtu7supsmsgs2a7jz8
+        - token: ethereum|ethereum|0x83cb5e5744090e7FE871c6B735732161cB998B0c
+      decimals: 6
+      name: Paxos Gold
+      scale: 1000000000000
+      standard: SealevelHypCollateral
+      symbol: PAXG
+      tokenType: collateral
 PAXG/arbitrum-ethereum:
   tokens:
     - addressOrDenom: "0xE7eFb127249Ec17B484B5Bb0Ea5f79A14A6d0721"
@@ -6602,6 +6659,27 @@ Pnut/solanamainnet-soon:
       name: Peanut the Squirrel
       standard: SealevelHypSynthetic
       symbol: Pnut
+QQQx/aleo:
+  tokens:
+    - addressOrDenom: hyp_warp_token_qqqx_v2.aleo/aleo1w0lw3tc99ydaxnqpu2qsuggymghcgjn5gsaejfzkj2hcqe962cpswp0f3s
+      chainName: aleo
+      connections:
+        - token: sealevel|solanamainnet|76W1eyUSkWRm5H1HGhjFmminfozm36h9FyhrgGiBt3ej
+      decimals: 8
+      name: Nasdaq xStock
+      standard: AleoHypSynthetic
+      symbol: QQQx
+      tokenType: synthetic
+    - addressOrDenom: 76W1eyUSkWRm5H1HGhjFmminfozm36h9FyhrgGiBt3ej
+      chainName: solanamainnet
+      collateralAddressOrDenom: Xs8S1uUs1zvS2p7iwtsG3b6fkhpvmwz4GYU3gWAmWHZ
+      connections:
+        - token: aleo|aleo|hyp_warp_token_qqqx_v2.aleo/aleo1w0lw3tc99ydaxnqpu2qsuggymghcgjn5gsaejfzkj2hcqe962cpswp0f3s
+      decimals: 8
+      name: Nasdaq xStock
+      standard: SealevelHypCollateral
+      symbol: QQQx
+      tokenType: collateral
 QUILL/eni:
   tokens:
     - addressOrDenom: "0x754587e5704B5aCecEA6d5d60fDE65BAAe97b8d6"
@@ -7286,6 +7364,27 @@ SPORE/solanamainnet-soon:
       name: SPORE
       standard: SealevelHypSynthetic
       symbol: SPORE
+SPYx/aleo:
+  tokens:
+    - addressOrDenom: hyp_warp_token_spyx_v2.aleo/aleo15y8kuvujxgpy6qc8vwnmznrsmcmrrwmtc2dly3axh6n7xcsvyuqsx023cq
+      chainName: aleo
+      connections:
+        - token: sealevel|solanamainnet|FM8j1SVAAqFq7wbjdqXZ3QoyavGdhT1Khs4PWsSRB98f
+      decimals: 8
+      name: SP500 xStock
+      standard: AleoHypSynthetic
+      symbol: SPYx
+      tokenType: synthetic
+    - addressOrDenom: FM8j1SVAAqFq7wbjdqXZ3QoyavGdhT1Khs4PWsSRB98f
+      chainName: solanamainnet
+      collateralAddressOrDenom: XsoCS1TfEyfFhfvj8EtZ528L3CaKBDBRqRapnBbDF2W
+      connections:
+        - token: aleo|aleo|hyp_warp_token_spyx_v2.aleo/aleo15y8kuvujxgpy6qc8vwnmznrsmcmrrwmtc2dly3axh6n7xcsvyuqsx023cq
+      decimals: 8
+      name: SP500 xStock
+      standard: SealevelHypCollateral
+      symbol: SPYx
+      tokenType: collateral
 SUPR/base-ethereum-ink-optimism-superseed:
   tokens:
     - addressOrDenom: "0x458BDDd0793fe4f70912535f172466a5473f2e77"
@@ -8019,6 +8118,27 @@ TRUMP/starknet:
       name: OFFICIAL TRUMP
       standard: StarknetHypSynthetic
       symbol: TRUMP
+TSLAx/aleo:
+  tokens:
+    - addressOrDenom: hyp_warp_token_tslax_v2.aleo/aleo13k5m389kq0hakxdftww02gd9ndd6kwfcl8rea5ga4v8w0n7j4vrq8tnwv8
+      chainName: aleo
+      connections:
+        - token: sealevel|solanamainnet|FXrbvYWdB2v7EBNi5kprVJAonSsW1bNhLvud5UMRmZri
+      decimals: 8
+      name: Tesla xStock
+      standard: AleoHypSynthetic
+      symbol: TSLAx
+      tokenType: synthetic
+    - addressOrDenom: FXrbvYWdB2v7EBNi5kprVJAonSsW1bNhLvud5UMRmZri
+      chainName: solanamainnet
+      collateralAddressOrDenom: XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB
+      connections:
+        - token: aleo|aleo|hyp_warp_token_tslax_v2.aleo/aleo13k5m389kq0hakxdftww02gd9ndd6kwfcl8rea5ga4v8w0n7j4vrq8tnwv8
+      decimals: 8
+      name: Tesla xStock
+      standard: SealevelHypCollateral
+      symbol: TSLAx
+      tokenType: collateral
 TURTLE/ethereum-linea:
   tokens:
     - addressOrDenom: "0x15dE2C58FCF168bf9bB8860ab6EA10e1670C5D4c"
