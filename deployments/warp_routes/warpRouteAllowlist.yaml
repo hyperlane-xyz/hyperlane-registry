@@ -3,6 +3,7 @@
 # `warpRouteIds` must be an array; `null` is invalid
 # An empty array adds no bridge-only routes; statically configured swap routes remain included
 # Load failures use the last-known-good allowlist or the engine's built-in fallback
+# Entries with notices use { id, notices }; blocksTransfer controls behavior, severity controls styling.
 warpRouteIds:
   # TIA routes
   - TIA/eclipsemainnet-stride
@@ -46,11 +47,35 @@ warpRouteIds:
   - USDC/lumia
   - USDC/matchain
   - USDC/paradex
+  - id: USDC/igra
+    notices:
+      - blocksTransfer: false
+        message: This route uses custom [contracts](https://igra-labs.gitbook.io/igralabs-docs/for-developers/hyperlane-bridge-security) maintained by the Igra team.
+        severity: info
   - USDC/lukso
+
+  # USDS routes
+  - id: USDS/ethereum-igra
+    notices:
+      - blocksTransfer: false
+        message: This route uses custom [contracts](https://igra-labs.gitbook.io/igralabs-docs/for-developers/hyperlane-bridge-security) maintained by the Igra team.
+        severity: info
+
+  # USDe routes
+  - id: USDe/igra
+    notices:
+      - blocksTransfer: false
+        message: This route uses custom [contracts](https://igra-labs.gitbook.io/igralabs-docs/for-developers/hyperlane-bridge-security) maintained by the Igra team.
+        severity: info
 
   # USDT routes
   - USDT/ethereum-hyperevm
   - USDT/ethereum-inevm
+  - id: USDT/ethereum-igra
+    notices:
+      - blocksTransfer: false
+        message: This route uses custom [contracts](https://igra-labs.gitbook.io/igralabs-docs/for-developers/hyperlane-bridge-security) maintained by the Igra team.
+        severity: info
   - USDT/ethereum-lumiaprism
   - USDT/ethereum-viction
   - USDT/matchain
@@ -62,6 +87,27 @@ warpRouteIds:
   # oXAUT routes
   - oXAUT/production
 
+  # IKAS routes
+  - id: IKAS/igra
+    notices:
+      - blocksTransfer: false
+        message: This route uses custom [contracts](https://igra-labs.gitbook.io/igralabs-docs/for-developers/hyperlane-bridge-security) maintained by the Igra team.
+        severity: info
+
+  # IGRA routes
+  - id: IGRA/igra
+    notices:
+      - blocksTransfer: false
+        message: This route uses custom [contracts](https://igra-labs.gitbook.io/igralabs-docs/for-developers/hyperlane-bridge-security) maintained by the Igra team.
+        severity: info
+
+  # TIBBIR routes
+  - id: TIBBIR/igra
+    notices:
+      - blocksTransfer: false
+        message: This route uses custom [contracts](https://igra-labs.gitbook.io/igralabs-docs/for-developers/hyperlane-bridge-security) maintained by the Igra team.
+        severity: info
+
   # INJ routes
   - INJ/inevm-injective
 
@@ -70,6 +116,11 @@ warpRouteIds:
   - SOL/solanamainnet-soon
   - SOL/hyperevm-solanamainnet
   - SOL/solanamainnet-sonicsvm
+  - id: SOL/igra
+    notices:
+      - blocksTransfer: false
+        message: This route uses custom [contracts](https://igra-labs.gitbook.io/igralabs-docs/for-developers/hyperlane-bridge-security) maintained by the Igra team.
+        severity: info
 
   # ezSOL routes
   - EZSOL/eclipsemainnet-solanamainnet
@@ -80,6 +131,20 @@ warpRouteIds:
   # WBTC routes
   - WBTC/eclipsemainnet-ethereum
   - WBTC/coti-ethereum
+
+  # CBBTC routes
+  - id: CBBTC/igra
+    notices:
+      - blocksTransfer: false
+        message: This route uses custom [contracts](https://igra-labs.gitbook.io/igralabs-docs/for-developers/hyperlane-bridge-security) maintained by the Igra team.
+        severity: info
+
+  # wstETH routes
+  - id: WSTETH/igra
+    notices:
+      - blocksTransfer: false
+        message: This route uses custom [contracts](https://igra-labs.gitbook.io/igralabs-docs/for-developers/hyperlane-bridge-security) maintained by the Igra team.
+        severity: info
 
   # ORCA routes
   - ORCA/eclipsemainnet-solanamainnet
@@ -109,6 +174,7 @@ warpRouteIds:
   - TURTLE/ethereum-linea
 
   # jitoSOL
+  - jitoSOL/aleo
   - jitoSOL/eclipsemainnet-solanamainnet
 
   # rstETH routes
@@ -116,6 +182,11 @@ warpRouteIds:
 
   # WETH routes
   - WETH/artela-base
+  - id: WETH/ethereum-igra
+    notices:
+      - blocksTransfer: false
+        message: This route uses custom [contracts](https://igra-labs.gitbook.io/igralabs-docs/for-developers/hyperlane-bridge-security) maintained by the Igra team.
+        severity: info
 
   # fastUSD routes
   - FASTUSD/ethereum-sei
@@ -390,15 +461,20 @@ warpRouteIds:
   - USAD/aleo
   - SOL/aleo
   - WBTC/aleo
+  - ZEC/aleo
+  - USDG/aleo
+  - HYPE/aleo
+  - NVDAx/aleo
+  - PAXG/aleo
+  - QQQx/aleo
+  - SPYx/aleo
+  - TSLAx/aleo
 
   # paradex
   - DIME/paradex
 
   # NEX routes
   - NEX/bsc
-
-  # Nesa routes
-  - NES/bsc
 
   # rise
   - RISE/bsc-ethereum

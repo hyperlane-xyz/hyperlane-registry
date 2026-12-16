@@ -20,6 +20,30 @@
       name: OnePiece
       standard: EvmHypSynthetic
       symbol: 1Piece
+ADX/bsc-ethereum:
+  tokens:
+    - addressOrDenom: "0x3db228c4A52093b82CE51059741436f88A594bE9"
+      chainName: bsc
+      coinGeckoId: adex
+      collateralAddressOrDenom: "0x6bfF4Fb161347ad7de4A625AE5aa3A1CA7077819"
+      connections:
+        - token: ethereum|ethereum|0x3db228c4A52093b82CE51059741436f88A594bE9
+      decimals: 18
+      logoURI: /deployments/warp_routes/ADX/logo.svg
+      name: AdEx Network
+      standard: EvmHypCollateral
+      symbol: ADX
+    - addressOrDenom: "0x3db228c4A52093b82CE51059741436f88A594bE9"
+      chainName: ethereum
+      coinGeckoId: adex
+      collateralAddressOrDenom: "0xADE00C28244d5CE17D72E40330B1c318cD12B7c3"
+      connections:
+        - token: ethereum|bsc|0x3db228c4A52093b82CE51059741436f88A594bE9
+      decimals: 18
+      logoURI: /deployments/warp_routes/ADX/logo.svg
+      name: AdEx Network
+      standard: EvmHypCollateral
+      symbol: ADX
 AIXBT/base-form:
   tokens:
     - addressOrDenom: "0xa6536c88A7f86d2b189c58A5a19BF5F03241d6A0"
@@ -852,6 +876,8 @@ CROSS/moonpay:
         - token: ethereum|ethereum|0xeB1b48b238E15A62e1858a601B6BfFdf41163AE3
         - token: ethereum|katana|0x0b51aFdd3F43446a621C555B16A1cb781D8443Ad
         - token: ethereum|polygon|0x766A80a7a6BBA555731DC1726DB5BFa030631270
+        - token: ethereum|arc|0x91c3FFE1E85a21B94Ac45A50DD4ccC666f572f05
+        - token: ethereum|robinhood|0x0179d2f23E86ac42Cc83d0E3BfE73e835f75e3E9
       decimals: 6
       logoURI: /deployments/warp_routes/USDC/logo.svg
       name: USD Coin
@@ -875,6 +901,8 @@ CROSS/moonpay:
         - token: ethereum|ethereum|0xeB1b48b238E15A62e1858a601B6BfFdf41163AE3
         - token: ethereum|katana|0x0b51aFdd3F43446a621C555B16A1cb781D8443Ad
         - token: ethereum|polygon|0x766A80a7a6BBA555731DC1726DB5BFa030631270
+        - token: ethereum|arc|0x91c3FFE1E85a21B94Ac45A50DD4ccC666f572f05
+        - token: ethereum|robinhood|0x0179d2f23E86ac42Cc83d0E3BfE73e835f75e3E9
       decimals: 6
       logoURI: /deployments/warp_routes/USDC/logo.svg
       name: USD Coin
@@ -898,6 +926,8 @@ CROSS/moonpay:
         - token: ethereum|ethereum|0xeB1b48b238E15A62e1858a601B6BfFdf41163AE3
         - token: ethereum|katana|0x0b51aFdd3F43446a621C555B16A1cb781D8443Ad
         - token: ethereum|polygon|0x766A80a7a6BBA555731DC1726DB5BFa030631270
+        - token: ethereum|arc|0x91c3FFE1E85a21B94Ac45A50DD4ccC666f572f05
+        - token: ethereum|robinhood|0x0179d2f23E86ac42Cc83d0E3BfE73e835f75e3E9
       decimals: 18
       logoURI: /deployments/warp_routes/USDC/logo.svg
       name: USD Coin
@@ -924,6 +954,8 @@ CROSS/moonpay:
         - token: ethereum|ethereum|0xeB1b48b238E15A62e1858a601B6BfFdf41163AE3
         - token: ethereum|katana|0x0b51aFdd3F43446a621C555B16A1cb781D8443Ad
         - token: ethereum|polygon|0x766A80a7a6BBA555731DC1726DB5BFa030631270
+        - token: ethereum|arc|0x91c3FFE1E85a21B94Ac45A50DD4ccC666f572f05
+        - token: ethereum|robinhood|0x0179d2f23E86ac42Cc83d0E3BfE73e835f75e3E9
       decimals: 6
       logoURI: /deployments/warp_routes/ctUSD/logo.svg
       name: Citrea USD
@@ -947,6 +979,8 @@ CROSS/moonpay:
         - token: ethereum|ethereum|0xeB1b48b238E15A62e1858a601B6BfFdf41163AE3
         - token: ethereum|katana|0x0b51aFdd3F43446a621C555B16A1cb781D8443Ad
         - token: ethereum|polygon|0x766A80a7a6BBA555731DC1726DB5BFa030631270
+        - token: ethereum|arc|0x91c3FFE1E85a21B94Ac45A50DD4ccC666f572f05
+        - token: ethereum|robinhood|0x0179d2f23E86ac42Cc83d0E3BfE73e835f75e3E9
       decimals: 6
       logoURI: /deployments/warp_routes/USDC/logo.svg
       name: USD Coin
@@ -970,6 +1004,8 @@ CROSS/moonpay:
         - token: ethereum|ethereum|0xeB1b48b238E15A62e1858a601B6BfFdf41163AE3
         - token: ethereum|katana|0x0b51aFdd3F43446a621C555B16A1cb781D8443Ad
         - token: ethereum|polygon|0x766A80a7a6BBA555731DC1726DB5BFa030631270
+        - token: ethereum|arc|0x91c3FFE1E85a21B94Ac45A50DD4ccC666f572f05
+        - token: ethereum|robinhood|0x0179d2f23E86ac42Cc83d0E3BfE73e835f75e3E9
       decimals: 6
       logoURI: /deployments/warp_routes/USDC/logo.svg
       name: Vault Bridge USDC
@@ -993,6 +1029,8 @@ CROSS/moonpay:
         - token: ethereum|ethereum|0xeB1b48b238E15A62e1858a601B6BfFdf41163AE3
         - token: ethereum|katana|0x0b51aFdd3F43446a621C555B16A1cb781D8443Ad
         - token: ethereum|polygon|0x766A80a7a6BBA555731DC1726DB5BFa030631270
+        - token: ethereum|arc|0x91c3FFE1E85a21B94Ac45A50DD4ccC666f572f05
+        - token: ethereum|robinhood|0x0179d2f23E86ac42Cc83d0E3BfE73e835f75e3E9
       decimals: 6
       logoURI: /deployments/warp_routes/USDC/logo.svg
       name: USD Coin
@@ -1016,6 +1054,8 @@ CROSS/moonpay:
         - token: ethereum|ethereum|0xeB1b48b238E15A62e1858a601B6BfFdf41163AE3
         - token: ethereum|katana|0x0b51aFdd3F43446a621C555B16A1cb781D8443Ad
         - token: ethereum|polygon|0x766A80a7a6BBA555731DC1726DB5BFa030631270
+        - token: ethereum|arc|0x91c3FFE1E85a21B94Ac45A50DD4ccC666f572f05
+        - token: ethereum|robinhood|0x0179d2f23E86ac42Cc83d0E3BfE73e835f75e3E9
       decimals: 6
       logoURI: /deployments/warp_routes/XO/logo.png
       name: XO Cash
@@ -1039,6 +1079,8 @@ CROSS/moonpay:
         - token: ethereum|ethereum|0xeB1b48b238E15A62e1858a601B6BfFdf41163AE3
         - token: ethereum|katana|0x0b51aFdd3F43446a621C555B16A1cb781D8443Ad
         - token: ethereum|polygon|0x766A80a7a6BBA555731DC1726DB5BFa030631270
+        - token: ethereum|arc|0x91c3FFE1E85a21B94Ac45A50DD4ccC666f572f05
+        - token: ethereum|robinhood|0x0179d2f23E86ac42Cc83d0E3BfE73e835f75e3E9
       decimals: 6
       logoURI: /deployments/warp_routes/USDT/logo.svg
       name: USD₮0
@@ -1062,6 +1104,8 @@ CROSS/moonpay:
         - token: ethereum|ethereum|0xeB1b48b238E15A62e1858a601B6BfFdf41163AE3
         - token: ethereum|katana|0x0b51aFdd3F43446a621C555B16A1cb781D8443Ad
         - token: ethereum|polygon|0x766A80a7a6BBA555731DC1726DB5BFa030631270
+        - token: ethereum|arc|0x91c3FFE1E85a21B94Ac45A50DD4ccC666f572f05
+        - token: ethereum|robinhood|0x0179d2f23E86ac42Cc83d0E3BfE73e835f75e3E9
       decimals: 6
       logoURI: /deployments/warp_routes/USDT/logo.svg
       name: Tether USD
@@ -1085,6 +1129,8 @@ CROSS/moonpay:
         - token: ethereum|ethereum|0xeB1b48b238E15A62e1858a601B6BfFdf41163AE3
         - token: ethereum|katana|0x0b51aFdd3F43446a621C555B16A1cb781D8443Ad
         - token: ethereum|polygon|0x766A80a7a6BBA555731DC1726DB5BFa030631270
+        - token: ethereum|arc|0x91c3FFE1E85a21B94Ac45A50DD4ccC666f572f05
+        - token: ethereum|robinhood|0x0179d2f23E86ac42Cc83d0E3BfE73e835f75e3E9
       decimals: 18
       logoURI: /deployments/warp_routes/USDT/logo.svg
       name: Tether USD
@@ -1111,6 +1157,8 @@ CROSS/moonpay:
         - token: ethereum|bsc|0x050dcc964BCA53eF1A98A2347995cabC73cE25b9
         - token: ethereum|katana|0x0b51aFdd3F43446a621C555B16A1cb781D8443Ad
         - token: ethereum|polygon|0x766A80a7a6BBA555731DC1726DB5BFa030631270
+        - token: ethereum|arc|0x91c3FFE1E85a21B94Ac45A50DD4ccC666f572f05
+        - token: ethereum|robinhood|0x0179d2f23E86ac42Cc83d0E3BfE73e835f75e3E9
       decimals: 6
       logoURI: /deployments/warp_routes/USDT/logo.svg
       name: Tether USD
@@ -1134,6 +1182,8 @@ CROSS/moonpay:
         - token: ethereum|bsc|0x050dcc964BCA53eF1A98A2347995cabC73cE25b9
         - token: ethereum|ethereum|0xeB1b48b238E15A62e1858a601B6BfFdf41163AE3
         - token: ethereum|polygon|0x766A80a7a6BBA555731DC1726DB5BFa030631270
+        - token: ethereum|arc|0x91c3FFE1E85a21B94Ac45A50DD4ccC666f572f05
+        - token: ethereum|robinhood|0x0179d2f23E86ac42Cc83d0E3BfE73e835f75e3E9
       decimals: 6
       logoURI: /deployments/warp_routes/USDT/logo.svg
       name: Vault Bridge USDT
@@ -1157,11 +1207,65 @@ CROSS/moonpay:
         - token: ethereum|bsc|0x050dcc964BCA53eF1A98A2347995cabC73cE25b9
         - token: ethereum|ethereum|0xeB1b48b238E15A62e1858a601B6BfFdf41163AE3
         - token: ethereum|katana|0x0b51aFdd3F43446a621C555B16A1cb781D8443Ad
+        - token: ethereum|arc|0x91c3FFE1E85a21B94Ac45A50DD4ccC666f572f05
+        - token: ethereum|robinhood|0x0179d2f23E86ac42Cc83d0E3BfE73e835f75e3E9
       decimals: 6
       logoURI: /deployments/warp_routes/USDT/logo.svg
       name: USDT0
       standard: EvmHypCrossCollateralRouter
       symbol: USDT0
+    - addressOrDenom: "0x91c3FFE1E85a21B94Ac45A50DD4ccC666f572f05"
+      chainName: arc
+      coinGeckoId: usd-coin
+      collateralAddressOrDenom: "0x3600000000000000000000000000000000000000"
+      connections:
+        - token: ethereum|arbitrum|0xeBC079D41C41a0ef7e54aa7Af867df9a621C9bE0
+        - token: ethereum|base|0x253821543C24623ecD3ceBCEd704359AF16CF38f
+        - token: ethereum|bsc|0x6E66a10Ce72fBdFA45Ab7de3693321246E254123
+        - token: ethereum|citrea|0x2bef59e84615371304bd731601f6344F5F304504
+        - token: ethereum|ethereum|0xA9C9a8FB36Ce3e5ffBAC3757dA7141262723541F
+        - token: ethereum|katana|0x936e8A1fBD8317Be59A9B8924a300993c8Bf7ce6
+        - token: ethereum|polygon|0x28a96f9928dB06317356caACd5641C4Fde4424C7
+        - token: sealevel|solanamainnet|HW9NfLGo6YMoM6o5auTvn5h26tWJPpsroUDfGFwvsQsU
+        - token: ethereum|arbitrum|0x75a9297db5F0349fd1d6f4030953Fe17175e06d4
+        - token: ethereum|base|0x7abBb4ea8a5895127500CF0C15830C9Eb9f61F96
+        - token: ethereum|bsc|0x050dcc964BCA53eF1A98A2347995cabC73cE25b9
+        - token: ethereum|ethereum|0xeB1b48b238E15A62e1858a601B6BfFdf41163AE3
+        - token: ethereum|katana|0x0b51aFdd3F43446a621C555B16A1cb781D8443Ad
+        - token: ethereum|polygon|0x766A80a7a6BBA555731DC1726DB5BFa030631270
+        - token: ethereum|robinhood|0x0179d2f23E86ac42Cc83d0E3BfE73e835f75e3E9
+      decimals: 6
+      logoURI: /deployments/warp_routes/USDC/logo.svg
+      name: USDC
+      standard: EvmHypCrossCollateralRouter
+      symbol: USDC
+      tokenType: crossCollateral
+    - addressOrDenom: "0x0179d2f23E86ac42Cc83d0E3BfE73e835f75e3E9"
+      chainName: robinhood
+      coinGeckoId: global-dollar
+      collateralAddressOrDenom: "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168"
+      connections:
+        - token: ethereum|arbitrum|0xeBC079D41C41a0ef7e54aa7Af867df9a621C9bE0
+        - token: ethereum|base|0x253821543C24623ecD3ceBCEd704359AF16CF38f
+        - token: ethereum|bsc|0x6E66a10Ce72fBdFA45Ab7de3693321246E254123
+        - token: ethereum|citrea|0x2bef59e84615371304bd731601f6344F5F304504
+        - token: ethereum|ethereum|0xA9C9a8FB36Ce3e5ffBAC3757dA7141262723541F
+        - token: ethereum|katana|0x936e8A1fBD8317Be59A9B8924a300993c8Bf7ce6
+        - token: ethereum|polygon|0x28a96f9928dB06317356caACd5641C4Fde4424C7
+        - token: sealevel|solanamainnet|HW9NfLGo6YMoM6o5auTvn5h26tWJPpsroUDfGFwvsQsU
+        - token: ethereum|arbitrum|0x75a9297db5F0349fd1d6f4030953Fe17175e06d4
+        - token: ethereum|base|0x7abBb4ea8a5895127500CF0C15830C9Eb9f61F96
+        - token: ethereum|bsc|0x050dcc964BCA53eF1A98A2347995cabC73cE25b9
+        - token: ethereum|ethereum|0xeB1b48b238E15A62e1858a601B6BfFdf41163AE3
+        - token: ethereum|katana|0x0b51aFdd3F43446a621C555B16A1cb781D8443Ad
+        - token: ethereum|polygon|0x766A80a7a6BBA555731DC1726DB5BFa030631270
+        - token: ethereum|arc|0x91c3FFE1E85a21B94Ac45A50DD4ccC666f572f05
+      decimals: 6
+      logoURI: /deployments/warp_routes/USDG/logo.svg
+      name: Global Dollar
+      standard: EvmHypCrossCollateralRouter
+      symbol: USDG
+      tokenType: crossCollateral
 CROSS/moonpay-localbridge-usdt:
   tokens:
     - addressOrDenom: "0xD171C42548c185605BD157AbF427bBc965DE8d81"
@@ -2536,6 +2640,29 @@ ETH/ethereum-radix:
       name: Hyperlane Ether
       standard: RadixHypSynthetic
       symbol: hETH
+ETH/ethereum-turkchain:
+  tokens:
+    - addressOrDenom: "0xD13d97C537620ed5762343B78534c7581ED3a2fC"
+      chainName: ethereum
+      coinGeckoId: ethereum
+      connections:
+        - token: ethereum|turkchain|0xBf9569B06bCb6ccF776302b0697c79B8407d8e3f
+      decimals: 18
+      logoURI: /deployments/warp_routes/ETH/logo.svg
+      name: Ether
+      standard: EvmHypNative
+      symbol: ETH
+      tokenType: native
+    - addressOrDenom: "0xBf9569B06bCb6ccF776302b0697c79B8407d8e3f"
+      chainName: turkchain
+      connections:
+        - token: ethereum|ethereum|0xD13d97C537620ed5762343B78534c7581ED3a2fC
+      decimals: 18
+      logoURI: /deployments/warp_routes/ETH/logo.svg
+      name: Ethereum
+      standard: EvmHypSynthetic
+      symbol: ETH
+      tokenType: synthetic
 ETH/ethereum-vana:
   tokens:
     - addressOrDenom: "0x3e6Dba802d62aba2361Dd632fbC9f547AA6789aE"
@@ -2723,11 +2850,13 @@ ETH/viction:
         - token: ethereum|ethereum|0x7DCA030594C6695fc24b874917d0beAA38715639
         - token: ethereum|optimism|0xEF096995d7C4FE68abF9C96042521A61bEdd596D
         - token: ethereum|viction|0x182e8d7c5f1b06201b102123fc7df0eaeb445a7b
+        - token: ethereum|robinhood|0x4000b76E3d95947DdA57C20B42bD20b70deCD522
       decimals: 18
       logoURI: /deployments/warp_routes/ETH/logo.svg
       name: Ether
       standard: EvmHypNative
       symbol: ETH
+      tokenType: native
     - addressOrDenom: "0xD3b9dDaC349E808B07845e01bae3Bf3464FB45b3"
       chainName: base
       coinGeckoId: ethereum
@@ -2736,11 +2865,13 @@ ETH/viction:
         - token: ethereum|ethereum|0x7DCA030594C6695fc24b874917d0beAA38715639
         - token: ethereum|optimism|0xEF096995d7C4FE68abF9C96042521A61bEdd596D
         - token: ethereum|viction|0x182e8d7c5f1b06201b102123fc7df0eaeb445a7b
+        - token: ethereum|robinhood|0x4000b76E3d95947DdA57C20B42bD20b70deCD522
       decimals: 18
       logoURI: /deployments/warp_routes/ETH/logo.svg
       name: Ether
       standard: EvmHypNative
       symbol: ETH
+      tokenType: native
     - addressOrDenom: "0x7DCA030594C6695fc24b874917d0beAA38715639"
       chainName: ethereum
       coinGeckoId: ethereum
@@ -2749,11 +2880,13 @@ ETH/viction:
         - token: ethereum|base|0xD3b9dDaC349E808B07845e01bae3Bf3464FB45b3
         - token: ethereum|optimism|0xEF096995d7C4FE68abF9C96042521A61bEdd596D
         - token: ethereum|viction|0x182e8d7c5f1b06201b102123fc7df0eaeb445a7b
+        - token: ethereum|robinhood|0x4000b76E3d95947DdA57C20B42bD20b70deCD522
       decimals: 18
       logoURI: /deployments/warp_routes/ETH/logo.svg
       name: Ether
       standard: EvmHypNative
       symbol: ETH
+      tokenType: native
     - addressOrDenom: "0xEF096995d7C4FE68abF9C96042521A61bEdd596D"
       chainName: optimism
       coinGeckoId: ethereum
@@ -2762,11 +2895,13 @@ ETH/viction:
         - token: ethereum|base|0xD3b9dDaC349E808B07845e01bae3Bf3464FB45b3
         - token: ethereum|ethereum|0x7DCA030594C6695fc24b874917d0beAA38715639
         - token: ethereum|viction|0x182e8d7c5f1b06201b102123fc7df0eaeb445a7b
+        - token: ethereum|robinhood|0x4000b76E3d95947DdA57C20B42bD20b70deCD522
       decimals: 18
       logoURI: /deployments/warp_routes/ETH/logo.svg
       name: Ether
       standard: EvmHypNative
       symbol: ETH
+      tokenType: native
     - addressOrDenom: "0x182e8d7c5f1b06201b102123fc7df0eaeb445a7b"
       chainName: viction
       connections:
@@ -2774,11 +2909,28 @@ ETH/viction:
         - token: ethereum|base|0xD3b9dDaC349E808B07845e01bae3Bf3464FB45b3
         - token: ethereum|ethereum|0x7DCA030594C6695fc24b874917d0beAA38715639
         - token: ethereum|optimism|0xEF096995d7C4FE68abF9C96042521A61bEdd596D
+        - token: ethereum|robinhood|0x4000b76E3d95947DdA57C20B42bD20b70deCD522
       decimals: 18
       logoURI: /deployments/warp_routes/ETH/logo.svg
-      name: Ethereum
+      name: ETH
       standard: EvmHypSynthetic
       symbol: ETH
+      tokenType: synthetic
+    - addressOrDenom: "0x4000b76E3d95947DdA57C20B42bD20b70deCD522"
+      chainName: robinhood
+      coinGeckoId: ethereum
+      connections:
+        - token: ethereum|arbitrum|0xbcDAA686CD93188527A6020ba3D75f926f9e3c92
+        - token: ethereum|base|0xD3b9dDaC349E808B07845e01bae3Bf3464FB45b3
+        - token: ethereum|ethereum|0x7DCA030594C6695fc24b874917d0beAA38715639
+        - token: ethereum|optimism|0xEF096995d7C4FE68abF9C96042521A61bEdd596D
+        - token: ethereum|viction|0x182e8d7c5f1b06201b102123fc7df0eaeb445a7b
+      decimals: 18
+      logoURI: /deployments/warp_routes/ETH/logo.svg
+      name: Ether
+      standard: EvmHypNative
+      symbol: ETH
+      tokenType: native
 ETHSTAGE/stage:
   tokens:
     - addressOrDenom: "0x5b4172Eed2886bC3623a9ed9CCC98DBE2832B7d2"
@@ -4419,6 +4571,29 @@ HOLO/bsc-solanamainnet:
       scale: 1000000000
       standard: SealevelHypSynthetic
       symbol: HOLO
+HYPE/aleo:
+  tokens:
+    - addressOrDenom: hyp_warp_token_hype_v2.aleo/aleo1yeqvhzckxdgtcg89rh3tvnfue22t5ug3tfn4zncvwdfvgychcvrqgjfauq
+      chainName: aleo
+      connections:
+        - token: ethereum|hyperevm|0x6f68c337ADDA29a52a346d6c66111e3AEF62f003
+      decimals: 18
+      logoURI: /deployments/warp_routes/HYPE/logo.svg
+      name: Hyperliquid
+      standard: AleoHypSynthetic
+      symbol: HYPE
+      tokenType: synthetic
+    - addressOrDenom: "0x6f68c337ADDA29a52a346d6c66111e3AEF62f003"
+      chainName: hyperevm
+      coinGeckoId: hyperliquid
+      connections:
+        - token: aleo|aleo|hyp_warp_token_hype_v2.aleo/aleo1yeqvhzckxdgtcg89rh3tvnfue22t5ug3tfn4zncvwdfvgychcvrqgjfauq
+      decimals: 18
+      logoURI: /deployments/warp_routes/HYPE/logo.svg
+      name: Hyperliquid
+      standard: EvmHypNative
+      symbol: HYPE
+      tokenType: native
 HYPE/mantra:
   tokens:
     - addressOrDenom: "0xA10bCe7B3F13f8846611bdac36EF5972069ce7d8"
@@ -4560,27 +4735,64 @@ HYPERSTAGE/arbitrum-base-bsc-ethereum-optimism:
       name: Hyperlane
       standard: EvmHypSynthetic
       symbol: HYPERSTAGE
+IGRA/igra:
+  tokens:
+    - addressOrDenom: "0x11b7A6899d7322b83a79B79a0cAdf76bfbe10189"
+      chainName: igra
+      coinGeckoId: igra
+      collateralAddressOrDenom: "0x093d77d397F8acCbaee0820345E9E700B1233cD1"
+      connections:
+        - token: ethereum|robinhood|0xfeb406c267De7C31CaDC4eBE5Ed171d739b05dCc
+      decimals: 18
+      logoURI: /deployments/warp_routes/IGRA/logo.png
+      name: Igra Token
+      standard: EvmHypCollateral
+      symbol: IGRA
+    - addressOrDenom: "0xfeb406c267De7C31CaDC4eBE5Ed171d739b05dCc"
+      chainName: robinhood
+      connections:
+        - token: ethereum|igra|0x11b7A6899d7322b83a79B79a0cAdf76bfbe10189
+      decimals: 18
+      logoURI: /deployments/warp_routes/IGRA/logo.png
+      name: Igra Token
+      standard: EvmHypSynthetic
+      symbol: IGRA
 IKAS/igra:
   tokens:
+    - addressOrDenom: "0xb76Eaa8b8779f377248D1E9ca78550B156F5F7FB"
+      chainName: ethereum
+      connections:
+        - token: ethereum|igra|0xeAC17188D29665f57e31a0d9808a9173B9d9d632
+        - token: ethereum|robinhood|0x6B3Cb599aEfee2515BCc9A2A0BFC9FCB6B8632E7
+      decimals: 18
+      logoURI: /deployments/warp_routes/IKAS/logo.svg
+      name: iKAS
+      standard: EvmHypSynthetic
+      symbol: iKAS
+      tokenType: synthetic
     - addressOrDenom: "0xeAC17188D29665f57e31a0d9808a9173B9d9d632"
       chainName: igra
       coinGeckoId: igra
       connections:
         - token: ethereum|ethereum|0xb76Eaa8b8779f377248D1E9ca78550B156F5F7FB
+        - token: ethereum|robinhood|0x6B3Cb599aEfee2515BCc9A2A0BFC9FCB6B8632E7
       decimals: 18
       logoURI: /deployments/warp_routes/IKAS/logo.svg
       name: iKAS
       standard: EvmHypNative
       symbol: iKAS
-    - addressOrDenom: "0xb76Eaa8b8779f377248D1E9ca78550B156F5F7FB"
-      chainName: ethereum
+      tokenType: native
+    - addressOrDenom: "0x6B3Cb599aEfee2515BCc9A2A0BFC9FCB6B8632E7"
+      chainName: robinhood
       connections:
+        - token: ethereum|ethereum|0xb76Eaa8b8779f377248D1E9ca78550B156F5F7FB
         - token: ethereum|igra|0xeAC17188D29665f57e31a0d9808a9173B9d9d632
       decimals: 18
       logoURI: /deployments/warp_routes/IKAS/logo.svg
       name: iKAS
       standard: EvmHypSynthetic
       symbol: iKAS
+      tokenType: synthetic
 INJ/inevm-injective:
   options:
     interchainFeeConstants:
@@ -5826,6 +6038,37 @@ NTN/holesky-piccadilly:
       name: Newton
       standard: EvmHypCollateral
       symbol: NTN
+NVDAx/aleo:
+  options:
+    sealevel:
+      altAddresses:
+        solanamainnet:
+          core: 5ekBEUUteGxnD2Ts5iaRtk2YNezG5YD12Kwap3StM9Zu
+          warpSpecific:
+            - sKsU35cPjc288gwhSg8otFnnMeZ957RdtFzMHDuPjfz
+  tokens:
+    - addressOrDenom: hyp_warp_token_nvdax_v2.aleo/aleo1ytv745rchfc3q7w3rk2hmuqkg8n8zautwfgwz4xnamwcryc9dcrqx6e272
+      chainName: aleo
+      connections:
+        - token: sealevel|solanamainnet|5BcC2tNPyc83HijmS2bosgwNWLXZRnj693FimKm923PL
+      decimals: 8
+      logoURI: /deployments/warp_routes/NVDAx/logo.svg
+      name: NVIDIA xStock
+      standard: AleoHypSynthetic
+      symbol: NVDAx
+      tokenType: synthetic
+    - addressOrDenom: 5BcC2tNPyc83HijmS2bosgwNWLXZRnj693FimKm923PL
+      chainName: solanamainnet
+      coinGeckoId: nvidia-xstock
+      collateralAddressOrDenom: Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh
+      connections:
+        - token: aleo|aleo|hyp_warp_token_nvdax_v2.aleo/aleo1ytv745rchfc3q7w3rk2hmuqkg8n8zautwfgwz4xnamwcryc9dcrqx6e272
+      decimals: 8
+      logoURI: /deployments/warp_routes/NVDAx/logo.svg
+      name: NVIDIA xStock
+      standard: SealevelHypCollateral
+      symbol: NVDAx
+      tokenType: collateral
 OORT/bsc-ethereum-oortmainnet:
   tokens:
     - addressOrDenom: "0x15366f1a7c71baa6fd1c8FAB56b30faf98d56a3B"
@@ -5908,6 +6151,48 @@ ORCA/eclipsemainnet-solanamainnet:
       name: Orca
       standard: SealevelHypCollateral
       symbol: ORCA
+PAXG/aleo:
+  tokens:
+    - addressOrDenom: hyp_warp_token_paxg_v2.aleo/aleo1q5f0ynjrecl68as7ytr9sphwetcmkg06473ez6g7dtu7supsmsgs2a7jz8
+      chainName: aleo
+      connections:
+        - token: ethereum|ethereum|0x83cb5e5744090e7FE871c6B735732161cB998B0c
+        - token: sealevel|solanamainnet|6GvjVhqfmtCiVJ8g3K4kZxM2AjznUf26MWgfTkDQQCk3
+      decimals: 18
+      logoURI: /deployments/warp_routes/PAXG/logo.svg
+      name: Paxos Gold
+      scale: 1
+      standard: AleoHypSynthetic
+      symbol: PAXG
+      tokenType: synthetic
+    - addressOrDenom: "0x83cb5e5744090e7FE871c6B735732161cB998B0c"
+      chainName: ethereum
+      coinGeckoId: pax-gold
+      collateralAddressOrDenom: "0x45804880De22913dAFE09f4980848ECE6EcbAf78"
+      connections:
+        - token: aleo|aleo|hyp_warp_token_paxg_v2.aleo/aleo1q5f0ynjrecl68as7ytr9sphwetcmkg06473ez6g7dtu7supsmsgs2a7jz8
+        - token: sealevel|solanamainnet|6GvjVhqfmtCiVJ8g3K4kZxM2AjznUf26MWgfTkDQQCk3
+      decimals: 18
+      logoURI: /deployments/warp_routes/PAXG/logo.svg
+      name: Paxos Gold
+      scale: 1
+      standard: EvmHypCollateral
+      symbol: PAXG
+      tokenType: collateral
+    - addressOrDenom: 6GvjVhqfmtCiVJ8g3K4kZxM2AjznUf26MWgfTkDQQCk3
+      chainName: solanamainnet
+      coinGeckoId: pax-gold
+      collateralAddressOrDenom: 5GgRAEmv8ZxF2PR5hY72Qs5x1bnQ6UK2RbTPoqJ3wSwW
+      connections:
+        - token: aleo|aleo|hyp_warp_token_paxg_v2.aleo/aleo1q5f0ynjrecl68as7ytr9sphwetcmkg06473ez6g7dtu7supsmsgs2a7jz8
+        - token: ethereum|ethereum|0x83cb5e5744090e7FE871c6B735732161cB998B0c
+      decimals: 6
+      logoURI: /deployments/warp_routes/PAXG/logo.svg
+      name: Paxos Gold
+      scale: 1000000000000
+      standard: SealevelHypCollateral
+      symbol: PAXG
+      tokenType: collateral
 PAXG/arbitrum-ethereum:
   tokens:
     - addressOrDenom: "0xE7eFb127249Ec17B484B5Bb0Ea5f79A14A6d0721"
@@ -6382,6 +6667,30 @@ Pnut/solanamainnet-soon:
       name: Peanut the Squirrel
       standard: SealevelHypSynthetic
       symbol: Pnut
+QQQx/aleo:
+  tokens:
+    - addressOrDenom: hyp_warp_token_qqqx_v2.aleo/aleo1w0lw3tc99ydaxnqpu2qsuggymghcgjn5gsaejfzkj2hcqe962cpswp0f3s
+      chainName: aleo
+      connections:
+        - token: sealevel|solanamainnet|76W1eyUSkWRm5H1HGhjFmminfozm36h9FyhrgGiBt3ej
+      decimals: 8
+      logoURI: /deployments/warp_routes/QQQx/logo.svg
+      name: Nasdaq xStock
+      standard: AleoHypSynthetic
+      symbol: QQQx
+      tokenType: synthetic
+    - addressOrDenom: 76W1eyUSkWRm5H1HGhjFmminfozm36h9FyhrgGiBt3ej
+      chainName: solanamainnet
+      coinGeckoId: nasdaq-xstock
+      collateralAddressOrDenom: Xs8S1uUs1zvS2p7iwtsG3b6fkhpvmwz4GYU3gWAmWHZ
+      connections:
+        - token: aleo|aleo|hyp_warp_token_qqqx_v2.aleo/aleo1w0lw3tc99ydaxnqpu2qsuggymghcgjn5gsaejfzkj2hcqe962cpswp0f3s
+      decimals: 8
+      logoURI: /deployments/warp_routes/QQQx/logo.svg
+      name: Nasdaq xStock
+      standard: SealevelHypCollateral
+      symbol: QQQx
+      tokenType: collateral
 QUILL/eni:
   tokens:
     - addressOrDenom: "0x754587e5704B5aCecEA6d5d60fDE65BAAe97b8d6"
@@ -7066,6 +7375,30 @@ SPORE/solanamainnet-soon:
       name: SPORE
       standard: SealevelHypSynthetic
       symbol: SPORE
+SPYx/aleo:
+  tokens:
+    - addressOrDenom: hyp_warp_token_spyx_v2.aleo/aleo15y8kuvujxgpy6qc8vwnmznrsmcmrrwmtc2dly3axh6n7xcsvyuqsx023cq
+      chainName: aleo
+      connections:
+        - token: sealevel|solanamainnet|FM8j1SVAAqFq7wbjdqXZ3QoyavGdhT1Khs4PWsSRB98f
+      decimals: 8
+      logoURI: /deployments/warp_routes/SPYx/logo.svg
+      name: SP500 xStock
+      standard: AleoHypSynthetic
+      symbol: SPYx
+      tokenType: synthetic
+    - addressOrDenom: FM8j1SVAAqFq7wbjdqXZ3QoyavGdhT1Khs4PWsSRB98f
+      chainName: solanamainnet
+      coinGeckoId: sp500-xstock
+      collateralAddressOrDenom: XsoCS1TfEyfFhfvj8EtZ528L3CaKBDBRqRapnBbDF2W
+      connections:
+        - token: aleo|aleo|hyp_warp_token_spyx_v2.aleo/aleo15y8kuvujxgpy6qc8vwnmznrsmcmrrwmtc2dly3axh6n7xcsvyuqsx023cq
+      decimals: 8
+      logoURI: /deployments/warp_routes/SPYx/logo.svg
+      name: SP500 xStock
+      standard: SealevelHypCollateral
+      symbol: SPYx
+      tokenType: collateral
 SUPR/base-ethereum-ink-optimism-superseed:
   tokens:
     - addressOrDenom: "0x458BDDd0793fe4f70912535f172466a5473f2e77"
@@ -7799,6 +8132,30 @@ TRUMP/starknet:
       name: OFFICIAL TRUMP
       standard: StarknetHypSynthetic
       symbol: TRUMP
+TSLAx/aleo:
+  tokens:
+    - addressOrDenom: hyp_warp_token_tslax_v2.aleo/aleo13k5m389kq0hakxdftww02gd9ndd6kwfcl8rea5ga4v8w0n7j4vrq8tnwv8
+      chainName: aleo
+      connections:
+        - token: sealevel|solanamainnet|FXrbvYWdB2v7EBNi5kprVJAonSsW1bNhLvud5UMRmZri
+      decimals: 8
+      logoURI: /deployments/warp_routes/TSLAx/logo.svg
+      name: Tesla xStock
+      standard: AleoHypSynthetic
+      symbol: TSLAx
+      tokenType: synthetic
+    - addressOrDenom: FXrbvYWdB2v7EBNi5kprVJAonSsW1bNhLvud5UMRmZri
+      chainName: solanamainnet
+      coinGeckoId: tesla-xstock
+      collateralAddressOrDenom: XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB
+      connections:
+        - token: aleo|aleo|hyp_warp_token_tslax_v2.aleo/aleo13k5m389kq0hakxdftww02gd9ndd6kwfcl8rea5ga4v8w0n7j4vrq8tnwv8
+      decimals: 8
+      logoURI: /deployments/warp_routes/TSLAx/logo.svg
+      name: Tesla xStock
+      standard: SealevelHypCollateral
+      symbol: TSLAx
+      tokenType: collateral
 TURTLE/ethereum-linea:
   tokens:
     - addressOrDenom: "0x15dE2C58FCF168bf9bB8860ab6EA10e1670C5D4c"
@@ -8011,6 +8368,99 @@ USDB/blast-zeronetwork:
       name: USDB
       standard: EvmHypSynthetic
       symbol: USDB
+USDC/aevo:
+  tokens:
+    - addressOrDenom: "0xB9f8893b6451C47Ac8cDd4A29739d8DeEC825e57"
+      chainName: aevo
+      collateralAddressOrDenom: "0xC06Ed0eB5c0e25fa71B37A3F33CFa62C7d9dD542"
+      connections:
+        - token: ethereum|arbitrum|0x55833FC00a13098Db98D72C22CeAE145bAE59BaA
+        - token: ethereum|base|0xe3bF833267C5daEc0867cBC676506Fa4bB265746
+        - token: ethereum|optimism|0x3EEA2C6627c1Ed87d880b0acC0281071a2b9dCdD
+      decimals: 6
+      name: USD Coin
+      standard: EvmHypAevoXERC20
+      symbol: USDC
+      tokenType: xERC20
+    - addressOrDenom: "0x55833FC00a13098Db98D72C22CeAE145bAE59BaA"
+      chainName: arbitrum
+      collateralAddressOrDenom: "0xaf88d065e77c8cC2239327C5EDb3A432268e5831"
+      connections:
+        - token: ethereum|aevo|0xB9f8893b6451C47Ac8cDd4A29739d8DeEC825e57
+        - token: ethereum|base|0xe3bF833267C5daEc0867cBC676506Fa4bB265746
+        - token: ethereum|optimism|0x3EEA2C6627c1Ed87d880b0acC0281071a2b9dCdD
+      decimals: 6
+      name: USD Coin
+      standard: EvmHypCollateral
+      symbol: USDC
+      tokenType: collateral
+    - addressOrDenom: "0xe3bF833267C5daEc0867cBC676506Fa4bB265746"
+      chainName: base
+      collateralAddressOrDenom: "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
+      connections:
+        - token: ethereum|aevo|0xB9f8893b6451C47Ac8cDd4A29739d8DeEC825e57
+        - token: ethereum|arbitrum|0x55833FC00a13098Db98D72C22CeAE145bAE59BaA
+        - token: ethereum|optimism|0x3EEA2C6627c1Ed87d880b0acC0281071a2b9dCdD
+      decimals: 6
+      name: USD Coin
+      standard: EvmHypCollateral
+      symbol: USDC
+      tokenType: collateral
+    - addressOrDenom: "0x3EEA2C6627c1Ed87d880b0acC0281071a2b9dCdD"
+      chainName: optimism
+      collateralAddressOrDenom: "0x0b2C639c533813f4Aa9D7837CAf62653d097Ff85"
+      connections:
+        - token: ethereum|aevo|0xB9f8893b6451C47Ac8cDd4A29739d8DeEC825e57
+        - token: ethereum|arbitrum|0x55833FC00a13098Db98D72C22CeAE145bAE59BaA
+        - token: ethereum|base|0xe3bF833267C5daEc0867cBC676506Fa4bB265746
+      decimals: 6
+      name: USD Coin
+      standard: EvmHypCollateral
+      symbol: USDC
+      tokenType: collateral
+USDC/aevo-staging:
+  tokens:
+    - addressOrDenom: "0x81Db8B4Bc6F2e95781eeA2a21D0A453Ac046eFc0"
+      chainName: aevo
+      collateralAddressOrDenom: "0xC06Ed0eB5c0e25fa71B37A3F33CFa62C7d9dD542"
+      decimals: 6
+      name: USD Coin
+      standard: EvmHypAevoXERC20
+      symbol: USDC
+      tokenType: xERC20
+    - addressOrDenom: "0xBD69a52e43FEeBAF07Bd4D0DD5560e99364d4534"
+      chainName: arbitrum
+      collateralAddressOrDenom: "0xaf88d065e77c8cC2239327C5EDb3A432268e5831"
+      connections:
+        - token: ethereum|base|0x34A5Acee33458a87F74b057b40FD906EE234e557
+        - token: ethereum|optimism|0x5161622eDbC753cF8792b6029B7757d04893C72f
+      decimals: 6
+      name: USD Coin
+      standard: EvmHypCollateral
+      symbol: USDC
+      tokenType: collateral
+    - addressOrDenom: "0x34A5Acee33458a87F74b057b40FD906EE234e557"
+      chainName: base
+      collateralAddressOrDenom: "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
+      connections:
+        - token: ethereum|arbitrum|0xBD69a52e43FEeBAF07Bd4D0DD5560e99364d4534
+        - token: ethereum|optimism|0x5161622eDbC753cF8792b6029B7757d04893C72f
+      decimals: 6
+      name: USD Coin
+      standard: EvmHypCollateral
+      symbol: USDC
+      tokenType: collateral
+    - addressOrDenom: "0x5161622eDbC753cF8792b6029B7757d04893C72f"
+      chainName: optimism
+      collateralAddressOrDenom: "0x0b2C639c533813f4Aa9D7837CAf62653d097Ff85"
+      connections:
+        - token: ethereum|arbitrum|0xBD69a52e43FEeBAF07Bd4D0DD5560e99364d4534
+        - token: ethereum|base|0x34A5Acee33458a87F74b057b40FD906EE234e557
+      decimals: 6
+      name: USD Coin
+      standard: EvmHypCollateral
+      symbol: USDC
+      tokenType: collateral
 USDC/aleo:
   tokens:
     - addressOrDenom: hyp_warp_token_usdc_v2.aleo/aleo1g7d0296ju7p3chy0ctxc9n9msxs3shw7ylcxmxwznsn84q60lqpssf7xk0
@@ -8728,6 +9178,7 @@ USDC/eclipsemainnet:
       coinGeckoId: usd-coin
       collateralAddressOrDenom: "0xaf88d065e77c8cC2239327C5EDb3A432268e5831"
       connections:
+        - token: ethereum|arc|0x56a255A080584de4433D0Fe6587F4C0105715589
         - token: ethereum|avalanche|0x252833ad2daa5BCb7C251Aa8E12ce97D6Bd4765E
         - token: ethereum|base|0x37e637891A558B5b621723cbf8Fc771525f280C1
         - token: ethereum|bsc|0x1eebF9d94a5E707E30f18b9aB3295D963C111fb7
@@ -8742,6 +9193,7 @@ USDC/eclipsemainnet:
         - token: sealevel|solanamainnet|3EpVCPUgyjq2MfGeCttyey6bs5zya5wjYZ2BE6yDg6bm
         - token: ethereum|unichain|0xa7E4dC4078bAc6e97Eec52a4F7642fF51cbb17C1
         - token: ethereum|worldchain|0x485dE5Aa437d46B925D800929CcCA587e6e9d2c3
+        - token: ethereum|elysium|0xB934d19F39Ce0eD9bc3915E7aE0Aa95F6581e79A
       decimals: 6
       logoURI: /deployments/warp_routes/USDC/logo.svg
       name: USD Coin
@@ -8750,12 +9202,44 @@ USDC/eclipsemainnet:
         numerator: 1
       standard: EvmHypCollateral
       symbol: USDC
+      tokenType: collateral
+    - addressOrDenom: "0x56a255A080584de4433D0Fe6587F4C0105715589"
+      chainName: arc
+      coinGeckoId: usd-coin
+      collateralAddressOrDenom: "0x3600000000000000000000000000000000000000"
+      connections:
+        - token: ethereum|arbitrum|0xAd4350Ee0f9f5b85BaB115425426086Ae8384ebb
+        - token: ethereum|avalanche|0x252833ad2daa5BCb7C251Aa8E12ce97D6Bd4765E
+        - token: ethereum|base|0x37e637891A558B5b621723cbf8Fc771525f280C1
+        - token: ethereum|bsc|0x1eebF9d94a5E707E30f18b9aB3295D963C111fb7
+        - token: sealevel|eclipsemainnet|EqRSt9aUDMKYKhzd1DGMderr3KNp29VZH3x5P7LFTC8m
+        - token: ethereum|ethereum|0xe1De9910fe71cC216490AC7FCF019e13a34481D7
+        - token: ethereum|hyperevm|0xA1B10De5b3A131B02bcE94864943426d901d98B5
+        - token: ethereum|ink|0x0DE665377A5B0D390469d0ea0FCae55e0c14f4c4
+        - token: ethereum|linea|0x34eaC2132BB041B3F789cC7B5665dAbdF6ac3f12
+        - token: ethereum|monad|0xC2e074F6AeC27c39FA9423E2D5752C31a7b0a75E
+        - token: ethereum|optimism|0x02bFd67829317D666dc7dFA030F18eaCC12c2cfb
+        - token: ethereum|polygon|0xCb9F833f4d6D9Bb9767CDb25c487DA54D67731D6
+        - token: sealevel|solanamainnet|3EpVCPUgyjq2MfGeCttyey6bs5zya5wjYZ2BE6yDg6bm
+        - token: ethereum|unichain|0xa7E4dC4078bAc6e97Eec52a4F7642fF51cbb17C1
+        - token: ethereum|worldchain|0x485dE5Aa437d46B925D800929CcCA587e6e9d2c3
+        - token: ethereum|elysium|0xB934d19F39Ce0eD9bc3915E7aE0Aa95F6581e79A
+      decimals: 6
+      logoURI: /deployments/warp_routes/USDC/logo.svg
+      name: USDC
+      scale:
+        denominator: 1
+        numerator: 1
+      standard: EvmHypCollateral
+      symbol: USDC
+      tokenType: collateral
     - addressOrDenom: "0x252833ad2daa5BCb7C251Aa8E12ce97D6Bd4765E"
       chainName: avalanche
       coinGeckoId: usd-coin
       collateralAddressOrDenom: "0xB97EF9Ef8734C71904D8002F8b6Bc66Dd9c48a6E"
       connections:
         - token: ethereum|arbitrum|0xAd4350Ee0f9f5b85BaB115425426086Ae8384ebb
+        - token: ethereum|arc|0x56a255A080584de4433D0Fe6587F4C0105715589
         - token: ethereum|base|0x37e637891A558B5b621723cbf8Fc771525f280C1
         - token: ethereum|bsc|0x1eebF9d94a5E707E30f18b9aB3295D963C111fb7
         - token: sealevel|eclipsemainnet|EqRSt9aUDMKYKhzd1DGMderr3KNp29VZH3x5P7LFTC8m
@@ -8769,6 +9253,7 @@ USDC/eclipsemainnet:
         - token: sealevel|solanamainnet|3EpVCPUgyjq2MfGeCttyey6bs5zya5wjYZ2BE6yDg6bm
         - token: ethereum|unichain|0xa7E4dC4078bAc6e97Eec52a4F7642fF51cbb17C1
         - token: ethereum|worldchain|0x485dE5Aa437d46B925D800929CcCA587e6e9d2c3
+        - token: ethereum|elysium|0xB934d19F39Ce0eD9bc3915E7aE0Aa95F6581e79A
       decimals: 6
       logoURI: /deployments/warp_routes/USDC/logo.svg
       name: USD Coin
@@ -8777,12 +9262,14 @@ USDC/eclipsemainnet:
         numerator: 1
       standard: EvmHypCollateral
       symbol: USDC
+      tokenType: collateral
     - addressOrDenom: "0x37e637891A558B5b621723cbf8Fc771525f280C1"
       chainName: base
       coinGeckoId: usd-coin
       collateralAddressOrDenom: "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
       connections:
         - token: ethereum|arbitrum|0xAd4350Ee0f9f5b85BaB115425426086Ae8384ebb
+        - token: ethereum|arc|0x56a255A080584de4433D0Fe6587F4C0105715589
         - token: ethereum|avalanche|0x252833ad2daa5BCb7C251Aa8E12ce97D6Bd4765E
         - token: ethereum|bsc|0x1eebF9d94a5E707E30f18b9aB3295D963C111fb7
         - token: sealevel|eclipsemainnet|EqRSt9aUDMKYKhzd1DGMderr3KNp29VZH3x5P7LFTC8m
@@ -8796,6 +9283,7 @@ USDC/eclipsemainnet:
         - token: sealevel|solanamainnet|3EpVCPUgyjq2MfGeCttyey6bs5zya5wjYZ2BE6yDg6bm
         - token: ethereum|unichain|0xa7E4dC4078bAc6e97Eec52a4F7642fF51cbb17C1
         - token: ethereum|worldchain|0x485dE5Aa437d46B925D800929CcCA587e6e9d2c3
+        - token: ethereum|elysium|0xB934d19F39Ce0eD9bc3915E7aE0Aa95F6581e79A
       decimals: 6
       logoURI: /deployments/warp_routes/USDC/logo.svg
       name: USD Coin
@@ -8804,12 +9292,14 @@ USDC/eclipsemainnet:
         numerator: 1
       standard: EvmHypCollateral
       symbol: USDC
+      tokenType: collateral
     - addressOrDenom: "0x1eebF9d94a5E707E30f18b9aB3295D963C111fb7"
       chainName: bsc
       coinGeckoId: usd-coin
       collateralAddressOrDenom: "0x8AC76a51cc950d9822D68b83fE1Ad97B32Cd580d"
       connections:
         - token: ethereum|arbitrum|0xAd4350Ee0f9f5b85BaB115425426086Ae8384ebb
+        - token: ethereum|arc|0x56a255A080584de4433D0Fe6587F4C0105715589
         - token: ethereum|avalanche|0x252833ad2daa5BCb7C251Aa8E12ce97D6Bd4765E
         - token: ethereum|base|0x37e637891A558B5b621723cbf8Fc771525f280C1
         - token: sealevel|eclipsemainnet|EqRSt9aUDMKYKhzd1DGMderr3KNp29VZH3x5P7LFTC8m
@@ -8823,6 +9313,7 @@ USDC/eclipsemainnet:
         - token: sealevel|solanamainnet|3EpVCPUgyjq2MfGeCttyey6bs5zya5wjYZ2BE6yDg6bm
         - token: ethereum|unichain|0xa7E4dC4078bAc6e97Eec52a4F7642fF51cbb17C1
         - token: ethereum|worldchain|0x485dE5Aa437d46B925D800929CcCA587e6e9d2c3
+        - token: ethereum|elysium|0xB934d19F39Ce0eD9bc3915E7aE0Aa95F6581e79A
       decimals: 18
       logoURI: /deployments/warp_routes/USDC/logo.svg
       name: USD Coin
@@ -8831,11 +9322,13 @@ USDC/eclipsemainnet:
         numerator: 1
       standard: EvmHypCollateral
       symbol: USDC
+      tokenType: collateral
     - addressOrDenom: EqRSt9aUDMKYKhzd1DGMderr3KNp29VZH3x5P7LFTC8m
       chainName: eclipsemainnet
       collateralAddressOrDenom: AKEWE7Bgh87GPp171b4cJPSSZfmZwQ3KaqYqXoKLNAEE
       connections:
         - token: ethereum|arbitrum|0xAd4350Ee0f9f5b85BaB115425426086Ae8384ebb
+        - token: ethereum|arc|0x56a255A080584de4433D0Fe6587F4C0105715589
         - token: ethereum|avalanche|0x252833ad2daa5BCb7C251Aa8E12ce97D6Bd4765E
         - token: ethereum|base|0x37e637891A558B5b621723cbf8Fc771525f280C1
         - token: ethereum|bsc|0x1eebF9d94a5E707E30f18b9aB3295D963C111fb7
@@ -8849,17 +9342,20 @@ USDC/eclipsemainnet:
         - token: sealevel|solanamainnet|3EpVCPUgyjq2MfGeCttyey6bs5zya5wjYZ2BE6yDg6bm
         - token: ethereum|unichain|0xa7E4dC4078bAc6e97Eec52a4F7642fF51cbb17C1
         - token: ethereum|worldchain|0x485dE5Aa437d46B925D800929CcCA587e6e9d2c3
+        - token: ethereum|elysium|0xB934d19F39Ce0eD9bc3915E7aE0Aa95F6581e79A
       decimals: 6
       logoURI: /deployments/warp_routes/USDC/logo.svg
       name: USD Coin
       standard: SealevelHypSynthetic
       symbol: USDC
+      tokenType: synthetic
     - addressOrDenom: "0xe1De9910fe71cC216490AC7FCF019e13a34481D7"
       chainName: ethereum
       coinGeckoId: usd-coin
       collateralAddressOrDenom: "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
       connections:
         - token: ethereum|arbitrum|0xAd4350Ee0f9f5b85BaB115425426086Ae8384ebb
+        - token: ethereum|arc|0x56a255A080584de4433D0Fe6587F4C0105715589
         - token: ethereum|avalanche|0x252833ad2daa5BCb7C251Aa8E12ce97D6Bd4765E
         - token: ethereum|base|0x37e637891A558B5b621723cbf8Fc771525f280C1
         - token: ethereum|bsc|0x1eebF9d94a5E707E30f18b9aB3295D963C111fb7
@@ -8873,6 +9369,7 @@ USDC/eclipsemainnet:
         - token: sealevel|solanamainnet|3EpVCPUgyjq2MfGeCttyey6bs5zya5wjYZ2BE6yDg6bm
         - token: ethereum|unichain|0xa7E4dC4078bAc6e97Eec52a4F7642fF51cbb17C1
         - token: ethereum|worldchain|0x485dE5Aa437d46B925D800929CcCA587e6e9d2c3
+        - token: ethereum|elysium|0xB934d19F39Ce0eD9bc3915E7aE0Aa95F6581e79A
       decimals: 6
       logoURI: /deployments/warp_routes/USDC/logo.svg
       name: USD Coin
@@ -8881,11 +9378,13 @@ USDC/eclipsemainnet:
         numerator: 1
       standard: EvmHypCollateral
       symbol: USDC
+      tokenType: collateral
     - addressOrDenom: "0xA1B10De5b3A131B02bcE94864943426d901d98B5"
       chainName: hyperevm
       collateralAddressOrDenom: "0xb88339CB7199b77E23DB6E890353E22632Ba630f"
       connections:
         - token: ethereum|arbitrum|0xAd4350Ee0f9f5b85BaB115425426086Ae8384ebb
+        - token: ethereum|arc|0x56a255A080584de4433D0Fe6587F4C0105715589
         - token: ethereum|avalanche|0x252833ad2daa5BCb7C251Aa8E12ce97D6Bd4765E
         - token: ethereum|base|0x37e637891A558B5b621723cbf8Fc771525f280C1
         - token: ethereum|bsc|0x1eebF9d94a5E707E30f18b9aB3295D963C111fb7
@@ -8899,6 +9398,7 @@ USDC/eclipsemainnet:
         - token: sealevel|solanamainnet|3EpVCPUgyjq2MfGeCttyey6bs5zya5wjYZ2BE6yDg6bm
         - token: ethereum|unichain|0xa7E4dC4078bAc6e97Eec52a4F7642fF51cbb17C1
         - token: ethereum|worldchain|0x485dE5Aa437d46B925D800929CcCA587e6e9d2c3
+        - token: ethereum|elysium|0xB934d19F39Ce0eD9bc3915E7aE0Aa95F6581e79A
       decimals: 6
       logoURI: /deployments/warp_routes/USDC/logo.svg
       name: USDC
@@ -8907,12 +9407,14 @@ USDC/eclipsemainnet:
         numerator: 1
       standard: EvmHypCollateral
       symbol: USDC
+      tokenType: collateral
     - addressOrDenom: "0x0DE665377A5B0D390469d0ea0FCae55e0c14f4c4"
       chainName: ink
       coinGeckoId: usd-coin
       collateralAddressOrDenom: "0x2D270e6886d130D724215A266106e6832161EAEd"
       connections:
         - token: ethereum|arbitrum|0xAd4350Ee0f9f5b85BaB115425426086Ae8384ebb
+        - token: ethereum|arc|0x56a255A080584de4433D0Fe6587F4C0105715589
         - token: ethereum|avalanche|0x252833ad2daa5BCb7C251Aa8E12ce97D6Bd4765E
         - token: ethereum|base|0x37e637891A558B5b621723cbf8Fc771525f280C1
         - token: ethereum|bsc|0x1eebF9d94a5E707E30f18b9aB3295D963C111fb7
@@ -8926,6 +9428,7 @@ USDC/eclipsemainnet:
         - token: sealevel|solanamainnet|3EpVCPUgyjq2MfGeCttyey6bs5zya5wjYZ2BE6yDg6bm
         - token: ethereum|unichain|0xa7E4dC4078bAc6e97Eec52a4F7642fF51cbb17C1
         - token: ethereum|worldchain|0x485dE5Aa437d46B925D800929CcCA587e6e9d2c3
+        - token: ethereum|elysium|0xB934d19F39Ce0eD9bc3915E7aE0Aa95F6581e79A
       decimals: 6
       logoURI: /deployments/warp_routes/USDC/logo.svg
       name: USDC
@@ -8934,25 +9437,14 @@ USDC/eclipsemainnet:
         numerator: 1
       standard: EvmHypCollateral
       symbol: USDC
-    - addressOrDenom: "0x680e8ECB908A2040232ef139A0A52cbE47b9F15B"
-      chainName: katana
-      coinGeckoId: usd-coin
-      collateralAddressOrDenom: "0x203A662b0BD271A6ed5a60EdFbd04bFce608FD36"
-      connections: []
-      decimals: 6
-      logoURI: /deployments/warp_routes/USDC/logo.svg
-      name: Vault Bridge USDC
-      scale:
-        denominator: 1
-        numerator: 1
-      standard: EvmHypCollateral
-      symbol: USDC
+      tokenType: collateral
     - addressOrDenom: "0x34eaC2132BB041B3F789cC7B5665dAbdF6ac3f12"
       chainName: linea
       coinGeckoId: usd-coin
       collateralAddressOrDenom: "0x176211869cA2b568f2A7D4EE941E073a821EE1ff"
       connections:
         - token: ethereum|arbitrum|0xAd4350Ee0f9f5b85BaB115425426086Ae8384ebb
+        - token: ethereum|arc|0x56a255A080584de4433D0Fe6587F4C0105715589
         - token: ethereum|avalanche|0x252833ad2daa5BCb7C251Aa8E12ce97D6Bd4765E
         - token: ethereum|base|0x37e637891A558B5b621723cbf8Fc771525f280C1
         - token: ethereum|bsc|0x1eebF9d94a5E707E30f18b9aB3295D963C111fb7
@@ -8966,6 +9458,7 @@ USDC/eclipsemainnet:
         - token: sealevel|solanamainnet|3EpVCPUgyjq2MfGeCttyey6bs5zya5wjYZ2BE6yDg6bm
         - token: ethereum|unichain|0xa7E4dC4078bAc6e97Eec52a4F7642fF51cbb17C1
         - token: ethereum|worldchain|0x485dE5Aa437d46B925D800929CcCA587e6e9d2c3
+        - token: ethereum|elysium|0xB934d19F39Ce0eD9bc3915E7aE0Aa95F6581e79A
       decimals: 6
       logoURI: /deployments/warp_routes/USDC/logo.svg
       name: USDC
@@ -8974,12 +9467,14 @@ USDC/eclipsemainnet:
         numerator: 1
       standard: EvmHypCollateral
       symbol: USDC
+      tokenType: collateral
     - addressOrDenom: "0xC2e074F6AeC27c39FA9423E2D5752C31a7b0a75E"
       chainName: monad
       coinGeckoId: usd-coin
       collateralAddressOrDenom: "0x754704Bc059F8C67012fEd69BC8A327a5aafb603"
       connections:
         - token: ethereum|arbitrum|0xAd4350Ee0f9f5b85BaB115425426086Ae8384ebb
+        - token: ethereum|arc|0x56a255A080584de4433D0Fe6587F4C0105715589
         - token: ethereum|avalanche|0x252833ad2daa5BCb7C251Aa8E12ce97D6Bd4765E
         - token: ethereum|base|0x37e637891A558B5b621723cbf8Fc771525f280C1
         - token: ethereum|bsc|0x1eebF9d94a5E707E30f18b9aB3295D963C111fb7
@@ -8993,6 +9488,7 @@ USDC/eclipsemainnet:
         - token: sealevel|solanamainnet|3EpVCPUgyjq2MfGeCttyey6bs5zya5wjYZ2BE6yDg6bm
         - token: ethereum|unichain|0xa7E4dC4078bAc6e97Eec52a4F7642fF51cbb17C1
         - token: ethereum|worldchain|0x485dE5Aa437d46B925D800929CcCA587e6e9d2c3
+        - token: ethereum|elysium|0xB934d19F39Ce0eD9bc3915E7aE0Aa95F6581e79A
       decimals: 6
       logoURI: /deployments/warp_routes/USDC/logo.svg
       name: USDC
@@ -9001,12 +9497,14 @@ USDC/eclipsemainnet:
         numerator: 1
       standard: EvmHypCollateral
       symbol: USDC
+      tokenType: collateral
     - addressOrDenom: "0x02bFd67829317D666dc7dFA030F18eaCC12c2cfb"
       chainName: optimism
       coinGeckoId: usd-coin
       collateralAddressOrDenom: "0x0b2C639c533813f4Aa9D7837CAf62653d097Ff85"
       connections:
         - token: ethereum|arbitrum|0xAd4350Ee0f9f5b85BaB115425426086Ae8384ebb
+        - token: ethereum|arc|0x56a255A080584de4433D0Fe6587F4C0105715589
         - token: ethereum|avalanche|0x252833ad2daa5BCb7C251Aa8E12ce97D6Bd4765E
         - token: ethereum|base|0x37e637891A558B5b621723cbf8Fc771525f280C1
         - token: ethereum|bsc|0x1eebF9d94a5E707E30f18b9aB3295D963C111fb7
@@ -9020,6 +9518,7 @@ USDC/eclipsemainnet:
         - token: sealevel|solanamainnet|3EpVCPUgyjq2MfGeCttyey6bs5zya5wjYZ2BE6yDg6bm
         - token: ethereum|unichain|0xa7E4dC4078bAc6e97Eec52a4F7642fF51cbb17C1
         - token: ethereum|worldchain|0x485dE5Aa437d46B925D800929CcCA587e6e9d2c3
+        - token: ethereum|elysium|0xB934d19F39Ce0eD9bc3915E7aE0Aa95F6581e79A
       decimals: 6
       logoURI: /deployments/warp_routes/USDC/logo.svg
       name: USD Coin
@@ -9028,12 +9527,14 @@ USDC/eclipsemainnet:
         numerator: 1
       standard: EvmHypCollateral
       symbol: USDC
+      tokenType: collateral
     - addressOrDenom: "0xCb9F833f4d6D9Bb9767CDb25c487DA54D67731D6"
       chainName: polygon
       coinGeckoId: usd-coin
       collateralAddressOrDenom: "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359"
       connections:
         - token: ethereum|arbitrum|0xAd4350Ee0f9f5b85BaB115425426086Ae8384ebb
+        - token: ethereum|arc|0x56a255A080584de4433D0Fe6587F4C0105715589
         - token: ethereum|avalanche|0x252833ad2daa5BCb7C251Aa8E12ce97D6Bd4765E
         - token: ethereum|base|0x37e637891A558B5b621723cbf8Fc771525f280C1
         - token: ethereum|bsc|0x1eebF9d94a5E707E30f18b9aB3295D963C111fb7
@@ -9047,6 +9548,7 @@ USDC/eclipsemainnet:
         - token: sealevel|solanamainnet|3EpVCPUgyjq2MfGeCttyey6bs5zya5wjYZ2BE6yDg6bm
         - token: ethereum|unichain|0xa7E4dC4078bAc6e97Eec52a4F7642fF51cbb17C1
         - token: ethereum|worldchain|0x485dE5Aa437d46B925D800929CcCA587e6e9d2c3
+        - token: ethereum|elysium|0xB934d19F39Ce0eD9bc3915E7aE0Aa95F6581e79A
       decimals: 6
       logoURI: /deployments/warp_routes/USDC/logo.svg
       name: USD Coin
@@ -9055,12 +9557,14 @@ USDC/eclipsemainnet:
         numerator: 1
       standard: EvmHypCollateral
       symbol: USDC
+      tokenType: collateral
     - addressOrDenom: 3EpVCPUgyjq2MfGeCttyey6bs5zya5wjYZ2BE6yDg6bm
       chainName: solanamainnet
       coinGeckoId: usd-coin
       collateralAddressOrDenom: EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v
       connections:
         - token: ethereum|arbitrum|0xAd4350Ee0f9f5b85BaB115425426086Ae8384ebb
+        - token: ethereum|arc|0x56a255A080584de4433D0Fe6587F4C0105715589
         - token: ethereum|avalanche|0x252833ad2daa5BCb7C251Aa8E12ce97D6Bd4765E
         - token: ethereum|base|0x37e637891A558B5b621723cbf8Fc771525f280C1
         - token: ethereum|bsc|0x1eebF9d94a5E707E30f18b9aB3295D963C111fb7
@@ -9074,17 +9578,20 @@ USDC/eclipsemainnet:
         - token: ethereum|polygon|0xCb9F833f4d6D9Bb9767CDb25c487DA54D67731D6
         - token: ethereum|unichain|0xa7E4dC4078bAc6e97Eec52a4F7642fF51cbb17C1
         - token: ethereum|worldchain|0x485dE5Aa437d46B925D800929CcCA587e6e9d2c3
+        - token: ethereum|elysium|0xB934d19F39Ce0eD9bc3915E7aE0Aa95F6581e79A
       decimals: 6
       logoURI: /deployments/warp_routes/USDC/logo.svg
       name: USD Coin
       standard: SealevelHypCollateral
       symbol: USDC
+      tokenType: collateral
     - addressOrDenom: "0xa7E4dC4078bAc6e97Eec52a4F7642fF51cbb17C1"
       chainName: unichain
       coinGeckoId: usd-coin
       collateralAddressOrDenom: "0x078D782b760474a361dDA0AF3839290b0EF57AD6"
       connections:
         - token: ethereum|arbitrum|0xAd4350Ee0f9f5b85BaB115425426086Ae8384ebb
+        - token: ethereum|arc|0x56a255A080584de4433D0Fe6587F4C0105715589
         - token: ethereum|avalanche|0x252833ad2daa5BCb7C251Aa8E12ce97D6Bd4765E
         - token: ethereum|base|0x37e637891A558B5b621723cbf8Fc771525f280C1
         - token: ethereum|bsc|0x1eebF9d94a5E707E30f18b9aB3295D963C111fb7
@@ -9098,6 +9605,7 @@ USDC/eclipsemainnet:
         - token: ethereum|polygon|0xCb9F833f4d6D9Bb9767CDb25c487DA54D67731D6
         - token: sealevel|solanamainnet|3EpVCPUgyjq2MfGeCttyey6bs5zya5wjYZ2BE6yDg6bm
         - token: ethereum|worldchain|0x485dE5Aa437d46B925D800929CcCA587e6e9d2c3
+        - token: ethereum|elysium|0xB934d19F39Ce0eD9bc3915E7aE0Aa95F6581e79A
       decimals: 6
       logoURI: /deployments/warp_routes/USDC/logo.svg
       name: USDC
@@ -9106,12 +9614,14 @@ USDC/eclipsemainnet:
         numerator: 1
       standard: EvmHypCollateral
       symbol: USDC
+      tokenType: collateral
     - addressOrDenom: "0x485dE5Aa437d46B925D800929CcCA587e6e9d2c3"
       chainName: worldchain
       coinGeckoId: usd-coin
       collateralAddressOrDenom: "0x79A02482A880bCE3F13e09Da970dC34db4CD24d1"
       connections:
         - token: ethereum|arbitrum|0xAd4350Ee0f9f5b85BaB115425426086Ae8384ebb
+        - token: ethereum|arc|0x56a255A080584de4433D0Fe6587F4C0105715589
         - token: ethereum|avalanche|0x252833ad2daa5BCb7C251Aa8E12ce97D6Bd4765E
         - token: ethereum|base|0x37e637891A558B5b621723cbf8Fc771525f280C1
         - token: ethereum|bsc|0x1eebF9d94a5E707E30f18b9aB3295D963C111fb7
@@ -9125,6 +9635,7 @@ USDC/eclipsemainnet:
         - token: ethereum|polygon|0xCb9F833f4d6D9Bb9767CDb25c487DA54D67731D6
         - token: sealevel|solanamainnet|3EpVCPUgyjq2MfGeCttyey6bs5zya5wjYZ2BE6yDg6bm
         - token: ethereum|unichain|0xa7E4dC4078bAc6e97Eec52a4F7642fF51cbb17C1
+        - token: ethereum|elysium|0xB934d19F39Ce0eD9bc3915E7aE0Aa95F6581e79A
       decimals: 6
       logoURI: /deployments/warp_routes/USDC/logo.svg
       name: USDC
@@ -9133,6 +9644,36 @@ USDC/eclipsemainnet:
         numerator: 1
       standard: EvmHypCollateral
       symbol: USDC
+      tokenType: collateral
+    - addressOrDenom: "0xB934d19F39Ce0eD9bc3915E7aE0Aa95F6581e79A"
+      chainName: elysium
+      collateralAddressOrDenom: "0xb47c4C8F73F009CC0C0d3f92B388d13E293F0B65"
+      connections:
+        - token: ethereum|arbitrum|0xAd4350Ee0f9f5b85BaB115425426086Ae8384ebb
+        - token: ethereum|arc|0x56a255A080584de4433D0Fe6587F4C0105715589
+        - token: ethereum|avalanche|0x252833ad2daa5BCb7C251Aa8E12ce97D6Bd4765E
+        - token: ethereum|base|0x37e637891A558B5b621723cbf8Fc771525f280C1
+        - token: ethereum|bsc|0x1eebF9d94a5E707E30f18b9aB3295D963C111fb7
+        - token: sealevel|eclipsemainnet|EqRSt9aUDMKYKhzd1DGMderr3KNp29VZH3x5P7LFTC8m
+        - token: ethereum|ethereum|0xe1De9910fe71cC216490AC7FCF019e13a34481D7
+        - token: ethereum|hyperevm|0xA1B10De5b3A131B02bcE94864943426d901d98B5
+        - token: ethereum|ink|0x0DE665377A5B0D390469d0ea0FCae55e0c14f4c4
+        - token: ethereum|linea|0x34eaC2132BB041B3F789cC7B5665dAbdF6ac3f12
+        - token: ethereum|monad|0xC2e074F6AeC27c39FA9423E2D5752C31a7b0a75E
+        - token: ethereum|optimism|0x02bFd67829317D666dc7dFA030F18eaCC12c2cfb
+        - token: ethereum|polygon|0xCb9F833f4d6D9Bb9767CDb25c487DA54D67731D6
+        - token: sealevel|solanamainnet|3EpVCPUgyjq2MfGeCttyey6bs5zya5wjYZ2BE6yDg6bm
+        - token: ethereum|unichain|0xa7E4dC4078bAc6e97Eec52a4F7642fF51cbb17C1
+        - token: ethereum|worldchain|0x485dE5Aa437d46B925D800929CcCA587e6e9d2c3
+      decimals: 6
+      logoURI: /deployments/warp_routes/USDC/logo.svg
+      name: USDC
+      scale:
+        denominator: 1
+        numerator: 1
+      standard: EvmHypCollateral
+      symbol: USDC
+      tokenType: collateral
 USDC/electroneum:
   tokens:
     - addressOrDenom: "0x3187deAd7A2Bd6770F5Fe81495D1B715926AAe6e"
@@ -10504,9 +11045,9 @@ USDC/mainnet-cctp-v2-standard:
         - token: ethereum|hyperevm|0xDdf252a063f8c5C399B9ccDBbaDBA55225F53Da1
         - token: ethereum|ink|0x92dFEB6f7Daa532de0F3c75c2091e1607c6593b7
         - token: ethereum|linea|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
+        - token: ethereum|monad|0xD73673Aa8d8f68ac90B4Df03393c77492f8Cb4Ec
         - token: ethereum|optimism|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
         - token: ethereum|polygon|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
-        - token: ethereum|sei|0x346961e35b9a2ea5511AA5FC44DBF61Ab0f293F6
         - token: ethereum|sonic|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
         - token: ethereum|unichain|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
         - token: ethereum|worldchain|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
@@ -10528,9 +11069,9 @@ USDC/mainnet-cctp-v2-standard:
         - token: ethereum|hyperevm|0xDdf252a063f8c5C399B9ccDBbaDBA55225F53Da1
         - token: ethereum|ink|0x92dFEB6f7Daa532de0F3c75c2091e1607c6593b7
         - token: ethereum|linea|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
+        - token: ethereum|monad|0xD73673Aa8d8f68ac90B4Df03393c77492f8Cb4Ec
         - token: ethereum|optimism|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
         - token: ethereum|polygon|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
-        - token: ethereum|sei|0x346961e35b9a2ea5511AA5FC44DBF61Ab0f293F6
         - token: ethereum|sonic|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
         - token: ethereum|unichain|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
         - token: ethereum|worldchain|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
@@ -10552,9 +11093,9 @@ USDC/mainnet-cctp-v2-standard:
         - token: ethereum|hyperevm|0xDdf252a063f8c5C399B9ccDBbaDBA55225F53Da1
         - token: ethereum|ink|0x92dFEB6f7Daa532de0F3c75c2091e1607c6593b7
         - token: ethereum|linea|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
+        - token: ethereum|monad|0xD73673Aa8d8f68ac90B4Df03393c77492f8Cb4Ec
         - token: ethereum|optimism|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
         - token: ethereum|polygon|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
-        - token: ethereum|sei|0x346961e35b9a2ea5511AA5FC44DBF61Ab0f293F6
         - token: ethereum|sonic|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
         - token: ethereum|unichain|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
         - token: ethereum|worldchain|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
@@ -10576,9 +11117,9 @@ USDC/mainnet-cctp-v2-standard:
         - token: ethereum|hyperevm|0xDdf252a063f8c5C399B9ccDBbaDBA55225F53Da1
         - token: ethereum|ink|0x92dFEB6f7Daa532de0F3c75c2091e1607c6593b7
         - token: ethereum|linea|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
+        - token: ethereum|monad|0xD73673Aa8d8f68ac90B4Df03393c77492f8Cb4Ec
         - token: ethereum|optimism|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
         - token: ethereum|polygon|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
-        - token: ethereum|sei|0x346961e35b9a2ea5511AA5FC44DBF61Ab0f293F6
         - token: ethereum|sonic|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
         - token: ethereum|unichain|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
         - token: ethereum|worldchain|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
@@ -10600,9 +11141,9 @@ USDC/mainnet-cctp-v2-standard:
         - token: ethereum|ethereum|0x8c8D831E1e879604b4B304a2c951B8AEe3aB3a23
         - token: ethereum|ink|0x92dFEB6f7Daa532de0F3c75c2091e1607c6593b7
         - token: ethereum|linea|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
+        - token: ethereum|monad|0xD73673Aa8d8f68ac90B4Df03393c77492f8Cb4Ec
         - token: ethereum|optimism|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
         - token: ethereum|polygon|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
-        - token: ethereum|sei|0x346961e35b9a2ea5511AA5FC44DBF61Ab0f293F6
         - token: ethereum|sonic|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
         - token: ethereum|unichain|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
         - token: ethereum|worldchain|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
@@ -10624,9 +11165,9 @@ USDC/mainnet-cctp-v2-standard:
         - token: ethereum|ethereum|0x8c8D831E1e879604b4B304a2c951B8AEe3aB3a23
         - token: ethereum|hyperevm|0xDdf252a063f8c5C399B9ccDBbaDBA55225F53Da1
         - token: ethereum|linea|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
+        - token: ethereum|monad|0xD73673Aa8d8f68ac90B4Df03393c77492f8Cb4Ec
         - token: ethereum|optimism|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
         - token: ethereum|polygon|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
-        - token: ethereum|sei|0x346961e35b9a2ea5511AA5FC44DBF61Ab0f293F6
         - token: ethereum|sonic|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
         - token: ethereum|unichain|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
         - token: ethereum|worldchain|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
@@ -10648,9 +11189,33 @@ USDC/mainnet-cctp-v2-standard:
         - token: ethereum|ethereum|0x8c8D831E1e879604b4B304a2c951B8AEe3aB3a23
         - token: ethereum|hyperevm|0xDdf252a063f8c5C399B9ccDBbaDBA55225F53Da1
         - token: ethereum|ink|0x92dFEB6f7Daa532de0F3c75c2091e1607c6593b7
+        - token: ethereum|monad|0xD73673Aa8d8f68ac90B4Df03393c77492f8Cb4Ec
         - token: ethereum|optimism|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
         - token: ethereum|polygon|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
-        - token: ethereum|sei|0x346961e35b9a2ea5511AA5FC44DBF61Ab0f293F6
+        - token: ethereum|sonic|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
+        - token: ethereum|unichain|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
+        - token: ethereum|worldchain|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
+        - token: ethereum|arc|0x16BF93e259ee7f7074453a2948379C35C6851b71
+      decimals: 6
+      logoURI: /deployments/warp_routes/USDC/logo.svg
+      name: USDC
+      standard: EvmHypCollateral
+      symbol: USDC
+      tokenType: collateralCctp
+    - addressOrDenom: "0xD73673Aa8d8f68ac90B4Df03393c77492f8Cb4Ec"
+      chainName: monad
+      coinGeckoId: usd-coin
+      collateralAddressOrDenom: "0x754704Bc059F8C67012fEd69BC8A327a5aafb603"
+      connections:
+        - token: ethereum|arbitrum|0x4c19c653a8419A475d9B6735511cB81C15b8d9b2
+        - token: ethereum|avalanche|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
+        - token: ethereum|base|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
+        - token: ethereum|ethereum|0x8c8D831E1e879604b4B304a2c951B8AEe3aB3a23
+        - token: ethereum|hyperevm|0xDdf252a063f8c5C399B9ccDBbaDBA55225F53Da1
+        - token: ethereum|ink|0x92dFEB6f7Daa532de0F3c75c2091e1607c6593b7
+        - token: ethereum|linea|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
+        - token: ethereum|optimism|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
+        - token: ethereum|polygon|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
         - token: ethereum|sonic|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
         - token: ethereum|unichain|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
         - token: ethereum|worldchain|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
@@ -10673,8 +11238,8 @@ USDC/mainnet-cctp-v2-standard:
         - token: ethereum|hyperevm|0xDdf252a063f8c5C399B9ccDBbaDBA55225F53Da1
         - token: ethereum|ink|0x92dFEB6f7Daa532de0F3c75c2091e1607c6593b7
         - token: ethereum|linea|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
+        - token: ethereum|monad|0xD73673Aa8d8f68ac90B4Df03393c77492f8Cb4Ec
         - token: ethereum|polygon|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
-        - token: ethereum|sei|0x346961e35b9a2ea5511AA5FC44DBF61Ab0f293F6
         - token: ethereum|sonic|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
         - token: ethereum|unichain|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
         - token: ethereum|worldchain|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
@@ -10697,8 +11262,8 @@ USDC/mainnet-cctp-v2-standard:
         - token: ethereum|hyperevm|0xDdf252a063f8c5C399B9ccDBbaDBA55225F53Da1
         - token: ethereum|ink|0x92dFEB6f7Daa532de0F3c75c2091e1607c6593b7
         - token: ethereum|linea|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
+        - token: ethereum|monad|0xD73673Aa8d8f68ac90B4Df03393c77492f8Cb4Ec
         - token: ethereum|optimism|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
-        - token: ethereum|sei|0x346961e35b9a2ea5511AA5FC44DBF61Ab0f293F6
         - token: ethereum|sonic|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
         - token: ethereum|unichain|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
         - token: ethereum|worldchain|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
@@ -10706,30 +11271,6 @@ USDC/mainnet-cctp-v2-standard:
       decimals: 6
       logoURI: /deployments/warp_routes/USDC/logo.svg
       name: USD Coin
-      standard: EvmHypCollateral
-      symbol: USDC
-      tokenType: collateralCctp
-    - addressOrDenom: "0x346961e35b9a2ea5511AA5FC44DBF61Ab0f293F6"
-      chainName: sei
-      coinGeckoId: usd-coin
-      collateralAddressOrDenom: "0xe15fC38F6D8c56aF07bbCBe3BAf5708A2Bf42392"
-      connections:
-        - token: ethereum|arbitrum|0x4c19c653a8419A475d9B6735511cB81C15b8d9b2
-        - token: ethereum|avalanche|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
-        - token: ethereum|base|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
-        - token: ethereum|ethereum|0x8c8D831E1e879604b4B304a2c951B8AEe3aB3a23
-        - token: ethereum|hyperevm|0xDdf252a063f8c5C399B9ccDBbaDBA55225F53Da1
-        - token: ethereum|ink|0x92dFEB6f7Daa532de0F3c75c2091e1607c6593b7
-        - token: ethereum|linea|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
-        - token: ethereum|optimism|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
-        - token: ethereum|polygon|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
-        - token: ethereum|sonic|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
-        - token: ethereum|unichain|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
-        - token: ethereum|worldchain|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
-        - token: ethereum|arc|0x16BF93e259ee7f7074453a2948379C35C6851b71
-      decimals: 6
-      logoURI: /deployments/warp_routes/USDC/logo.svg
-      name: USDC
       standard: EvmHypCollateral
       symbol: USDC
       tokenType: collateralCctp
@@ -10745,9 +11286,9 @@ USDC/mainnet-cctp-v2-standard:
         - token: ethereum|hyperevm|0xDdf252a063f8c5C399B9ccDBbaDBA55225F53Da1
         - token: ethereum|ink|0x92dFEB6f7Daa532de0F3c75c2091e1607c6593b7
         - token: ethereum|linea|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
+        - token: ethereum|monad|0xD73673Aa8d8f68ac90B4Df03393c77492f8Cb4Ec
         - token: ethereum|optimism|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
         - token: ethereum|polygon|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
-        - token: ethereum|sei|0x346961e35b9a2ea5511AA5FC44DBF61Ab0f293F6
         - token: ethereum|unichain|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
         - token: ethereum|worldchain|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
         - token: ethereum|arc|0x16BF93e259ee7f7074453a2948379C35C6851b71
@@ -10769,9 +11310,9 @@ USDC/mainnet-cctp-v2-standard:
         - token: ethereum|hyperevm|0xDdf252a063f8c5C399B9ccDBbaDBA55225F53Da1
         - token: ethereum|ink|0x92dFEB6f7Daa532de0F3c75c2091e1607c6593b7
         - token: ethereum|linea|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
+        - token: ethereum|monad|0xD73673Aa8d8f68ac90B4Df03393c77492f8Cb4Ec
         - token: ethereum|optimism|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
         - token: ethereum|polygon|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
-        - token: ethereum|sei|0x346961e35b9a2ea5511AA5FC44DBF61Ab0f293F6
         - token: ethereum|sonic|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
         - token: ethereum|worldchain|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
         - token: ethereum|arc|0x16BF93e259ee7f7074453a2948379C35C6851b71
@@ -10793,9 +11334,9 @@ USDC/mainnet-cctp-v2-standard:
         - token: ethereum|hyperevm|0xDdf252a063f8c5C399B9ccDBbaDBA55225F53Da1
         - token: ethereum|ink|0x92dFEB6f7Daa532de0F3c75c2091e1607c6593b7
         - token: ethereum|linea|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
+        - token: ethereum|monad|0xD73673Aa8d8f68ac90B4Df03393c77492f8Cb4Ec
         - token: ethereum|optimism|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
         - token: ethereum|polygon|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
-        - token: ethereum|sei|0x346961e35b9a2ea5511AA5FC44DBF61Ab0f293F6
         - token: ethereum|sonic|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
         - token: ethereum|unichain|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
         - token: ethereum|arc|0x16BF93e259ee7f7074453a2948379C35C6851b71
@@ -10817,9 +11358,9 @@ USDC/mainnet-cctp-v2-standard:
         - token: ethereum|hyperevm|0xDdf252a063f8c5C399B9ccDBbaDBA55225F53Da1
         - token: ethereum|ink|0x92dFEB6f7Daa532de0F3c75c2091e1607c6593b7
         - token: ethereum|linea|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
+        - token: ethereum|monad|0xD73673Aa8d8f68ac90B4Df03393c77492f8Cb4Ec
         - token: ethereum|optimism|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
         - token: ethereum|polygon|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
-        - token: ethereum|sei|0x346961e35b9a2ea5511AA5FC44DBF61Ab0f293F6
         - token: ethereum|sonic|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
         - token: ethereum|unichain|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
         - token: ethereum|worldchain|0x33e94B6D2ae697c16a750dB7c3d9443622C4405a
@@ -11261,11 +11802,13 @@ USDC/moonpay:
         - token: ethereum|katana|0x936e8A1fBD8317Be59A9B8924a300993c8Bf7ce6
         - token: ethereum|polygon|0x28a96f9928dB06317356caACd5641C4Fde4424C7
         - token: sealevel|solanamainnet|HW9NfLGo6YMoM6o5auTvn5h26tWJPpsroUDfGFwvsQsU
+        - token: ethereum|arc|0x91c3FFE1E85a21B94Ac45A50DD4ccC666f572f05
       decimals: 6
       logoURI: /deployments/warp_routes/USDC/logo.svg
       name: USD Coin
       standard: EvmHypCrossCollateralRouter
       symbol: USDC
+      tokenType: crossCollateral
     - addressOrDenom: "0x253821543C24623ecD3ceBCEd704359AF16CF38f"
       chainName: base
       coinGeckoId: usd-coin
@@ -11278,11 +11821,13 @@ USDC/moonpay:
         - token: ethereum|katana|0x936e8A1fBD8317Be59A9B8924a300993c8Bf7ce6
         - token: ethereum|polygon|0x28a96f9928dB06317356caACd5641C4Fde4424C7
         - token: sealevel|solanamainnet|HW9NfLGo6YMoM6o5auTvn5h26tWJPpsroUDfGFwvsQsU
+        - token: ethereum|arc|0x91c3FFE1E85a21B94Ac45A50DD4ccC666f572f05
       decimals: 6
       logoURI: /deployments/warp_routes/USDC/logo.svg
       name: USD Coin
       standard: EvmHypCrossCollateralRouter
       symbol: USDC
+      tokenType: crossCollateral
     - addressOrDenom: "0x6E66a10Ce72fBdFA45Ab7de3693321246E254123"
       chainName: bsc
       coinGeckoId: usd-coin
@@ -11295,6 +11840,7 @@ USDC/moonpay:
         - token: ethereum|katana|0x936e8A1fBD8317Be59A9B8924a300993c8Bf7ce6
         - token: ethereum|polygon|0x28a96f9928dB06317356caACd5641C4Fde4424C7
         - token: sealevel|solanamainnet|HW9NfLGo6YMoM6o5auTvn5h26tWJPpsroUDfGFwvsQsU
+        - token: ethereum|arc|0x91c3FFE1E85a21B94Ac45A50DD4ccC666f572f05
       decimals: 18
       logoURI: /deployments/warp_routes/USDC/logo.svg
       name: USD Coin
@@ -11303,6 +11849,7 @@ USDC/moonpay:
         numerator: 1
       standard: EvmHypCrossCollateralRouter
       symbol: USDC
+      tokenType: crossCollateral
     - addressOrDenom: "0x2bef59e84615371304bd731601f6344F5F304504"
       chainName: citrea
       coinGeckoId: citrea-usd
@@ -11315,11 +11862,13 @@ USDC/moonpay:
         - token: ethereum|katana|0x936e8A1fBD8317Be59A9B8924a300993c8Bf7ce6
         - token: ethereum|polygon|0x28a96f9928dB06317356caACd5641C4Fde4424C7
         - token: sealevel|solanamainnet|HW9NfLGo6YMoM6o5auTvn5h26tWJPpsroUDfGFwvsQsU
+        - token: ethereum|arc|0x91c3FFE1E85a21B94Ac45A50DD4ccC666f572f05
       decimals: 6
       logoURI: /deployments/warp_routes/ctUSD/logo.svg
       name: Citrea USD
       standard: EvmHypCrossCollateralRouter
       symbol: ctUSD
+      tokenType: crossCollateral
     - addressOrDenom: "0xA9C9a8FB36Ce3e5ffBAC3757dA7141262723541F"
       chainName: ethereum
       coinGeckoId: usd-coin
@@ -11332,11 +11881,13 @@ USDC/moonpay:
         - token: ethereum|katana|0x936e8A1fBD8317Be59A9B8924a300993c8Bf7ce6
         - token: ethereum|polygon|0x28a96f9928dB06317356caACd5641C4Fde4424C7
         - token: sealevel|solanamainnet|HW9NfLGo6YMoM6o5auTvn5h26tWJPpsroUDfGFwvsQsU
+        - token: ethereum|arc|0x91c3FFE1E85a21B94Ac45A50DD4ccC666f572f05
       decimals: 6
       logoURI: /deployments/warp_routes/USDC/logo.svg
       name: USD Coin
       standard: EvmHypCrossCollateralRouter
       symbol: USDC
+      tokenType: crossCollateral
     - addressOrDenom: "0x936e8A1fBD8317Be59A9B8924a300993c8Bf7ce6"
       chainName: katana
       coinGeckoId: usd-coin
@@ -11349,11 +11900,13 @@ USDC/moonpay:
         - token: ethereum|ethereum|0xA9C9a8FB36Ce3e5ffBAC3757dA7141262723541F
         - token: ethereum|polygon|0x28a96f9928dB06317356caACd5641C4Fde4424C7
         - token: sealevel|solanamainnet|HW9NfLGo6YMoM6o5auTvn5h26tWJPpsroUDfGFwvsQsU
+        - token: ethereum|arc|0x91c3FFE1E85a21B94Ac45A50DD4ccC666f572f05
       decimals: 6
       logoURI: /deployments/warp_routes/USDC/logo.svg
       name: Vault Bridge USDC
       standard: EvmHypCrossCollateralRouter
       symbol: vbUSDC
+      tokenType: crossCollateral
     - addressOrDenom: "0x28a96f9928dB06317356caACd5641C4Fde4424C7"
       chainName: polygon
       coinGeckoId: usd-coin
@@ -11366,11 +11919,13 @@ USDC/moonpay:
         - token: ethereum|ethereum|0xA9C9a8FB36Ce3e5ffBAC3757dA7141262723541F
         - token: ethereum|katana|0x936e8A1fBD8317Be59A9B8924a300993c8Bf7ce6
         - token: sealevel|solanamainnet|HW9NfLGo6YMoM6o5auTvn5h26tWJPpsroUDfGFwvsQsU
+        - token: ethereum|arc|0x91c3FFE1E85a21B94Ac45A50DD4ccC666f572f05
       decimals: 6
       logoURI: /deployments/warp_routes/USDC/logo.svg
       name: USD Coin
       standard: EvmHypCrossCollateralRouter
       symbol: USDC
+      tokenType: crossCollateral
     - addressOrDenom: HW9NfLGo6YMoM6o5auTvn5h26tWJPpsroUDfGFwvsQsU
       chainName: solanamainnet
       coinGeckoId: xo-cash
@@ -11383,11 +11938,32 @@ USDC/moonpay:
         - token: ethereum|ethereum|0xA9C9a8FB36Ce3e5ffBAC3757dA7141262723541F
         - token: ethereum|katana|0x936e8A1fBD8317Be59A9B8924a300993c8Bf7ce6
         - token: ethereum|polygon|0x28a96f9928dB06317356caACd5641C4Fde4424C7
+        - token: ethereum|arc|0x91c3FFE1E85a21B94Ac45A50DD4ccC666f572f05
       decimals: 6
       logoURI: /deployments/warp_routes/XO/logo.png
       name: XO Cash
       standard: SealevelHypCrossCollateral
       symbol: XO
+      tokenType: crossCollateral
+    - addressOrDenom: "0x91c3FFE1E85a21B94Ac45A50DD4ccC666f572f05"
+      chainName: arc
+      coinGeckoId: usd-coin
+      collateralAddressOrDenom: "0x3600000000000000000000000000000000000000"
+      connections:
+        - token: ethereum|arbitrum|0xeBC079D41C41a0ef7e54aa7Af867df9a621C9bE0
+        - token: ethereum|base|0x253821543C24623ecD3ceBCEd704359AF16CF38f
+        - token: ethereum|bsc|0x6E66a10Ce72fBdFA45Ab7de3693321246E254123
+        - token: ethereum|citrea|0x2bef59e84615371304bd731601f6344F5F304504
+        - token: ethereum|ethereum|0xA9C9a8FB36Ce3e5ffBAC3757dA7141262723541F
+        - token: ethereum|katana|0x936e8A1fBD8317Be59A9B8924a300993c8Bf7ce6
+        - token: ethereum|polygon|0x28a96f9928dB06317356caACd5641C4Fde4424C7
+        - token: sealevel|solanamainnet|HW9NfLGo6YMoM6o5auTvn5h26tWJPpsroUDfGFwvsQsU
+      decimals: 6
+      logoURI: /deployments/warp_routes/USDC/logo.svg
+      name: USDC
+      standard: EvmHypCrossCollateralRouter
+      symbol: USDC
+      tokenType: crossCollateral
 USDC/moonpay-staging:
   tokens:
     - addressOrDenom: "0x92636a0A8AF8896809FCfb509c21F0d10a15304F"
@@ -12705,6 +13281,18 @@ USDG/aleo:
       standard: SealevelHypCollateral
       symbol: USDG
       tokenType: collateral
+USDG/moonpay:
+  tokens:
+    - addressOrDenom: "0x0179d2f23E86ac42Cc83d0E3BfE73e835f75e3E9"
+      chainName: robinhood
+      coinGeckoId: global-dollar
+      collateralAddressOrDenom: "0x5fc5360D0400a0Fd4f2af552ADD042D716F1d168"
+      decimals: 6
+      logoURI: /deployments/warp_routes/USDG/logo.svg
+      name: Global Dollar
+      standard: EvmHypCrossCollateralRouter
+      symbol: USDG
+      tokenType: crossCollateral
 USDN/auroratestnet-nobletestnet:
   tokens:
     - addressOrDenom: "0x2d10ad108d26384329Ac879476Ae0F4cc0531DEC"
@@ -12797,7 +13385,7 @@ USDStar/solanamainnet-sonicsvm:
       symbol: USD*
 USDT/aleo:
   tokens:
-    - addressOrDenom: hyp_warp_token_usdt_v2.aleo/aleo18yynfz0lrfx0tund540vy2z7gju7ekgqsueg5jgu28mpm2z42ufq7qua8y
+    - addressOrDenom: hyp_warp_token_usdt_v3.aleo/aleo1k2n4g0wr9ndczuqcut7l38njknck8nd2m5x2d6lx94pad8765sqqrqggjv
       chainName: aleo
       connections:
         - token: ethereum|bsc|0x1FdA66FA15A261F01F1E09228D41bD0A806d7529
@@ -12816,7 +13404,7 @@ USDT/aleo:
       coinGeckoId: tether
       collateralAddressOrDenom: "0x55d398326f99059ff775485246999027b3197955"
       connections:
-        - token: aleo|aleo|hyp_warp_token_usdt_v2.aleo/aleo18yynfz0lrfx0tund540vy2z7gju7ekgqsueg5jgu28mpm2z42ufq7qua8y
+        - token: aleo|aleo|hyp_warp_token_usdt_v3.aleo/aleo1k2n4g0wr9ndczuqcut7l38njknck8nd2m5x2d6lx94pad8765sqqrqggjv
         - token: ethereum|ethereum|0x3C2064D78e4578E8F936E3db42aEF044E33FBF31
         - token: ethereum|hyperevm|0x36E437699E3658396Bf6229ddDaE54884cf28779
         - token: sealevel|solanamainnet|GZ5zWtLNbQ2qJPymkS9My4AYatQx5HV7MQ9f68vG6GNi
@@ -12832,7 +13420,7 @@ USDT/aleo:
       coinGeckoId: tether
       collateralAddressOrDenom: "0xdAC17F958D2ee523a2206206994597C13D831ec7"
       connections:
-        - token: aleo|aleo|hyp_warp_token_usdt_v2.aleo/aleo18yynfz0lrfx0tund540vy2z7gju7ekgqsueg5jgu28mpm2z42ufq7qua8y
+        - token: aleo|aleo|hyp_warp_token_usdt_v3.aleo/aleo1k2n4g0wr9ndczuqcut7l38njknck8nd2m5x2d6lx94pad8765sqqrqggjv
         - token: ethereum|bsc|0x1FdA66FA15A261F01F1E09228D41bD0A806d7529
         - token: ethereum|hyperevm|0x36E437699E3658396Bf6229ddDaE54884cf28779
         - token: sealevel|solanamainnet|GZ5zWtLNbQ2qJPymkS9My4AYatQx5HV7MQ9f68vG6GNi
@@ -12848,7 +13436,7 @@ USDT/aleo:
       coinGeckoId: tether
       collateralAddressOrDenom: "0xB8CE59FC3717ada4C02eaDF9682A9e934F625ebb"
       connections:
-        - token: aleo|aleo|hyp_warp_token_usdt_v2.aleo/aleo18yynfz0lrfx0tund540vy2z7gju7ekgqsueg5jgu28mpm2z42ufq7qua8y
+        - token: aleo|aleo|hyp_warp_token_usdt_v3.aleo/aleo1k2n4g0wr9ndczuqcut7l38njknck8nd2m5x2d6lx94pad8765sqqrqggjv
         - token: ethereum|bsc|0x1FdA66FA15A261F01F1E09228D41bD0A806d7529
         - token: ethereum|ethereum|0x3C2064D78e4578E8F936E3db42aEF044E33FBF31
         - token: sealevel|solanamainnet|GZ5zWtLNbQ2qJPymkS9My4AYatQx5HV7MQ9f68vG6GNi
@@ -12864,7 +13452,7 @@ USDT/aleo:
       coinGeckoId: tether
       collateralAddressOrDenom: Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB
       connections:
-        - token: aleo|aleo|hyp_warp_token_usdt_v2.aleo/aleo18yynfz0lrfx0tund540vy2z7gju7ekgqsueg5jgu28mpm2z42ufq7qua8y
+        - token: aleo|aleo|hyp_warp_token_usdt_v3.aleo/aleo1k2n4g0wr9ndczuqcut7l38njknck8nd2m5x2d6lx94pad8765sqqrqggjv
         - token: ethereum|bsc|0x1FdA66FA15A261F01F1E09228D41bD0A806d7529
         - token: ethereum|ethereum|0x3C2064D78e4578E8F936E3db42aEF044E33FBF31
         - token: ethereum|hyperevm|0x36E437699E3658396Bf6229ddDaE54884cf28779
@@ -14649,6 +15237,99 @@ WBTC/mantra:
       name: Wrapped BTC
       standard: EvmHypSynthetic
       symbol: WBTC
+WETH/aevo:
+  tokens:
+    - addressOrDenom: "0xF4414fDfA7FD376d1d73E4e0735626AE243c3f62"
+      chainName: aevo
+      collateralAddressOrDenom: "0xEB5eAb7315f6721d90ED8DD007F802ecbFb99cE8"
+      connections:
+        - token: ethereum|arbitrum|0x37306F0C41bfDa6AFBd9a5eeC4B3F2C891bAfc84
+        - token: ethereum|base|0x2d1b3aBCe6698D4Da626aBcD7ad0C72F68c0d3B5
+        - token: ethereum|optimism|0x1D7C125CEF3A9fd0ea66CEA91994bde76Bd6ffe1
+      decimals: 18
+      name: Wrapped Ether
+      standard: EvmHypAevoXERC20
+      symbol: WETH
+      tokenType: xERC20
+    - addressOrDenom: "0x37306F0C41bfDa6AFBd9a5eeC4B3F2C891bAfc84"
+      chainName: arbitrum
+      collateralAddressOrDenom: "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1"
+      connections:
+        - token: ethereum|aevo|0xF4414fDfA7FD376d1d73E4e0735626AE243c3f62
+        - token: ethereum|base|0x2d1b3aBCe6698D4Da626aBcD7ad0C72F68c0d3B5
+        - token: ethereum|optimism|0x1D7C125CEF3A9fd0ea66CEA91994bde76Bd6ffe1
+      decimals: 18
+      name: Wrapped Ether
+      standard: EvmHypCollateral
+      symbol: WETH
+      tokenType: collateral
+    - addressOrDenom: "0x2d1b3aBCe6698D4Da626aBcD7ad0C72F68c0d3B5"
+      chainName: base
+      collateralAddressOrDenom: "0x4200000000000000000000000000000000000006"
+      connections:
+        - token: ethereum|aevo|0xF4414fDfA7FD376d1d73E4e0735626AE243c3f62
+        - token: ethereum|arbitrum|0x37306F0C41bfDa6AFBd9a5eeC4B3F2C891bAfc84
+        - token: ethereum|optimism|0x1D7C125CEF3A9fd0ea66CEA91994bde76Bd6ffe1
+      decimals: 18
+      name: Wrapped Ether
+      standard: EvmHypCollateral
+      symbol: WETH
+      tokenType: collateral
+    - addressOrDenom: "0x1D7C125CEF3A9fd0ea66CEA91994bde76Bd6ffe1"
+      chainName: optimism
+      collateralAddressOrDenom: "0x4200000000000000000000000000000000000006"
+      connections:
+        - token: ethereum|aevo|0xF4414fDfA7FD376d1d73E4e0735626AE243c3f62
+        - token: ethereum|arbitrum|0x37306F0C41bfDa6AFBd9a5eeC4B3F2C891bAfc84
+        - token: ethereum|base|0x2d1b3aBCe6698D4Da626aBcD7ad0C72F68c0d3B5
+      decimals: 18
+      name: Wrapped Ether
+      standard: EvmHypCollateral
+      symbol: WETH
+      tokenType: collateral
+WETH/aevo-staging:
+  tokens:
+    - addressOrDenom: "0x94930Cbfed2483b69DfBed9d96a9CdD7c27D1393"
+      chainName: aevo
+      collateralAddressOrDenom: "0xEB5eAb7315f6721d90ED8DD007F802ecbFb99cE8"
+      decimals: 18
+      name: Wrapped Ether
+      standard: EvmHypAevoXERC20
+      symbol: WETH
+      tokenType: xERC20
+    - addressOrDenom: "0x2b19C3D0c92424A88E8adCB4a0470614aE6b621A"
+      chainName: arbitrum
+      collateralAddressOrDenom: "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1"
+      connections:
+        - token: ethereum|base|0xb0b08c81749846c2c9569701eD320265032897ed
+        - token: ethereum|optimism|0xFE726d94c53f7520E70bf57185d5a1bB4B044782
+      decimals: 18
+      name: Wrapped Ether
+      standard: EvmHypCollateral
+      symbol: WETH
+      tokenType: collateral
+    - addressOrDenom: "0xb0b08c81749846c2c9569701eD320265032897ed"
+      chainName: base
+      collateralAddressOrDenom: "0x4200000000000000000000000000000000000006"
+      connections:
+        - token: ethereum|arbitrum|0x2b19C3D0c92424A88E8adCB4a0470614aE6b621A
+        - token: ethereum|optimism|0xFE726d94c53f7520E70bf57185d5a1bB4B044782
+      decimals: 18
+      name: Wrapped Ether
+      standard: EvmHypCollateral
+      symbol: WETH
+      tokenType: collateral
+    - addressOrDenom: "0xFE726d94c53f7520E70bf57185d5a1bB4B044782"
+      chainName: optimism
+      collateralAddressOrDenom: "0x4200000000000000000000000000000000000006"
+      connections:
+        - token: ethereum|arbitrum|0x2b19C3D0c92424A88E8adCB4a0470614aE6b621A
+        - token: ethereum|base|0xb0b08c81749846c2c9569701eD320265032897ed
+      decimals: 18
+      name: Wrapped Ether
+      standard: EvmHypCollateral
+      symbol: WETH
+      tokenType: collateral
 WETH/artela-base:
   tokens:
     - addressOrDenom: "0xfae4e14D01D9E13FB5db20A0329ED0472A2D96C7"
@@ -15121,6 +15802,37 @@ evENI/bsc:
       name: ECO Voucher ENI 1
       standard: EvmHypSynthetic
       symbol: evENI
+jitoSOL/aleo:
+  options:
+    sealevel:
+      altAddresses:
+        solanamainnet:
+          core: GshxcgXiiWLRTHt5tXEeheX8764yvMeMCU26q59tjTm
+          warpSpecific:
+            - Bve5SWBE3aSGzpoENQmTNS5Vs9VUsaU6kARVkKqqqGrU
+  tokens:
+    - addressOrDenom: hyp_warp_token_jitosol_v2.aleo/aleo1ddzfn6efsuud7lrskycw9mvyzus04jyfu2pqhe0h9jpur8c7dv9sg8e8dt
+      chainName: aleo
+      connections:
+        - token: sealevel|solanamainnet|gMNoFLzCT5qAyURkcuKrtjqs4ptZvc88PqFiC9Ws9kF
+      decimals: 9
+      logoURI: /deployments/warp_routes/jitoSOL/logo.svg
+      name: Jito Staked SOL
+      standard: AleoHypSynthetic
+      symbol: JitoSOL
+      tokenType: synthetic
+    - addressOrDenom: gMNoFLzCT5qAyURkcuKrtjqs4ptZvc88PqFiC9Ws9kF
+      chainName: solanamainnet
+      coinGeckoId: jito-staked-sol
+      collateralAddressOrDenom: J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn
+      connections:
+        - token: aleo|aleo|hyp_warp_token_jitosol_v2.aleo/aleo1ddzfn6efsuud7lrskycw9mvyzus04jyfu2pqhe0h9jpur8c7dv9sg8e8dt
+      decimals: 9
+      logoURI: /deployments/warp_routes/jitoSOL/logo.svg
+      name: Jito Staked SOL
+      standard: SealevelHypCollateral
+      symbol: JitoSOL
+      tokenType: collateral
 jitoSOL/eclipsemainnet-solanamainnet:
   tokens:
     - addressOrDenom: G3hWozA3c4iK5oSX9rTWFFDo5rS9W49bjhWDgg3gDPk8
@@ -15288,12 +16000,10 @@ oUSDT/production:
       collateralAddressOrDenom: "0xFd086bC7CD5C481DCC9C85ebE478A1C0b69FCbb9"
       connections:
         - token: ethereum|base|0x4F0654395d621De4d1101c0F98C1Dba73ca0a61f
-        - token: ethereum|bob|0x155332Fad14bdE126255E6Ab6A09Fe88D2864294
         - token: ethereum|celo|0xbBa1938ff861c77eA1687225B9C33554379Ef327
         - token: ethereum|ethereum|0x88AC0fC430130983c0DDEB4C22574056D8340Ca8
         - token: ethereum|fraxtal|0xa0bD9e96556E27e6FfF0cC0F77496390d9844E1e
         - token: ethereum|ink|0x69158d1A7325Ca547aF66C3bA599F8111f7AB519
-        - token: ethereum|lisk|0x910FF91a92c9141b8352Ad3e50cF13ef9F3169A1
         - token: ethereum|metal|0x4FC916e83F59706Ba1Ccdd607be8cB64753Fe4f0
         - token: ethereum|mode|0x324d0b921C03b1e42eeFD198086A64beC3d736c2
         - token: ethereum|optimism|0x7bD2676c85cca9Fa2203ebA324fb8792fbd520b8
@@ -15316,40 +16026,10 @@ oUSDT/production:
       collateralAddressOrDenom: "0x1217BfE6c773EEC6cc4A38b5Dc45B92292B6E189"
       connections:
         - token: ethereum|arbitrum|0x98d4DD4220Aa0Fe9251ccF7978c9B355D1be276a
-        - token: ethereum|bob|0x155332Fad14bdE126255E6Ab6A09Fe88D2864294
         - token: ethereum|celo|0xbBa1938ff861c77eA1687225B9C33554379Ef327
         - token: ethereum|ethereum|0x88AC0fC430130983c0DDEB4C22574056D8340Ca8
         - token: ethereum|fraxtal|0xa0bD9e96556E27e6FfF0cC0F77496390d9844E1e
         - token: ethereum|ink|0x69158d1A7325Ca547aF66C3bA599F8111f7AB519
-        - token: ethereum|lisk|0x910FF91a92c9141b8352Ad3e50cF13ef9F3169A1
-        - token: ethereum|metal|0x4FC916e83F59706Ba1Ccdd607be8cB64753Fe4f0
-        - token: ethereum|mode|0x324d0b921C03b1e42eeFD198086A64beC3d736c2
-        - token: ethereum|optimism|0x7bD2676c85cca9Fa2203ebA324fb8792fbd520b8
-        - token: ethereum|soneium|0x2dC335bDF489f8e978477Ae53924324697e0f7BB
-        - token: tron|tron|0x123ea3dC00a2799Ff04c6D0F8dcaFe56fA1cA9Fe
-        - token: ethereum|unichain|0x4A8149B1b9e0122941A69D01D23EaE6bD1441b4f
-        - token: ethereum|zerogravity|0xC34aD1fB13a9eE1A0C0AB75aD9B9ceeA0690Cc74
-        - token: ethereum|bsc|0xc283600F0A84162C0a062f7273ABB1F8F111b40C
-      decimals: 6
-      logoURI: /deployments/warp_routes/oUSDT/logo.svg
-      name: OpenUSDT
-      scale:
-        denominator: 1
-        numerator: 1
-      standard: EvmHypVSXERC20
-      symbol: oUSDT
-      tokenType: xERC20
-    - addressOrDenom: "0x155332Fad14bdE126255E6Ab6A09Fe88D2864294"
-      chainName: bob
-      collateralAddressOrDenom: "0x1217BfE6c773EEC6cc4A38b5Dc45B92292B6E189"
-      connections:
-        - token: ethereum|arbitrum|0x98d4DD4220Aa0Fe9251ccF7978c9B355D1be276a
-        - token: ethereum|base|0x4F0654395d621De4d1101c0F98C1Dba73ca0a61f
-        - token: ethereum|celo|0xbBa1938ff861c77eA1687225B9C33554379Ef327
-        - token: ethereum|ethereum|0x88AC0fC430130983c0DDEB4C22574056D8340Ca8
-        - token: ethereum|fraxtal|0xa0bD9e96556E27e6FfF0cC0F77496390d9844E1e
-        - token: ethereum|ink|0x69158d1A7325Ca547aF66C3bA599F8111f7AB519
-        - token: ethereum|lisk|0x910FF91a92c9141b8352Ad3e50cF13ef9F3169A1
         - token: ethereum|metal|0x4FC916e83F59706Ba1Ccdd607be8cB64753Fe4f0
         - token: ethereum|mode|0x324d0b921C03b1e42eeFD198086A64beC3d736c2
         - token: ethereum|optimism|0x7bD2676c85cca9Fa2203ebA324fb8792fbd520b8
@@ -15374,11 +16054,9 @@ oUSDT/production:
       connections:
         - token: ethereum|arbitrum|0x98d4DD4220Aa0Fe9251ccF7978c9B355D1be276a
         - token: ethereum|base|0x4F0654395d621De4d1101c0F98C1Dba73ca0a61f
-        - token: ethereum|bob|0x155332Fad14bdE126255E6Ab6A09Fe88D2864294
         - token: ethereum|ethereum|0x88AC0fC430130983c0DDEB4C22574056D8340Ca8
         - token: ethereum|fraxtal|0xa0bD9e96556E27e6FfF0cC0F77496390d9844E1e
         - token: ethereum|ink|0x69158d1A7325Ca547aF66C3bA599F8111f7AB519
-        - token: ethereum|lisk|0x910FF91a92c9141b8352Ad3e50cF13ef9F3169A1
         - token: ethereum|metal|0x4FC916e83F59706Ba1Ccdd607be8cB64753Fe4f0
         - token: ethereum|mode|0x324d0b921C03b1e42eeFD198086A64beC3d736c2
         - token: ethereum|optimism|0x7bD2676c85cca9Fa2203ebA324fb8792fbd520b8
@@ -15403,11 +16081,9 @@ oUSDT/production:
       connections:
         - token: ethereum|arbitrum|0x98d4DD4220Aa0Fe9251ccF7978c9B355D1be276a
         - token: ethereum|base|0x4F0654395d621De4d1101c0F98C1Dba73ca0a61f
-        - token: ethereum|bob|0x155332Fad14bdE126255E6Ab6A09Fe88D2864294
         - token: ethereum|celo|0xbBa1938ff861c77eA1687225B9C33554379Ef327
         - token: ethereum|fraxtal|0xa0bD9e96556E27e6FfF0cC0F77496390d9844E1e
         - token: ethereum|ink|0x69158d1A7325Ca547aF66C3bA599F8111f7AB519
-        - token: ethereum|lisk|0x910FF91a92c9141b8352Ad3e50cF13ef9F3169A1
         - token: ethereum|metal|0x4FC916e83F59706Ba1Ccdd607be8cB64753Fe4f0
         - token: ethereum|mode|0x324d0b921C03b1e42eeFD198086A64beC3d736c2
         - token: ethereum|optimism|0x7bD2676c85cca9Fa2203ebA324fb8792fbd520b8
@@ -15431,11 +16107,9 @@ oUSDT/production:
       connections:
         - token: ethereum|arbitrum|0x98d4DD4220Aa0Fe9251ccF7978c9B355D1be276a
         - token: ethereum|base|0x4F0654395d621De4d1101c0F98C1Dba73ca0a61f
-        - token: ethereum|bob|0x155332Fad14bdE126255E6Ab6A09Fe88D2864294
         - token: ethereum|celo|0xbBa1938ff861c77eA1687225B9C33554379Ef327
         - token: ethereum|ethereum|0x88AC0fC430130983c0DDEB4C22574056D8340Ca8
         - token: ethereum|ink|0x69158d1A7325Ca547aF66C3bA599F8111f7AB519
-        - token: ethereum|lisk|0x910FF91a92c9141b8352Ad3e50cF13ef9F3169A1
         - token: ethereum|metal|0x4FC916e83F59706Ba1Ccdd607be8cB64753Fe4f0
         - token: ethereum|mode|0x324d0b921C03b1e42eeFD198086A64beC3d736c2
         - token: ethereum|optimism|0x7bD2676c85cca9Fa2203ebA324fb8792fbd520b8
@@ -15459,39 +16133,9 @@ oUSDT/production:
       connections:
         - token: ethereum|arbitrum|0x98d4DD4220Aa0Fe9251ccF7978c9B355D1be276a
         - token: ethereum|base|0x4F0654395d621De4d1101c0F98C1Dba73ca0a61f
-        - token: ethereum|bob|0x155332Fad14bdE126255E6Ab6A09Fe88D2864294
         - token: ethereum|celo|0xbBa1938ff861c77eA1687225B9C33554379Ef327
         - token: ethereum|ethereum|0x88AC0fC430130983c0DDEB4C22574056D8340Ca8
         - token: ethereum|fraxtal|0xa0bD9e96556E27e6FfF0cC0F77496390d9844E1e
-        - token: ethereum|lisk|0x910FF91a92c9141b8352Ad3e50cF13ef9F3169A1
-        - token: ethereum|metal|0x4FC916e83F59706Ba1Ccdd607be8cB64753Fe4f0
-        - token: ethereum|mode|0x324d0b921C03b1e42eeFD198086A64beC3d736c2
-        - token: ethereum|optimism|0x7bD2676c85cca9Fa2203ebA324fb8792fbd520b8
-        - token: ethereum|soneium|0x2dC335bDF489f8e978477Ae53924324697e0f7BB
-        - token: tron|tron|0x123ea3dC00a2799Ff04c6D0F8dcaFe56fA1cA9Fe
-        - token: ethereum|unichain|0x4A8149B1b9e0122941A69D01D23EaE6bD1441b4f
-        - token: ethereum|zerogravity|0xC34aD1fB13a9eE1A0C0AB75aD9B9ceeA0690Cc74
-        - token: ethereum|bsc|0xc283600F0A84162C0a062f7273ABB1F8F111b40C
-      decimals: 6
-      logoURI: /deployments/warp_routes/oUSDT/logo.svg
-      name: OpenUSDT
-      scale:
-        denominator: 1
-        numerator: 1
-      standard: EvmHypVSXERC20
-      symbol: oUSDT
-      tokenType: xERC20
-    - addressOrDenom: "0x910FF91a92c9141b8352Ad3e50cF13ef9F3169A1"
-      chainName: lisk
-      collateralAddressOrDenom: "0x1217BfE6c773EEC6cc4A38b5Dc45B92292B6E189"
-      connections:
-        - token: ethereum|arbitrum|0x98d4DD4220Aa0Fe9251ccF7978c9B355D1be276a
-        - token: ethereum|base|0x4F0654395d621De4d1101c0F98C1Dba73ca0a61f
-        - token: ethereum|bob|0x155332Fad14bdE126255E6Ab6A09Fe88D2864294
-        - token: ethereum|celo|0xbBa1938ff861c77eA1687225B9C33554379Ef327
-        - token: ethereum|ethereum|0x88AC0fC430130983c0DDEB4C22574056D8340Ca8
-        - token: ethereum|fraxtal|0xa0bD9e96556E27e6FfF0cC0F77496390d9844E1e
-        - token: ethereum|ink|0x69158d1A7325Ca547aF66C3bA599F8111f7AB519
         - token: ethereum|metal|0x4FC916e83F59706Ba1Ccdd607be8cB64753Fe4f0
         - token: ethereum|mode|0x324d0b921C03b1e42eeFD198086A64beC3d736c2
         - token: ethereum|optimism|0x7bD2676c85cca9Fa2203ebA324fb8792fbd520b8
@@ -15515,12 +16159,10 @@ oUSDT/production:
       connections:
         - token: ethereum|arbitrum|0x98d4DD4220Aa0Fe9251ccF7978c9B355D1be276a
         - token: ethereum|base|0x4F0654395d621De4d1101c0F98C1Dba73ca0a61f
-        - token: ethereum|bob|0x155332Fad14bdE126255E6Ab6A09Fe88D2864294
         - token: ethereum|celo|0xbBa1938ff861c77eA1687225B9C33554379Ef327
         - token: ethereum|ethereum|0x88AC0fC430130983c0DDEB4C22574056D8340Ca8
         - token: ethereum|fraxtal|0xa0bD9e96556E27e6FfF0cC0F77496390d9844E1e
         - token: ethereum|ink|0x69158d1A7325Ca547aF66C3bA599F8111f7AB519
-        - token: ethereum|lisk|0x910FF91a92c9141b8352Ad3e50cF13ef9F3169A1
         - token: ethereum|mode|0x324d0b921C03b1e42eeFD198086A64beC3d736c2
         - token: ethereum|optimism|0x7bD2676c85cca9Fa2203ebA324fb8792fbd520b8
         - token: ethereum|soneium|0x2dC335bDF489f8e978477Ae53924324697e0f7BB
@@ -15543,12 +16185,10 @@ oUSDT/production:
       connections:
         - token: ethereum|arbitrum|0x98d4DD4220Aa0Fe9251ccF7978c9B355D1be276a
         - token: ethereum|base|0x4F0654395d621De4d1101c0F98C1Dba73ca0a61f
-        - token: ethereum|bob|0x155332Fad14bdE126255E6Ab6A09Fe88D2864294
         - token: ethereum|celo|0xbBa1938ff861c77eA1687225B9C33554379Ef327
         - token: ethereum|ethereum|0x88AC0fC430130983c0DDEB4C22574056D8340Ca8
         - token: ethereum|fraxtal|0xa0bD9e96556E27e6FfF0cC0F77496390d9844E1e
         - token: ethereum|ink|0x69158d1A7325Ca547aF66C3bA599F8111f7AB519
-        - token: ethereum|lisk|0x910FF91a92c9141b8352Ad3e50cF13ef9F3169A1
         - token: ethereum|metal|0x4FC916e83F59706Ba1Ccdd607be8cB64753Fe4f0
         - token: ethereum|optimism|0x7bD2676c85cca9Fa2203ebA324fb8792fbd520b8
         - token: ethereum|soneium|0x2dC335bDF489f8e978477Ae53924324697e0f7BB
@@ -15571,12 +16211,10 @@ oUSDT/production:
       connections:
         - token: ethereum|arbitrum|0x98d4DD4220Aa0Fe9251ccF7978c9B355D1be276a
         - token: ethereum|base|0x4F0654395d621De4d1101c0F98C1Dba73ca0a61f
-        - token: ethereum|bob|0x155332Fad14bdE126255E6Ab6A09Fe88D2864294
         - token: ethereum|celo|0xbBa1938ff861c77eA1687225B9C33554379Ef327
         - token: ethereum|ethereum|0x88AC0fC430130983c0DDEB4C22574056D8340Ca8
         - token: ethereum|fraxtal|0xa0bD9e96556E27e6FfF0cC0F77496390d9844E1e
         - token: ethereum|ink|0x69158d1A7325Ca547aF66C3bA599F8111f7AB519
-        - token: ethereum|lisk|0x910FF91a92c9141b8352Ad3e50cF13ef9F3169A1
         - token: ethereum|metal|0x4FC916e83F59706Ba1Ccdd607be8cB64753Fe4f0
         - token: ethereum|mode|0x324d0b921C03b1e42eeFD198086A64beC3d736c2
         - token: ethereum|soneium|0x2dC335bDF489f8e978477Ae53924324697e0f7BB
@@ -15599,12 +16237,10 @@ oUSDT/production:
       connections:
         - token: ethereum|arbitrum|0x98d4DD4220Aa0Fe9251ccF7978c9B355D1be276a
         - token: ethereum|base|0x4F0654395d621De4d1101c0F98C1Dba73ca0a61f
-        - token: ethereum|bob|0x155332Fad14bdE126255E6Ab6A09Fe88D2864294
         - token: ethereum|celo|0xbBa1938ff861c77eA1687225B9C33554379Ef327
         - token: ethereum|ethereum|0x88AC0fC430130983c0DDEB4C22574056D8340Ca8
         - token: ethereum|fraxtal|0xa0bD9e96556E27e6FfF0cC0F77496390d9844E1e
         - token: ethereum|ink|0x69158d1A7325Ca547aF66C3bA599F8111f7AB519
-        - token: ethereum|lisk|0x910FF91a92c9141b8352Ad3e50cF13ef9F3169A1
         - token: ethereum|metal|0x4FC916e83F59706Ba1Ccdd607be8cB64753Fe4f0
         - token: ethereum|mode|0x324d0b921C03b1e42eeFD198086A64beC3d736c2
         - token: ethereum|optimism|0x7bD2676c85cca9Fa2203ebA324fb8792fbd520b8
@@ -15621,31 +16257,16 @@ oUSDT/production:
       standard: EvmHypVSXERC20
       symbol: oUSDT
       tokenType: xERC20
-    - addressOrDenom: "0x58cc0cB6CcE9844221F7a425Aa04E12449955859"
-      chainName: tea
-      collateralAddressOrDenom: "0x1217BfE6c773EEC6cc4A38b5Dc45B92292B6E189"
-      connections: []
-      decimals: 6
-      logoURI: /deployments/warp_routes/oUSDT/logo.svg
-      name: OpenUSDT
-      scale:
-        denominator: 1
-        numerator: 1
-      standard: EvmHypVSXERC20
-      symbol: oUSDT
-      tokenType: xERC20
     - addressOrDenom: "0x123ea3dC00a2799Ff04c6D0F8dcaFe56fA1cA9Fe"
       chainName: tron
       collateralAddressOrDenom: "0xa614f803b6fd780986a42c78ec9c7f77e6ded13c"
       connections:
         - token: ethereum|arbitrum|0x98d4DD4220Aa0Fe9251ccF7978c9B355D1be276a
         - token: ethereum|base|0x4F0654395d621De4d1101c0F98C1Dba73ca0a61f
-        - token: ethereum|bob|0x155332Fad14bdE126255E6Ab6A09Fe88D2864294
         - token: ethereum|celo|0xbBa1938ff861c77eA1687225B9C33554379Ef327
         - token: ethereum|ethereum|0x88AC0fC430130983c0DDEB4C22574056D8340Ca8
         - token: ethereum|fraxtal|0xa0bD9e96556E27e6FfF0cC0F77496390d9844E1e
         - token: ethereum|ink|0x69158d1A7325Ca547aF66C3bA599F8111f7AB519
-        - token: ethereum|lisk|0x910FF91a92c9141b8352Ad3e50cF13ef9F3169A1
         - token: ethereum|metal|0x4FC916e83F59706Ba1Ccdd607be8cB64753Fe4f0
         - token: ethereum|mode|0x324d0b921C03b1e42eeFD198086A64beC3d736c2
         - token: ethereum|optimism|0x7bD2676c85cca9Fa2203ebA324fb8792fbd520b8
@@ -15668,12 +16289,10 @@ oUSDT/production:
       connections:
         - token: ethereum|arbitrum|0x98d4DD4220Aa0Fe9251ccF7978c9B355D1be276a
         - token: ethereum|base|0x4F0654395d621De4d1101c0F98C1Dba73ca0a61f
-        - token: ethereum|bob|0x155332Fad14bdE126255E6Ab6A09Fe88D2864294
         - token: ethereum|celo|0xbBa1938ff861c77eA1687225B9C33554379Ef327
         - token: ethereum|ethereum|0x88AC0fC430130983c0DDEB4C22574056D8340Ca8
         - token: ethereum|fraxtal|0xa0bD9e96556E27e6FfF0cC0F77496390d9844E1e
         - token: ethereum|ink|0x69158d1A7325Ca547aF66C3bA599F8111f7AB519
-        - token: ethereum|lisk|0x910FF91a92c9141b8352Ad3e50cF13ef9F3169A1
         - token: ethereum|metal|0x4FC916e83F59706Ba1Ccdd607be8cB64753Fe4f0
         - token: ethereum|mode|0x324d0b921C03b1e42eeFD198086A64beC3d736c2
         - token: ethereum|optimism|0x7bD2676c85cca9Fa2203ebA324fb8792fbd520b8
@@ -15696,12 +16315,10 @@ oUSDT/production:
       connections:
         - token: ethereum|arbitrum|0x98d4DD4220Aa0Fe9251ccF7978c9B355D1be276a
         - token: ethereum|base|0x4F0654395d621De4d1101c0F98C1Dba73ca0a61f
-        - token: ethereum|bob|0x155332Fad14bdE126255E6Ab6A09Fe88D2864294
         - token: ethereum|celo|0xbBa1938ff861c77eA1687225B9C33554379Ef327
         - token: ethereum|ethereum|0x88AC0fC430130983c0DDEB4C22574056D8340Ca8
         - token: ethereum|fraxtal|0xa0bD9e96556E27e6FfF0cC0F77496390d9844E1e
         - token: ethereum|ink|0x69158d1A7325Ca547aF66C3bA599F8111f7AB519
-        - token: ethereum|lisk|0x910FF91a92c9141b8352Ad3e50cF13ef9F3169A1
         - token: ethereum|metal|0x4FC916e83F59706Ba1Ccdd607be8cB64753Fe4f0
         - token: ethereum|mode|0x324d0b921C03b1e42eeFD198086A64beC3d736c2
         - token: ethereum|optimism|0x7bD2676c85cca9Fa2203ebA324fb8792fbd520b8
@@ -15724,12 +16341,10 @@ oUSDT/production:
       connections:
         - token: ethereum|arbitrum|0x98d4DD4220Aa0Fe9251ccF7978c9B355D1be276a
         - token: ethereum|base|0x4F0654395d621De4d1101c0F98C1Dba73ca0a61f
-        - token: ethereum|bob|0x155332Fad14bdE126255E6Ab6A09Fe88D2864294
         - token: ethereum|celo|0xbBa1938ff861c77eA1687225B9C33554379Ef327
         - token: ethereum|ethereum|0x88AC0fC430130983c0DDEB4C22574056D8340Ca8
         - token: ethereum|fraxtal|0xa0bD9e96556E27e6FfF0cC0F77496390d9844E1e
         - token: ethereum|ink|0x69158d1A7325Ca547aF66C3bA599F8111f7AB519
-        - token: ethereum|lisk|0x910FF91a92c9141b8352Ad3e50cF13ef9F3169A1
         - token: ethereum|metal|0x4FC916e83F59706Ba1Ccdd607be8cB64753Fe4f0
         - token: ethereum|mode|0x324d0b921C03b1e42eeFD198086A64beC3d736c2
         - token: ethereum|optimism|0x7bD2676c85cca9Fa2203ebA324fb8792fbd520b8
@@ -15753,17 +16368,14 @@ oUSDT/staging:
       collateralAddressOrDenom: "0xFd086bC7CD5C481DCC9C85ebE478A1C0b69FCbb9"
       connections:
         - token: ethereum|base|0xA46248347da3dE91def696689E7997997dA35864
-        - token: ethereum|bob|0x2cd196dae643794bfff70E8D8EaF8f3BA7fCe51D
         - token: ethereum|celo|0x78a2D1891e7D1259695b4795e04285C478E068E6
         - token: ethereum|ethereum|0x8a60E4aC11C2Fac40Dc936E048e05145547A4356
         - token: ethereum|fraxtal|0x086dE790943c23c42176236c392Fa9C35e660cE5
         - token: ethereum|ink|0xBb2eBD68b2FEEe450dce91509897F9AE02211421
-        - token: ethereum|lisk|0xCe3360b0ba136B734c4F296D95FAc11A7deF36e3
         - token: ethereum|metal|0x978a80bC3E97AAD6F71acF9013A015690E77010a
         - token: ethereum|mode|0x0071740Bf129b05C4684abfbBeD248D80971cce2
         - token: ethereum|optimism|0x1D833D392379929f15d03d212DbF8c17001c27e3
         - token: ethereum|soneium|0xA895A9e1D3A2269F57544A8F7E697300626F0900
-        - token: ethereum|tea|0x436024B756b140A6f4d739505172a0c0944c3557
         - token: tron|tron|0x9c9C85d0aD0b8a62Bdcad5Ac057FdF43a70c7Cbb
         - token: ethereum|unichain|0x7189A511D4312148cC0aEf79129417f714e3155E
         - token: ethereum|zerogravity|0x21b5a2fA1f53e94cF4871201aeD30C6ad5E405f2
@@ -15781,45 +16393,14 @@ oUSDT/staging:
       collateralAddressOrDenom: "0x0290B74980C051EB46b84b1236645444e77da0E9"
       connections:
         - token: ethereum|arbitrum|0xf0f6e34FE0EF3EFF572A5D2f3a14d9e5f5cF34E8
-        - token: ethereum|bob|0x2cd196dae643794bfff70E8D8EaF8f3BA7fCe51D
         - token: ethereum|celo|0x78a2D1891e7D1259695b4795e04285C478E068E6
         - token: ethereum|ethereum|0x8a60E4aC11C2Fac40Dc936E048e05145547A4356
         - token: ethereum|fraxtal|0x086dE790943c23c42176236c392Fa9C35e660cE5
         - token: ethereum|ink|0xBb2eBD68b2FEEe450dce91509897F9AE02211421
-        - token: ethereum|lisk|0xCe3360b0ba136B734c4F296D95FAc11A7deF36e3
         - token: ethereum|metal|0x978a80bC3E97AAD6F71acF9013A015690E77010a
         - token: ethereum|mode|0x0071740Bf129b05C4684abfbBeD248D80971cce2
         - token: ethereum|optimism|0x1D833D392379929f15d03d212DbF8c17001c27e3
         - token: ethereum|soneium|0xA895A9e1D3A2269F57544A8F7E697300626F0900
-        - token: ethereum|tea|0x436024B756b140A6f4d739505172a0c0944c3557
-        - token: tron|tron|0x9c9C85d0aD0b8a62Bdcad5Ac057FdF43a70c7Cbb
-        - token: ethereum|unichain|0x7189A511D4312148cC0aEf79129417f714e3155E
-        - token: ethereum|zerogravity|0x21b5a2fA1f53e94cF4871201aeD30C6ad5E405f2
-        - token: ethereum|bsc|0x54599E9872AfC75C6bF70825B636F021641fa3a3
-      decimals: 6
-      name: OpenUSDT
-      scale:
-        denominator: 1
-        numerator: 1
-      standard: EvmHypVSXERC20
-      symbol: oUSDTSTAGE
-      tokenType: xERC20
-    - addressOrDenom: "0x2cd196dae643794bfff70E8D8EaF8f3BA7fCe51D"
-      chainName: bob
-      collateralAddressOrDenom: "0x0290B74980C051EB46b84b1236645444e77da0E9"
-      connections:
-        - token: ethereum|arbitrum|0xf0f6e34FE0EF3EFF572A5D2f3a14d9e5f5cF34E8
-        - token: ethereum|base|0xA46248347da3dE91def696689E7997997dA35864
-        - token: ethereum|celo|0x78a2D1891e7D1259695b4795e04285C478E068E6
-        - token: ethereum|ethereum|0x8a60E4aC11C2Fac40Dc936E048e05145547A4356
-        - token: ethereum|fraxtal|0x086dE790943c23c42176236c392Fa9C35e660cE5
-        - token: ethereum|ink|0xBb2eBD68b2FEEe450dce91509897F9AE02211421
-        - token: ethereum|lisk|0xCe3360b0ba136B734c4F296D95FAc11A7deF36e3
-        - token: ethereum|metal|0x978a80bC3E97AAD6F71acF9013A015690E77010a
-        - token: ethereum|mode|0x0071740Bf129b05C4684abfbBeD248D80971cce2
-        - token: ethereum|optimism|0x1D833D392379929f15d03d212DbF8c17001c27e3
-        - token: ethereum|soneium|0xA895A9e1D3A2269F57544A8F7E697300626F0900
-        - token: ethereum|tea|0x436024B756b140A6f4d739505172a0c0944c3557
         - token: tron|tron|0x9c9C85d0aD0b8a62Bdcad5Ac057FdF43a70c7Cbb
         - token: ethereum|unichain|0x7189A511D4312148cC0aEf79129417f714e3155E
         - token: ethereum|zerogravity|0x21b5a2fA1f53e94cF4871201aeD30C6ad5E405f2
@@ -15839,16 +16420,13 @@ oUSDT/staging:
       connections:
         - token: ethereum|arbitrum|0xf0f6e34FE0EF3EFF572A5D2f3a14d9e5f5cF34E8
         - token: ethereum|base|0xA46248347da3dE91def696689E7997997dA35864
-        - token: ethereum|bob|0x2cd196dae643794bfff70E8D8EaF8f3BA7fCe51D
         - token: ethereum|ethereum|0x8a60E4aC11C2Fac40Dc936E048e05145547A4356
         - token: ethereum|fraxtal|0x086dE790943c23c42176236c392Fa9C35e660cE5
         - token: ethereum|ink|0xBb2eBD68b2FEEe450dce91509897F9AE02211421
-        - token: ethereum|lisk|0xCe3360b0ba136B734c4F296D95FAc11A7deF36e3
         - token: ethereum|metal|0x978a80bC3E97AAD6F71acF9013A015690E77010a
         - token: ethereum|mode|0x0071740Bf129b05C4684abfbBeD248D80971cce2
         - token: ethereum|optimism|0x1D833D392379929f15d03d212DbF8c17001c27e3
         - token: ethereum|soneium|0xA895A9e1D3A2269F57544A8F7E697300626F0900
-        - token: ethereum|tea|0x436024B756b140A6f4d739505172a0c0944c3557
         - token: tron|tron|0x9c9C85d0aD0b8a62Bdcad5Ac057FdF43a70c7Cbb
         - token: ethereum|unichain|0x7189A511D4312148cC0aEf79129417f714e3155E
         - token: ethereum|zerogravity|0x21b5a2fA1f53e94cF4871201aeD30C6ad5E405f2
@@ -15868,16 +16446,13 @@ oUSDT/staging:
       connections:
         - token: ethereum|arbitrum|0xf0f6e34FE0EF3EFF572A5D2f3a14d9e5f5cF34E8
         - token: ethereum|base|0xA46248347da3dE91def696689E7997997dA35864
-        - token: ethereum|bob|0x2cd196dae643794bfff70E8D8EaF8f3BA7fCe51D
         - token: ethereum|celo|0x78a2D1891e7D1259695b4795e04285C478E068E6
         - token: ethereum|fraxtal|0x086dE790943c23c42176236c392Fa9C35e660cE5
         - token: ethereum|ink|0xBb2eBD68b2FEEe450dce91509897F9AE02211421
-        - token: ethereum|lisk|0xCe3360b0ba136B734c4F296D95FAc11A7deF36e3
         - token: ethereum|metal|0x978a80bC3E97AAD6F71acF9013A015690E77010a
         - token: ethereum|mode|0x0071740Bf129b05C4684abfbBeD248D80971cce2
         - token: ethereum|optimism|0x1D833D392379929f15d03d212DbF8c17001c27e3
         - token: ethereum|soneium|0xA895A9e1D3A2269F57544A8F7E697300626F0900
-        - token: ethereum|tea|0x436024B756b140A6f4d739505172a0c0944c3557
         - token: tron|tron|0x9c9C85d0aD0b8a62Bdcad5Ac057FdF43a70c7Cbb
         - token: ethereum|unichain|0x7189A511D4312148cC0aEf79129417f714e3155E
         - token: ethereum|zerogravity|0x21b5a2fA1f53e94cF4871201aeD30C6ad5E405f2
@@ -15896,16 +16471,13 @@ oUSDT/staging:
       connections:
         - token: ethereum|arbitrum|0xf0f6e34FE0EF3EFF572A5D2f3a14d9e5f5cF34E8
         - token: ethereum|base|0xA46248347da3dE91def696689E7997997dA35864
-        - token: ethereum|bob|0x2cd196dae643794bfff70E8D8EaF8f3BA7fCe51D
         - token: ethereum|celo|0x78a2D1891e7D1259695b4795e04285C478E068E6
         - token: ethereum|ethereum|0x8a60E4aC11C2Fac40Dc936E048e05145547A4356
         - token: ethereum|ink|0xBb2eBD68b2FEEe450dce91509897F9AE02211421
-        - token: ethereum|lisk|0xCe3360b0ba136B734c4F296D95FAc11A7deF36e3
         - token: ethereum|metal|0x978a80bC3E97AAD6F71acF9013A015690E77010a
         - token: ethereum|mode|0x0071740Bf129b05C4684abfbBeD248D80971cce2
         - token: ethereum|optimism|0x1D833D392379929f15d03d212DbF8c17001c27e3
         - token: ethereum|soneium|0xA895A9e1D3A2269F57544A8F7E697300626F0900
-        - token: ethereum|tea|0x436024B756b140A6f4d739505172a0c0944c3557
         - token: tron|tron|0x9c9C85d0aD0b8a62Bdcad5Ac057FdF43a70c7Cbb
         - token: ethereum|unichain|0x7189A511D4312148cC0aEf79129417f714e3155E
         - token: ethereum|zerogravity|0x21b5a2fA1f53e94cF4871201aeD30C6ad5E405f2
@@ -15924,44 +16496,13 @@ oUSDT/staging:
       connections:
         - token: ethereum|arbitrum|0xf0f6e34FE0EF3EFF572A5D2f3a14d9e5f5cF34E8
         - token: ethereum|base|0xA46248347da3dE91def696689E7997997dA35864
-        - token: ethereum|bob|0x2cd196dae643794bfff70E8D8EaF8f3BA7fCe51D
         - token: ethereum|celo|0x78a2D1891e7D1259695b4795e04285C478E068E6
         - token: ethereum|ethereum|0x8a60E4aC11C2Fac40Dc936E048e05145547A4356
         - token: ethereum|fraxtal|0x086dE790943c23c42176236c392Fa9C35e660cE5
-        - token: ethereum|lisk|0xCe3360b0ba136B734c4F296D95FAc11A7deF36e3
         - token: ethereum|metal|0x978a80bC3E97AAD6F71acF9013A015690E77010a
         - token: ethereum|mode|0x0071740Bf129b05C4684abfbBeD248D80971cce2
         - token: ethereum|optimism|0x1D833D392379929f15d03d212DbF8c17001c27e3
         - token: ethereum|soneium|0xA895A9e1D3A2269F57544A8F7E697300626F0900
-        - token: ethereum|tea|0x436024B756b140A6f4d739505172a0c0944c3557
-        - token: tron|tron|0x9c9C85d0aD0b8a62Bdcad5Ac057FdF43a70c7Cbb
-        - token: ethereum|unichain|0x7189A511D4312148cC0aEf79129417f714e3155E
-        - token: ethereum|zerogravity|0x21b5a2fA1f53e94cF4871201aeD30C6ad5E405f2
-        - token: ethereum|bsc|0x54599E9872AfC75C6bF70825B636F021641fa3a3
-      decimals: 6
-      name: OpenUSDT
-      scale:
-        denominator: 1
-        numerator: 1
-      standard: EvmHypVSXERC20
-      symbol: oUSDTSTAGE
-      tokenType: xERC20
-    - addressOrDenom: "0xCe3360b0ba136B734c4F296D95FAc11A7deF36e3"
-      chainName: lisk
-      collateralAddressOrDenom: "0x0290B74980C051EB46b84b1236645444e77da0E9"
-      connections:
-        - token: ethereum|arbitrum|0xf0f6e34FE0EF3EFF572A5D2f3a14d9e5f5cF34E8
-        - token: ethereum|base|0xA46248347da3dE91def696689E7997997dA35864
-        - token: ethereum|bob|0x2cd196dae643794bfff70E8D8EaF8f3BA7fCe51D
-        - token: ethereum|celo|0x78a2D1891e7D1259695b4795e04285C478E068E6
-        - token: ethereum|ethereum|0x8a60E4aC11C2Fac40Dc936E048e05145547A4356
-        - token: ethereum|fraxtal|0x086dE790943c23c42176236c392Fa9C35e660cE5
-        - token: ethereum|ink|0xBb2eBD68b2FEEe450dce91509897F9AE02211421
-        - token: ethereum|metal|0x978a80bC3E97AAD6F71acF9013A015690E77010a
-        - token: ethereum|mode|0x0071740Bf129b05C4684abfbBeD248D80971cce2
-        - token: ethereum|optimism|0x1D833D392379929f15d03d212DbF8c17001c27e3
-        - token: ethereum|soneium|0xA895A9e1D3A2269F57544A8F7E697300626F0900
-        - token: ethereum|tea|0x436024B756b140A6f4d739505172a0c0944c3557
         - token: tron|tron|0x9c9C85d0aD0b8a62Bdcad5Ac057FdF43a70c7Cbb
         - token: ethereum|unichain|0x7189A511D4312148cC0aEf79129417f714e3155E
         - token: ethereum|zerogravity|0x21b5a2fA1f53e94cF4871201aeD30C6ad5E405f2
@@ -15980,16 +16521,13 @@ oUSDT/staging:
       connections:
         - token: ethereum|arbitrum|0xf0f6e34FE0EF3EFF572A5D2f3a14d9e5f5cF34E8
         - token: ethereum|base|0xA46248347da3dE91def696689E7997997dA35864
-        - token: ethereum|bob|0x2cd196dae643794bfff70E8D8EaF8f3BA7fCe51D
         - token: ethereum|celo|0x78a2D1891e7D1259695b4795e04285C478E068E6
         - token: ethereum|ethereum|0x8a60E4aC11C2Fac40Dc936E048e05145547A4356
         - token: ethereum|fraxtal|0x086dE790943c23c42176236c392Fa9C35e660cE5
         - token: ethereum|ink|0xBb2eBD68b2FEEe450dce91509897F9AE02211421
-        - token: ethereum|lisk|0xCe3360b0ba136B734c4F296D95FAc11A7deF36e3
         - token: ethereum|mode|0x0071740Bf129b05C4684abfbBeD248D80971cce2
         - token: ethereum|optimism|0x1D833D392379929f15d03d212DbF8c17001c27e3
         - token: ethereum|soneium|0xA895A9e1D3A2269F57544A8F7E697300626F0900
-        - token: ethereum|tea|0x436024B756b140A6f4d739505172a0c0944c3557
         - token: tron|tron|0x9c9C85d0aD0b8a62Bdcad5Ac057FdF43a70c7Cbb
         - token: ethereum|unichain|0x7189A511D4312148cC0aEf79129417f714e3155E
         - token: ethereum|zerogravity|0x21b5a2fA1f53e94cF4871201aeD30C6ad5E405f2
@@ -16008,16 +16546,13 @@ oUSDT/staging:
       connections:
         - token: ethereum|arbitrum|0xf0f6e34FE0EF3EFF572A5D2f3a14d9e5f5cF34E8
         - token: ethereum|base|0xA46248347da3dE91def696689E7997997dA35864
-        - token: ethereum|bob|0x2cd196dae643794bfff70E8D8EaF8f3BA7fCe51D
         - token: ethereum|celo|0x78a2D1891e7D1259695b4795e04285C478E068E6
         - token: ethereum|ethereum|0x8a60E4aC11C2Fac40Dc936E048e05145547A4356
         - token: ethereum|fraxtal|0x086dE790943c23c42176236c392Fa9C35e660cE5
         - token: ethereum|ink|0xBb2eBD68b2FEEe450dce91509897F9AE02211421
-        - token: ethereum|lisk|0xCe3360b0ba136B734c4F296D95FAc11A7deF36e3
         - token: ethereum|metal|0x978a80bC3E97AAD6F71acF9013A015690E77010a
         - token: ethereum|optimism|0x1D833D392379929f15d03d212DbF8c17001c27e3
         - token: ethereum|soneium|0xA895A9e1D3A2269F57544A8F7E697300626F0900
-        - token: ethereum|tea|0x436024B756b140A6f4d739505172a0c0944c3557
         - token: tron|tron|0x9c9C85d0aD0b8a62Bdcad5Ac057FdF43a70c7Cbb
         - token: ethereum|unichain|0x7189A511D4312148cC0aEf79129417f714e3155E
         - token: ethereum|zerogravity|0x21b5a2fA1f53e94cF4871201aeD30C6ad5E405f2
@@ -16036,16 +16571,13 @@ oUSDT/staging:
       connections:
         - token: ethereum|arbitrum|0xf0f6e34FE0EF3EFF572A5D2f3a14d9e5f5cF34E8
         - token: ethereum|base|0xA46248347da3dE91def696689E7997997dA35864
-        - token: ethereum|bob|0x2cd196dae643794bfff70E8D8EaF8f3BA7fCe51D
         - token: ethereum|celo|0x78a2D1891e7D1259695b4795e04285C478E068E6
         - token: ethereum|ethereum|0x8a60E4aC11C2Fac40Dc936E048e05145547A4356
         - token: ethereum|fraxtal|0x086dE790943c23c42176236c392Fa9C35e660cE5
         - token: ethereum|ink|0xBb2eBD68b2FEEe450dce91509897F9AE02211421
-        - token: ethereum|lisk|0xCe3360b0ba136B734c4F296D95FAc11A7deF36e3
         - token: ethereum|metal|0x978a80bC3E97AAD6F71acF9013A015690E77010a
         - token: ethereum|mode|0x0071740Bf129b05C4684abfbBeD248D80971cce2
         - token: ethereum|soneium|0xA895A9e1D3A2269F57544A8F7E697300626F0900
-        - token: ethereum|tea|0x436024B756b140A6f4d739505172a0c0944c3557
         - token: tron|tron|0x9c9C85d0aD0b8a62Bdcad5Ac057FdF43a70c7Cbb
         - token: ethereum|unichain|0x7189A511D4312148cC0aEf79129417f714e3155E
         - token: ethereum|zerogravity|0x21b5a2fA1f53e94cF4871201aeD30C6ad5E405f2
@@ -16064,44 +16596,13 @@ oUSDT/staging:
       connections:
         - token: ethereum|arbitrum|0xf0f6e34FE0EF3EFF572A5D2f3a14d9e5f5cF34E8
         - token: ethereum|base|0xA46248347da3dE91def696689E7997997dA35864
-        - token: ethereum|bob|0x2cd196dae643794bfff70E8D8EaF8f3BA7fCe51D
         - token: ethereum|celo|0x78a2D1891e7D1259695b4795e04285C478E068E6
         - token: ethereum|ethereum|0x8a60E4aC11C2Fac40Dc936E048e05145547A4356
         - token: ethereum|fraxtal|0x086dE790943c23c42176236c392Fa9C35e660cE5
         - token: ethereum|ink|0xBb2eBD68b2FEEe450dce91509897F9AE02211421
-        - token: ethereum|lisk|0xCe3360b0ba136B734c4F296D95FAc11A7deF36e3
         - token: ethereum|metal|0x978a80bC3E97AAD6F71acF9013A015690E77010a
         - token: ethereum|mode|0x0071740Bf129b05C4684abfbBeD248D80971cce2
         - token: ethereum|optimism|0x1D833D392379929f15d03d212DbF8c17001c27e3
-        - token: ethereum|tea|0x436024B756b140A6f4d739505172a0c0944c3557
-        - token: tron|tron|0x9c9C85d0aD0b8a62Bdcad5Ac057FdF43a70c7Cbb
-        - token: ethereum|unichain|0x7189A511D4312148cC0aEf79129417f714e3155E
-        - token: ethereum|zerogravity|0x21b5a2fA1f53e94cF4871201aeD30C6ad5E405f2
-        - token: ethereum|bsc|0x54599E9872AfC75C6bF70825B636F021641fa3a3
-      decimals: 6
-      name: OpenUSDT
-      scale:
-        denominator: 1
-        numerator: 1
-      standard: EvmHypVSXERC20
-      symbol: oUSDTSTAGE
-      tokenType: xERC20
-    - addressOrDenom: "0x436024B756b140A6f4d739505172a0c0944c3557"
-      chainName: tea
-      collateralAddressOrDenom: "0x0290B74980C051EB46b84b1236645444e77da0E9"
-      connections:
-        - token: ethereum|arbitrum|0xf0f6e34FE0EF3EFF572A5D2f3a14d9e5f5cF34E8
-        - token: ethereum|base|0xA46248347da3dE91def696689E7997997dA35864
-        - token: ethereum|bob|0x2cd196dae643794bfff70E8D8EaF8f3BA7fCe51D
-        - token: ethereum|celo|0x78a2D1891e7D1259695b4795e04285C478E068E6
-        - token: ethereum|ethereum|0x8a60E4aC11C2Fac40Dc936E048e05145547A4356
-        - token: ethereum|fraxtal|0x086dE790943c23c42176236c392Fa9C35e660cE5
-        - token: ethereum|ink|0xBb2eBD68b2FEEe450dce91509897F9AE02211421
-        - token: ethereum|lisk|0xCe3360b0ba136B734c4F296D95FAc11A7deF36e3
-        - token: ethereum|metal|0x978a80bC3E97AAD6F71acF9013A015690E77010a
-        - token: ethereum|mode|0x0071740Bf129b05C4684abfbBeD248D80971cce2
-        - token: ethereum|optimism|0x1D833D392379929f15d03d212DbF8c17001c27e3
-        - token: ethereum|soneium|0xA895A9e1D3A2269F57544A8F7E697300626F0900
         - token: tron|tron|0x9c9C85d0aD0b8a62Bdcad5Ac057FdF43a70c7Cbb
         - token: ethereum|unichain|0x7189A511D4312148cC0aEf79129417f714e3155E
         - token: ethereum|zerogravity|0x21b5a2fA1f53e94cF4871201aeD30C6ad5E405f2
@@ -16120,17 +16621,14 @@ oUSDT/staging:
       connections:
         - token: ethereum|arbitrum|0xf0f6e34FE0EF3EFF572A5D2f3a14d9e5f5cF34E8
         - token: ethereum|base|0xA46248347da3dE91def696689E7997997dA35864
-        - token: ethereum|bob|0x2cd196dae643794bfff70E8D8EaF8f3BA7fCe51D
         - token: ethereum|celo|0x78a2D1891e7D1259695b4795e04285C478E068E6
         - token: ethereum|ethereum|0x8a60E4aC11C2Fac40Dc936E048e05145547A4356
         - token: ethereum|fraxtal|0x086dE790943c23c42176236c392Fa9C35e660cE5
         - token: ethereum|ink|0xBb2eBD68b2FEEe450dce91509897F9AE02211421
-        - token: ethereum|lisk|0xCe3360b0ba136B734c4F296D95FAc11A7deF36e3
         - token: ethereum|metal|0x978a80bC3E97AAD6F71acF9013A015690E77010a
         - token: ethereum|mode|0x0071740Bf129b05C4684abfbBeD248D80971cce2
         - token: ethereum|optimism|0x1D833D392379929f15d03d212DbF8c17001c27e3
         - token: ethereum|soneium|0xA895A9e1D3A2269F57544A8F7E697300626F0900
-        - token: ethereum|tea|0x436024B756b140A6f4d739505172a0c0944c3557
         - token: ethereum|unichain|0x7189A511D4312148cC0aEf79129417f714e3155E
         - token: ethereum|zerogravity|0x21b5a2fA1f53e94cF4871201aeD30C6ad5E405f2
         - token: ethereum|bsc|0x54599E9872AfC75C6bF70825B636F021641fa3a3
@@ -16148,17 +16646,14 @@ oUSDT/staging:
       connections:
         - token: ethereum|arbitrum|0xf0f6e34FE0EF3EFF572A5D2f3a14d9e5f5cF34E8
         - token: ethereum|base|0xA46248347da3dE91def696689E7997997dA35864
-        - token: ethereum|bob|0x2cd196dae643794bfff70E8D8EaF8f3BA7fCe51D
         - token: ethereum|celo|0x78a2D1891e7D1259695b4795e04285C478E068E6
         - token: ethereum|ethereum|0x8a60E4aC11C2Fac40Dc936E048e05145547A4356
         - token: ethereum|fraxtal|0x086dE790943c23c42176236c392Fa9C35e660cE5
         - token: ethereum|ink|0xBb2eBD68b2FEEe450dce91509897F9AE02211421
-        - token: ethereum|lisk|0xCe3360b0ba136B734c4F296D95FAc11A7deF36e3
         - token: ethereum|metal|0x978a80bC3E97AAD6F71acF9013A015690E77010a
         - token: ethereum|mode|0x0071740Bf129b05C4684abfbBeD248D80971cce2
         - token: ethereum|optimism|0x1D833D392379929f15d03d212DbF8c17001c27e3
         - token: ethereum|soneium|0xA895A9e1D3A2269F57544A8F7E697300626F0900
-        - token: ethereum|tea|0x436024B756b140A6f4d739505172a0c0944c3557
         - token: tron|tron|0x9c9C85d0aD0b8a62Bdcad5Ac057FdF43a70c7Cbb
         - token: ethereum|zerogravity|0x21b5a2fA1f53e94cF4871201aeD30C6ad5E405f2
         - token: ethereum|bsc|0x54599E9872AfC75C6bF70825B636F021641fa3a3
@@ -16176,17 +16671,14 @@ oUSDT/staging:
       connections:
         - token: ethereum|arbitrum|0xf0f6e34FE0EF3EFF572A5D2f3a14d9e5f5cF34E8
         - token: ethereum|base|0xA46248347da3dE91def696689E7997997dA35864
-        - token: ethereum|bob|0x2cd196dae643794bfff70E8D8EaF8f3BA7fCe51D
         - token: ethereum|celo|0x78a2D1891e7D1259695b4795e04285C478E068E6
         - token: ethereum|ethereum|0x8a60E4aC11C2Fac40Dc936E048e05145547A4356
         - token: ethereum|fraxtal|0x086dE790943c23c42176236c392Fa9C35e660cE5
         - token: ethereum|ink|0xBb2eBD68b2FEEe450dce91509897F9AE02211421
-        - token: ethereum|lisk|0xCe3360b0ba136B734c4F296D95FAc11A7deF36e3
         - token: ethereum|metal|0x978a80bC3E97AAD6F71acF9013A015690E77010a
         - token: ethereum|mode|0x0071740Bf129b05C4684abfbBeD248D80971cce2
         - token: ethereum|optimism|0x1D833D392379929f15d03d212DbF8c17001c27e3
         - token: ethereum|soneium|0xA895A9e1D3A2269F57544A8F7E697300626F0900
-        - token: ethereum|tea|0x436024B756b140A6f4d739505172a0c0944c3557
         - token: tron|tron|0x9c9C85d0aD0b8a62Bdcad5Ac057FdF43a70c7Cbb
         - token: ethereum|unichain|0x7189A511D4312148cC0aEf79129417f714e3155E
         - token: ethereum|bsc|0x54599E9872AfC75C6bF70825B636F021641fa3a3
@@ -16204,17 +16696,14 @@ oUSDT/staging:
       connections:
         - token: ethereum|arbitrum|0xf0f6e34FE0EF3EFF572A5D2f3a14d9e5f5cF34E8
         - token: ethereum|base|0xA46248347da3dE91def696689E7997997dA35864
-        - token: ethereum|bob|0x2cd196dae643794bfff70E8D8EaF8f3BA7fCe51D
         - token: ethereum|celo|0x78a2D1891e7D1259695b4795e04285C478E068E6
         - token: ethereum|ethereum|0x8a60E4aC11C2Fac40Dc936E048e05145547A4356
         - token: ethereum|fraxtal|0x086dE790943c23c42176236c392Fa9C35e660cE5
         - token: ethereum|ink|0xBb2eBD68b2FEEe450dce91509897F9AE02211421
-        - token: ethereum|lisk|0xCe3360b0ba136B734c4F296D95FAc11A7deF36e3
         - token: ethereum|metal|0x978a80bC3E97AAD6F71acF9013A015690E77010a
         - token: ethereum|mode|0x0071740Bf129b05C4684abfbBeD248D80971cce2
         - token: ethereum|optimism|0x1D833D392379929f15d03d212DbF8c17001c27e3
         - token: ethereum|soneium|0xA895A9e1D3A2269F57544A8F7E697300626F0900
-        - token: ethereum|tea|0x436024B756b140A6f4d739505172a0c0944c3557
         - token: tron|tron|0x9c9C85d0aD0b8a62Bdcad5Ac057FdF43a70c7Cbb
         - token: ethereum|unichain|0x7189A511D4312148cC0aEf79129417f714e3155E
         - token: ethereum|zerogravity|0x21b5a2fA1f53e94cF4871201aeD30C6ad5E405f2
