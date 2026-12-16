@@ -5,7 +5,7 @@ import { getFilePaths } from './utils.js';
 const directories = ['./chains', './deployments'];
 const MAX_FILE_SIZE = 100 * 1024; // 100KBs
 const RASTER_IMAGE_REGEX = /<image[^>]*>/i;
-const RASTER_IMAGE_EXCEPTIONS = ['chains/kiichain/logo.svg'];
+const RASTER_IMAGE_EXCEPTIONS = ['chains/collect/logo.svg', 'chains/kiichain/logo.svg'];
 
 const invalidNameSVGs = [];
 const invalidSizeSVGs = [];
