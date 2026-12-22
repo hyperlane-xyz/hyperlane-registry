@@ -77,10 +77,10 @@ arbitrum:
       - domains:
           arc: "0xE086378F7f0afd5C3ff95E10B5e7806a0901b33f"
           base: "0xE086378F7f0afd5C3ff95E10B5e7806a0901b33f"
-          bsc: "0xee8D5aeB5E486c57c54B1B9D2b82614D4131ddE1"
-          citrea: "0xee8D5aeB5E486c57c54B1B9D2b82614D4131ddE1"
+          bsc: "0xFC11c0f5fAA30c1323bf68492c3C1bcBC5fCD258"
+          citrea: "0xFC11c0f5fAA30c1323bf68492c3C1bcBC5fCD258"
           ethereum: "0xE086378F7f0afd5C3ff95E10B5e7806a0901b33f"
-          katana: "0xee8D5aeB5E486c57c54B1B9D2b82614D4131ddE1"
+          katana: "0xFC11c0f5fAA30c1323bf68492c3C1bcBC5fCD258"
           polygon: "0xE086378F7f0afd5C3ff95E10B5e7806a0901b33f"
           robinhood:
             domains: {}
@@ -292,6 +292,8 @@ arc:
       - bridge: "0x56a255A080584de4433D0Fe6587F4C0105715589"
     "42161":
       - bridge: "0x16BF93e259ee7f7074453a2948379C35C6851b71"
+      - bridge: "0x56a255A080584de4433D0Fe6587F4C0105715589"
+    "56":
       - bridge: "0x56a255A080584de4433D0Fe6587F4C0105715589"
     "8453":
       - bridge: "0x16BF93e259ee7f7074453a2948379C35C6851b71"
@@ -636,10 +638,10 @@ base:
       - domains:
           arbitrum: "0x31169ee5A8C0D680de74461d7B5394fFc7C3576B"
           arc: "0x31169ee5A8C0D680de74461d7B5394fFc7C3576B"
-          bsc: "0xCC7D3771aD7c52eA5AB929482e43dBbb866FDbe5"
-          citrea: "0xCC7D3771aD7c52eA5AB929482e43dBbb866FDbe5"
+          bsc: "0x93508BC73696a17cf0000A75b88f35C271A08af8"
+          citrea: "0x93508BC73696a17cf0000A75b88f35C271A08af8"
           ethereum: "0x31169ee5A8C0D680de74461d7B5394fFc7C3576B"
-          katana: "0xCC7D3771aD7c52eA5AB929482e43dBbb866FDbe5"
+          katana: "0x93508BC73696a17cf0000A75b88f35C271A08af8"
           polygon: "0x31169ee5A8C0D680de74461d7B5394fFc7C3576B"
           robinhood:
             domains: {}
@@ -849,6 +851,8 @@ bsc:
       - bridge: "0x1eebF9d94a5E707E30f18b9aB3295D963C111fb7"
     "42161":
       - bridge: "0x1eebF9d94a5E707E30f18b9aB3295D963C111fb7"
+    "5042":
+      - bridge: "0x1eebF9d94a5E707E30f18b9aB3295D963C111fb7"
     "8453":
       - bridge: "0x1eebF9d94a5E707E30f18b9aB3295D963C111fb7"
   crossCollateralRouters:
@@ -872,16 +876,16 @@ bsc:
         owner: "0x269Af9E53192AF49a22ff47e30b89dE1375AE1fd"
         type: defaultFallbackRoutingIsm
       - domains:
-          arbitrum: "0x0e6d21a2DEf40E24d7Eb20aA3bECADf8eC7756b0"
+          arbitrum: "0x7E11b2FAedfC8B771924D8653A07F869fdC3AdDA"
           arc:
             domains: {}
             owner: "0x269Af9E53192AF49a22ff47e30b89dE1375AE1fd"
             type: defaultFallbackRoutingIsm
-          base: "0x0e6d21a2DEf40E24d7Eb20aA3bECADf8eC7756b0"
-          citrea: "0x0e6d21a2DEf40E24d7Eb20aA3bECADf8eC7756b0"
-          ethereum: "0x0e6d21a2DEf40E24d7Eb20aA3bECADf8eC7756b0"
-          katana: "0x0e6d21a2DEf40E24d7Eb20aA3bECADf8eC7756b0"
-          polygon: "0x0e6d21a2DEf40E24d7Eb20aA3bECADf8eC7756b0"
+          base: "0x7E11b2FAedfC8B771924D8653A07F869fdC3AdDA"
+          citrea: "0x7E11b2FAedfC8B771924D8653A07F869fdC3AdDA"
+          ethereum: "0x7E11b2FAedfC8B771924D8653A07F869fdC3AdDA"
+          katana: "0x7E11b2FAedfC8B771924D8653A07F869fdC3AdDA"
+          polygon: "0x7E11b2FAedfC8B771924D8653A07F869fdC3AdDA"
           robinhood:
             domains: {}
             owner: "0x269Af9E53192AF49a22ff47e30b89dE1375AE1fd"
@@ -1116,16 +1120,16 @@ citrea:
         owner: "0x682bc0Aca87491ECB3683911996F1d573F989141"
         type: defaultFallbackRoutingIsm
       - domains:
-          arbitrum: "0x7BfaF6e40560b6DB6A1540F71203ae7bD2BC7711"
+          arbitrum: "0xaf38Dc0B0661E638DdB159eafCeDCE80A52851Dd"
           arc:
             domains: {}
             owner: "0x682bc0Aca87491ECB3683911996F1d573F989141"
             type: defaultFallbackRoutingIsm
-          base: "0x7BfaF6e40560b6DB6A1540F71203ae7bD2BC7711"
-          bsc: "0x7BfaF6e40560b6DB6A1540F71203ae7bD2BC7711"
-          ethereum: "0x7BfaF6e40560b6DB6A1540F71203ae7bD2BC7711"
-          katana: "0x7BfaF6e40560b6DB6A1540F71203ae7bD2BC7711"
-          polygon: "0x7BfaF6e40560b6DB6A1540F71203ae7bD2BC7711"
+          base: "0xaf38Dc0B0661E638DdB159eafCeDCE80A52851Dd"
+          bsc: "0xaf38Dc0B0661E638DdB159eafCeDCE80A52851Dd"
+          ethereum: "0xaf38Dc0B0661E638DdB159eafCeDCE80A52851Dd"
+          katana: "0xaf38Dc0B0661E638DdB159eafCeDCE80A52851Dd"
+          polygon: "0xaf38Dc0B0661E638DdB159eafCeDCE80A52851Dd"
           robinhood:
             domains: {}
             owner: "0x682bc0Aca87491ECB3683911996F1d573F989141"
@@ -1389,9 +1393,9 @@ ethereum:
           arbitrum: "0x7A576Bb5291567cfDbB4585B1911CF7C9891ea07"
           arc: "0x7A576Bb5291567cfDbB4585B1911CF7C9891ea07"
           base: "0x7A576Bb5291567cfDbB4585B1911CF7C9891ea07"
-          bsc: "0xFfD28a634c51262F129FeD217c11E9bA166e2508"
-          citrea: "0xFfD28a634c51262F129FeD217c11E9bA166e2508"
-          katana: "0xFfD28a634c51262F129FeD217c11E9bA166e2508"
+          bsc: "0xFC0fd06DA7c556d2d9957Aa734Ff5f4ED55abCd3"
+          citrea: "0xFC0fd06DA7c556d2d9957Aa734Ff5f4ED55abCd3"
+          katana: "0xFC0fd06DA7c556d2d9957Aa734Ff5f4ED55abCd3"
           polygon: "0x7A576Bb5291567cfDbB4585B1911CF7C9891ea07"
           robinhood:
             domains: {}
@@ -1613,16 +1617,16 @@ katana:
         owner: "0x956993Aee1CFFA32942b5ddC6Db2E8620b85cfbC"
         type: defaultFallbackRoutingIsm
       - domains:
-          arbitrum: "0x7BfaF6e40560b6DB6A1540F71203ae7bD2BC7711"
+          arbitrum: "0xaf38Dc0B0661E638DdB159eafCeDCE80A52851Dd"
           arc:
             domains: {}
             owner: "0x956993Aee1CFFA32942b5ddC6Db2E8620b85cfbC"
             type: defaultFallbackRoutingIsm
-          base: "0x7BfaF6e40560b6DB6A1540F71203ae7bD2BC7711"
-          bsc: "0x7BfaF6e40560b6DB6A1540F71203ae7bD2BC7711"
-          citrea: "0x7BfaF6e40560b6DB6A1540F71203ae7bD2BC7711"
-          ethereum: "0x7BfaF6e40560b6DB6A1540F71203ae7bD2BC7711"
-          polygon: "0x7BfaF6e40560b6DB6A1540F71203ae7bD2BC7711"
+          base: "0xaf38Dc0B0661E638DdB159eafCeDCE80A52851Dd"
+          bsc: "0xaf38Dc0B0661E638DdB159eafCeDCE80A52851Dd"
+          citrea: "0xaf38Dc0B0661E638DdB159eafCeDCE80A52851Dd"
+          ethereum: "0xaf38Dc0B0661E638DdB159eafCeDCE80A52851Dd"
+          polygon: "0xaf38Dc0B0661E638DdB159eafCeDCE80A52851Dd"
           robinhood:
             domains: {}
             owner: "0x956993Aee1CFFA32942b5ddC6Db2E8620b85cfbC"
@@ -1897,10 +1901,10 @@ polygon:
           arbitrum: "0x07d89DE0F7E18c9bcAAE81F44aee9CA02EBeE872"
           arc: "0x07d89DE0F7E18c9bcAAE81F44aee9CA02EBeE872"
           base: "0x07d89DE0F7E18c9bcAAE81F44aee9CA02EBeE872"
-          bsc: "0xdd7Ed4C267913E54868039FBa09e6Cd3d0Ac7Dcd"
-          citrea: "0xdd7Ed4C267913E54868039FBa09e6Cd3d0Ac7Dcd"
+          bsc: "0x495066D12B8FCAA71173a01E0C3a677Eda8C439f"
+          citrea: "0x495066D12B8FCAA71173a01E0C3a677Eda8C439f"
           ethereum: "0x07d89DE0F7E18c9bcAAE81F44aee9CA02EBeE872"
-          katana: "0xdd7Ed4C267913E54868039FBa09e6Cd3d0Ac7Dcd"
+          katana: "0x495066D12B8FCAA71173a01E0C3a677Eda8C439f"
           robinhood:
             domains: {}
             owner: "0x8708C96f9879805c2E54818865cbFF27fb64000D"
