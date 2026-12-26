@@ -6357,6 +6357,52 @@ POL/polygon-zeronetwork:
       name: Polygon Ecosystem Token
       standard: EvmHypSynthetic
       symbol: POL
+POP/bsc-popcateum:
+  tokens:
+    - addressOrDenom: "0xD1D8d0de30161b76DA24E215F7c25842E43d63E8"
+      chainName: bsc
+      connections:
+        - token: ethereum|popcateum|0x5958149AA16d846497dCD158d102172B5C863e93
+      decimals: 18
+      logoURI: /deployments/warp_routes/POP/logo.svg
+      name: Popcateum
+      standard: EvmHypSynthetic
+      symbol: POP
+      tokenType: synthetic
+    - addressOrDenom: "0x5958149AA16d846497dCD158d102172B5C863e93"
+      chainName: popcateum
+      connections:
+        - token: ethereum|bsc|0xD1D8d0de30161b76DA24E215F7c25842E43d63E8
+      decimals: 18
+      logoURI: /deployments/warp_routes/POP/logo.svg
+      name: Popcateum
+      standard: EvmHypNative
+      symbol: POP
+      tokenType: native
+POP/popcateum-solanamainnet:
+  tokens:
+    - addressOrDenom: "0x5c9C8355739a3299eEA6917f4F1a17a3ccd50831"
+      chainName: popcateum
+      connections:
+        - token: sealevel|solanamainnet|AKWVf6DQAYxnBYL2sxaoMzQ953Wpmg3XwuWw74QfMror
+      decimals: 18
+      logoURI: /deployments/warp_routes/POP/logo.svg
+      name: Popcateum
+      standard: EvmHypNative
+      symbol: POP
+      tokenType: native
+    - addressOrDenom: AKWVf6DQAYxnBYL2sxaoMzQ953Wpmg3XwuWw74QfMror
+      chainName: solanamainnet
+      collateralAddressOrDenom: HcQdsMXWseAq54auz9RteUwpKZM51fBPEyzbHAYUuKDf
+      connections:
+        - token: ethereum|popcateum|0x5c9C8355739a3299eEA6917f4F1a17a3ccd50831
+      decimals: 9
+      logoURI: /deployments/warp_routes/POP/logo.svg
+      name: Popcateum
+      scale: 1000000000
+      standard: SealevelHypSynthetic
+      symbol: POP
+      tokenType: synthetic
 POPCAT/solanamainnet-soon:
   tokens:
     - addressOrDenom: BSrwJNiHM88XRYX93CRXGSTR4GfnZfxn3kTa4rvanPKr
@@ -9038,6 +9084,44 @@ USDC/bsc-polygon-prom:
       name: USD Coin
       standard: EvmHypCollateral
       symbol: USDC
+USDC/bsc-popcateum-solanamainnet:
+  tokens:
+    - addressOrDenom: "0x1f79b92E645Bb2919Fb4BE41192e23ac53A063e6"
+      chainName: bsc
+      collateralAddressOrDenom: "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d"
+      connections:
+        - token: ethereum|popcateum|0x62e80F1d9508618B9b5968E3eF8799dA5856e59F
+      decimals: 18
+      logoURI: /deployments/warp_routes/USDC/logo.svg
+      name: USD Coin
+      scale: 1
+      standard: EvmHypCollateral
+      symbol: USDC
+      tokenType: collateral
+    - addressOrDenom: "0x62e80F1d9508618B9b5968E3eF8799dA5856e59F"
+      chainName: popcateum
+      connections:
+        - token: ethereum|bsc|0x1f79b92E645Bb2919Fb4BE41192e23ac53A063e6
+        - token: sealevel|solanamainnet|CxaR8aKmXF7Zvr4cJhXwpXZjckBUPgRG6v7NwyTHkkbn
+      decimals: 6
+      logoURI: /deployments/warp_routes/USDC/logo.svg
+      name: Bridged USDC (Hyperlane)
+      scale: 1000000000000
+      standard: EvmHypSynthetic
+      symbol: USDC
+      tokenType: synthetic
+    - addressOrDenom: CxaR8aKmXF7Zvr4cJhXwpXZjckBUPgRG6v7NwyTHkkbn
+      chainName: solanamainnet
+      collateralAddressOrDenom: EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v
+      connections:
+        - token: ethereum|popcateum|0x62e80F1d9508618B9b5968E3eF8799dA5856e59F
+      decimals: 6
+      logoURI: /deployments/warp_routes/USDC/logo.svg
+      name: USD Coin
+      scale: 1000000000000
+      standard: SealevelHypCollateral
+      symbol: USDC
+      tokenType: collateral
 USDC/bsc-prom:
   tokens:
     - addressOrDenom: "0xb4aF6757691573f0acAbA35A724a8E0EE049aB5a"
@@ -13696,6 +13780,31 @@ USDT/bsc-polygon-prom:
       name: Tether USD
       standard: EvmHypCollateral
       symbol: USDT
+USDT/bsc-popcateum:
+  tokens:
+    - addressOrDenom: "0x951586A7B6Ba70Ce7096bA702016a0C91714328D"
+      chainName: bsc
+      collateralAddressOrDenom: "0x55d398326f99059ff775485246999027b3197955"
+      connections:
+        - token: ethereum|popcateum|0x42A60B659dbec356dC5648057A5ed99E6b127427
+      decimals: 18
+      logoURI: /deployments/warp_routes/USDT/logo.svg
+      name: Tether USD
+      scale: 1
+      standard: EvmHypCollateral
+      symbol: USDT
+      tokenType: collateral
+    - addressOrDenom: "0x42A60B659dbec356dC5648057A5ed99E6b127427"
+      chainName: popcateum
+      connections:
+        - token: ethereum|bsc|0x951586A7B6Ba70Ce7096bA702016a0C91714328D
+      decimals: 6
+      logoURI: /deployments/warp_routes/USDT/logo.svg
+      name: Bridged USDT (Hyperlane)
+      scale: 1000000000000
+      standard: EvmHypSynthetic
+      symbol: USDT
+      tokenType: synthetic
 USDT/bsc-prom:
   tokens:
     - addressOrDenom: "0xCf2D543345728da295CC5d3A3d54B117979643f8"
