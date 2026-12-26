@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=../schema.json
+tokens:
+  - addressOrDenom: "0x5c9C8355739a3299eEA6917f4F1a17a3ccd50831"
+    chainName: popcateum
+    connections:
+      - token: sealevel|solanamainnet|AKWVf6DQAYxnBYL2sxaoMzQ953Wpmg3XwuWw74QfMror
+    decimals: 18
+    logoURI: /deployments/warp_routes/POP/logo.svg
+    name: Popcateum
+    standard: EvmHypNative
+    symbol: POP
+    tokenType: native
+  - addressOrDenom: AKWVf6DQAYxnBYL2sxaoMzQ953Wpmg3XwuWw74QfMror
+    chainName: solanamainnet
+    collateralAddressOrDenom: HcQdsMXWseAq54auz9RteUwpKZM51fBPEyzbHAYUuKDf
+    connections:
+      - token: ethereum|popcateum|0x5c9C8355739a3299eEA6917f4F1a17a3ccd50831
+    decimals: 9
+    logoURI: /deployments/warp_routes/POP/logo.svg
+    name: Popcateum
+    scale: 1000000000
+    standard: SealevelHypSynthetic
+    symbol: POP
+    tokenType: synthetic
