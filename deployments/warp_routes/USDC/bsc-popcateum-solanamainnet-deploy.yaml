@@ -1,0 +1,38 @@
+bsc:
+  decimals: 18
+  interchainSecurityModule:
+    domains:
+      popcateum:
+        threshold: 1
+        type: messageIdMultisigIsm
+        validators:
+          - "0xb7bDc6599d25C28CA5C5c2340625d1510A8bb8Aa"
+    owner: "0xF9eF674247ad06d73aFE0144403dE2Ee7F1a4c37"
+    type: domainRoutingIsm
+  owner: "0xF9eF674247ad06d73aFE0144403dE2Ee7F1a4c37"
+  remoteRouters:
+    popcateum:
+      address: "0x62e80F1d9508618B9b5968E3eF8799dA5856e59F"
+  scale: 1
+  token: "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d"
+  type: collateral
+popcateum:
+  decimals: 6
+  hook: "0xf91c45991D6aDe814787a1f17220742Dd31ED5a1"
+  interchainSecurityModule: "0xf91c45991D6aDe814787a1f17220742Dd31ED5a1"
+  name: Bridged USDC (Hyperlane)
+  owner: "0x913C6D22CBE92BAbF61B405340fBF14e197a8B64"
+  scale: 1000000000000
+  symbol: USDC
+  totalSupply: 0
+  type: synthetic
+solanamainnet:
+  decimals: 6
+  interchainSecurityModule: DePtt2RtrsFfSnrEgWnJoMiPzMX2hW5mtjF4GQiivCeS
+  owner: 6P4dkKS7QfQB8MHTah5cwEVBYNFXnJbRAE7oXnKw5aN7
+  remoteRouters:
+    popcateum:
+      address: "0x62e80F1d9508618B9b5968E3eF8799dA5856e59F"
+  scale: 1000000000000
+  token: EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v
+  type: collateral

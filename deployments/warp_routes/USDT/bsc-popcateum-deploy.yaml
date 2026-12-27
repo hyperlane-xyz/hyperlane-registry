@@ -1,0 +1,28 @@
+bsc:
+  decimals: 18
+  interchainSecurityModule:
+    domains:
+      popcateum:
+        threshold: 1
+        type: messageIdMultisigIsm
+        validators:
+          - "0xb7bDc6599d25C28CA5C5c2340625d1510A8bb8Aa"
+    owner: "0xF9eF674247ad06d73aFE0144403dE2Ee7F1a4c37"
+    type: domainRoutingIsm
+  owner: "0xF9eF674247ad06d73aFE0144403dE2Ee7F1a4c37"
+  remoteRouters:
+    popcateum:
+      address: "0x42A60B659dbec356dC5648057A5ed99E6b127427"
+  scale: 1
+  token: "0x55d398326f99059ff775485246999027b3197955"
+  type: collateral
+popcateum:
+  decimals: 6
+  hook: "0x3c58A3Ee314A91905E3eBEe85DCdC7c1DE4574af"
+  interchainSecurityModule: "0x3c58A3Ee314A91905E3eBEe85DCdC7c1DE4574af"
+  name: Bridged USDT (Hyperlane)
+  owner: "0x913C6D22CBE92BAbF61B405340fBF14e197a8B64"
+  scale: 1000000000000
+  symbol: USDT
+  totalSupply: 0
+  type: synthetic

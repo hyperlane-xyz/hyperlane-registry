@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../schema.json
+tokens:
+  - addressOrDenom: "0xD1D8d0de30161b76DA24E215F7c25842E43d63E8"
+    chainName: bsc
+    connections:
+      - token: ethereum|popcateum|0x5958149AA16d846497dCD158d102172B5C863e93
+    decimals: 18
+    logoURI: /deployments/warp_routes/POP/logo.svg
+    name: Popcateum
+    standard: EvmHypSynthetic
+    symbol: POP
+    tokenType: synthetic
+  - addressOrDenom: "0x5958149AA16d846497dCD158d102172B5C863e93"
+    chainName: popcateum
+    connections:
+      - token: ethereum|bsc|0xD1D8d0de30161b76DA24E215F7c25842E43d63E8
+    decimals: 18
+    logoURI: /deployments/warp_routes/POP/logo.svg
+    name: Popcateum
+    standard: EvmHypNative
+    symbol: POP
+    tokenType: native

@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=../schema.json
+tokens:
+  - addressOrDenom: "0x951586A7B6Ba70Ce7096bA702016a0C91714328D"
+    chainName: bsc
+    collateralAddressOrDenom: "0x55d398326f99059ff775485246999027b3197955"
+    connections:
+      - token: ethereum|popcateum|0x42A60B659dbec356dC5648057A5ed99E6b127427
+    decimals: 18
+    logoURI: /deployments/warp_routes/USDT/logo.svg
+    name: Tether USD
+    scale: 1
+    standard: EvmHypCollateral
+    symbol: USDT
+    tokenType: collateral
+  - addressOrDenom: "0x42A60B659dbec356dC5648057A5ed99E6b127427"
+    chainName: popcateum
+    connections:
+      - token: ethereum|bsc|0x951586A7B6Ba70Ce7096bA702016a0C91714328D
+    decimals: 6
+    logoURI: /deployments/warp_routes/USDT/logo.svg
+    name: Bridged USDT (Hyperlane)
+    scale: 1000000000000
+    standard: EvmHypSynthetic
+    symbol: USDT
+    tokenType: synthetic

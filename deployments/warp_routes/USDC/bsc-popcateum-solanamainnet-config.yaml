@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../schema.json
+tokens:
+  - addressOrDenom: "0x1f79b92E645Bb2919Fb4BE41192e23ac53A063e6"
+    chainName: bsc
+    collateralAddressOrDenom: "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d"
+    connections:
+      - token: ethereum|popcateum|0x62e80F1d9508618B9b5968E3eF8799dA5856e59F
+    decimals: 18
+    logoURI: /deployments/warp_routes/USDC/logo.svg
+    name: USD Coin
+    scale: 1
+    standard: EvmHypCollateral
+    symbol: USDC
+    tokenType: collateral
+  - addressOrDenom: "0x62e80F1d9508618B9b5968E3eF8799dA5856e59F"
+    chainName: popcateum
+    connections:
+      - token: ethereum|bsc|0x1f79b92E645Bb2919Fb4BE41192e23ac53A063e6
+      - token: sealevel|solanamainnet|CxaR8aKmXF7Zvr4cJhXwpXZjckBUPgRG6v7NwyTHkkbn
+    decimals: 6
+    logoURI: /deployments/warp_routes/USDC/logo.svg
+    name: Bridged USDC (Hyperlane)
+    scale: 1000000000000
+    standard: EvmHypSynthetic
+    symbol: USDC
+    tokenType: synthetic
+  - addressOrDenom: CxaR8aKmXF7Zvr4cJhXwpXZjckBUPgRG6v7NwyTHkkbn
+    chainName: solanamainnet
+    collateralAddressOrDenom: EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v
+    connections:
+      - token: ethereum|popcateum|0x62e80F1d9508618B9b5968E3eF8799dA5856e59F
+    decimals: 6
+    logoURI: /deployments/warp_routes/USDC/logo.svg
+    name: USD Coin
+    scale: 1000000000000
+    standard: SealevelHypCollateral
+    symbol: USDC
+    tokenType: collateral
