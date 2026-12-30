@@ -1,5 +1,15 @@
 base:
   decimals: 18
+  interchainSecurityModule:
+    modules:
+      - domains: {}
+        owner: "0x6165A96b34d0A8FD3Df31A43f88166B7EC6491cE"
+        type: defaultFallbackRoutingIsm
+      - maxCapacity: "1499999999999999999990400"
+        owner: "0x6165A96b34d0A8FD3Df31A43f88166B7EC6491cE"
+        type: rateLimitedIsm
+    threshold: 2
+    type: staticAggregationIsm
   name: GoPlus Security
   owner: "0x6165A96b34d0A8FD3Df31A43f88166B7EC6491cE"
   symbol: GPS
@@ -7,6 +17,16 @@ base:
   type: collateral
 bsc:
   decimals: 18
+  interchainSecurityModule:
+    modules:
+      - domains: {}
+        owner: "0x6165A96b34d0A8FD3Df31A43f88166B7EC6491cE"
+        type: defaultFallbackRoutingIsm
+      - maxCapacity: "1499999999999999999990400"
+        owner: "0x6165A96b34d0A8FD3Df31A43f88166B7EC6491cE"
+        type: rateLimitedIsm
+    threshold: 2
+    type: staticAggregationIsm
   name: GoPlus Security
   owner: "0x6165A96b34d0A8FD3Df31A43f88166B7EC6491cE"
   symbol: GPS
