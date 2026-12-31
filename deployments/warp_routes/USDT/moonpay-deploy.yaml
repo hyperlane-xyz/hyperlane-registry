@@ -77,10 +77,7 @@ arbitrum:
             domains: {}
             owner: "0xD2757Bbc28C80789Ed679f22Ac65597Cacf51A45"
             type: defaultFallbackRoutingIsm
-          solanamainnet:
-            domains: {}
-            owner: "0xD2757Bbc28C80789Ed679f22Ac65597Cacf51A45"
-            type: defaultFallbackRoutingIsm
+          solanamainnet: "0x03Af306f70a2C91fCb4cA269fffdF860b6e9901D"
         owner: "0xD2757Bbc28C80789Ed679f22Ac65597Cacf51A45"
         type: domainRoutingIsm
     threshold: 1
@@ -332,7 +329,8 @@ base:
     type: fallbackRoutingHook
   interchainSecurityModule:
     modules:
-      - domains: {}
+      - domains:
+          solanamainnet: "0xe70A62aCeD6624eE16311dCD853E344B2c3DB710"
         owner: "0x61756c4beBC1BaaC09d89729E2cbaD8BD30c62B7"
         type: defaultFallbackRoutingIsm
       - domains:
@@ -586,7 +584,8 @@ bsc:
     type: fallbackRoutingHook
   interchainSecurityModule:
     modules:
-      - domains: {}
+      - domains:
+          solanamainnet: "0x415BB0e128DFfA22dDF60044efc625a3EaA8640E"
         owner: "0x269Af9E53192AF49a22ff47e30b89dE1375AE1fd"
         type: defaultFallbackRoutingIsm
       - domains:
@@ -869,7 +868,8 @@ ethereum:
     type: fallbackRoutingHook
   interchainSecurityModule:
     modules:
-      - domains: {}
+      - domains:
+          solanamainnet: "0xAaf7b0395a046318B1092787F1A50De3D25aec0F"
         owner: "0x3965AC3D295641E452E0ea896a086A9cD7C6C5b6"
         type: defaultFallbackRoutingIsm
       - domains:
@@ -1112,7 +1112,8 @@ katana:
     type: fallbackRoutingHook
   interchainSecurityModule:
     modules:
-      - domains: {}
+      - domains:
+          solanamainnet: "0x946391b70F56e8dA2f9F6DBA2DbdC0621C49c7a2"
         owner: "0x956993Aee1CFFA32942b5ddC6Db2E8620b85cfbC"
         type: defaultFallbackRoutingIsm
       - domains:
@@ -1399,10 +1400,7 @@ polygon:
             domains: {}
             owner: "0x8708C96f9879805c2E54818865cbFF27fb64000D"
             type: defaultFallbackRoutingIsm
-          solanamainnet:
-            domains: {}
-            owner: "0x8708C96f9879805c2E54818865cbFF27fb64000D"
-            type: defaultFallbackRoutingIsm
+          solanamainnet: "0xBD4Ceb3fb4bB31916929cb6399AB17E743cC594B"
         owner: "0x8708C96f9879805c2E54818865cbFF27fb64000D"
         type: domainRoutingIsm
     threshold: 1
