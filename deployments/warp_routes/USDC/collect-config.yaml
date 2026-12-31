@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../schema.json
+tokens:
+  - addressOrDenom: "0xcd849e612Aaa138f03698C3Edb42a34117BFF631"
+    chainName: collect
+    collateralAddressOrDenom: "0x9c44E6b8F0dB517C2c3a0478caaC5349b614F912"
+    connections:
+      - token: ethereum|base|0x00cf8144b03dEf4f97b6b143b06510d945E66C15
+    decimals: 6
+    name: Bridged USDC (Collect)
+    standard: EvmHypCollateralFiat
+    symbol: USDC.e
+    tokenType: collateralFiat
+  - addressOrDenom: "0x00cf8144b03dEf4f97b6b143b06510d945E66C15"
+    chainName: base
+    collateralAddressOrDenom: "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"
+    connections:
+      - token: ethereum|collect|0xcd849e612Aaa138f03698C3Edb42a34117BFF631
+    decimals: 6
+    name: USD Coin
+    standard: EvmHypCollateral
+    symbol: USDC
+    tokenType: collateral
