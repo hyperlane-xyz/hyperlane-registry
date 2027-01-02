@@ -1,20 +1,24 @@
-name: astnetwork
-displayName: AST Network Mainnet
-chainId: 9041993
-domainId: 9041993
-protocol: ethereum
-isTestnet: false
-rpcUrls:
-  - http: https://rpc.astnetwork.online
-nativeToken:
-  name: AST
-  symbol: AST
-  decimals: 18
 blockExplorers:
-  - name: AST Blockscout
+  - apiUrl: https://explorer.astnetwork.online/api
+    family: blockscout
+    name: AST Blockscout
     url: https://explorer.astnetwork.online
-    apiUrl: https://explorer.astnetwork.online/api
 blocks:
   confirmations: 2
-  reorgPeriod: 5
   estimateBlockTime: 2
+  reorgPeriod: 5
+chainId: 9041993
+deployer:
+  name: AST Network
+  url: https://github.com/awsanadelabdulbariahmedsultan-art/AST_NETWORK_V3
+displayName: AST Network Mainnet
+domainId: 9041993
+isTestnet: false
+name: astnetwork
+nativeToken:
+  decimals: 18
+  name: AST
+  symbol: AST
+protocol: ethereum
+rpcUrls:
+  - http: https://rpc.astnetwork.online
